@@ -1,6 +1,6 @@
 # FAL Fall 2026 — live evidence report
 
-Generated: 2026-12-10T00:29:58.328824+00:00
+Generated: 2026-12-11T03:01:48.348348+00:00
 
 This is an evidence report, not a forecast or recommended team.
 Registration closed September 27 at 22:00 UTC. Only two restricted titles could be selected.
@@ -27,75 +27,75 @@ Raw Watching + Completed before airing is not FAL scoring audience. The rules se
 
 | Title | Restricted | MAL members | PTW | Members/day | %/day | Pace change | Days | Snapshot UTC |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | Yes | 122,831 | 82,577 | 170.4 | 0.14 | 19.0 | 82 | 2026-12-10T00:09:51.718046+00:00 |
-| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | Yes | 114,361 | 61,117 | 285.7 | 0.25 | -3.0 | 82 | 2026-12-10T00:10:10.102372+00:00 |
-| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | No | 112,597 | 48,425 | 681.6 | 0.61 | -131.8 | 82 | 2026-12-10T00:10:36.106757+00:00 |
-| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | No | 101,699 | 41,834 | 627.9 | 0.63 | -29.5 | 82 | 2026-12-10T00:10:11.493736+00:00 |
-| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | No | 97,379 | 26,187 | 1,146.3 | 1.21 | 131.9 | 82 | 2026-12-10T00:11:08.454766+00:00 |
-| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | Yes | 91,845 | 52,554 | 199.5 | 0.22 | -22.5 | 82 | 2026-12-10T00:09:58.385143+00:00 |
-| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | No | 84,990 | 29,928 | 362.9 | 0.43 | -30.1 | 82 | 2026-12-10T00:11:14.909083+00:00 |
-| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | No | 70,845 | 29,326 | 499.6 | 0.72 | 121.2 | 82 | 2026-12-10T00:10:42.587467+00:00 |
-| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | No | 69,703 | 55,562 | 60.1 | 0.09 | -4.6 | 82 | 2026-12-10T00:09:50.332097+00:00 |
-| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | No | 65,783 | 40,314 | 135.1 | 0.21 | 7.3 | 82 | 2026-12-10T00:09:55.780633+00:00 |
-| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | No | 64,443 | 33,060 | 161.7 | 0.25 | 28.4 | 82 | 2026-12-10T00:10:03.625956+00:00 |
-| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | No | 58,789 | 23,048 | 149.6 | 0.26 | 13.3 | 82 | 2026-12-10T00:10:38.690170+00:00 |
-| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | Yes | 56,833 | 27,093 | 143.6 | 0.25 | -16.8 | 82 | 2026-12-10T00:10:12.778189+00:00 |
-| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | No | 52,448 | 21,156 | 280.6 | 0.54 | 49.5 | 82 | 2026-12-10T00:10:41.274426+00:00 |
-| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | No | 47,233 | 17,728 | 249.4 | 0.54 | 49.9 | 82 | 2026-12-10T00:10:30.915198+00:00 |
-| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | No | 45,382 | 16,141 | 205.1 | 0.46 | 0.7 | 82 | 2026-12-10T00:10:04.941909+00:00 |
-| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | No | 44,809 | 19,108 | 89.1 | 0.20 | -19.6 | 82 | 2026-12-10T00:10:52.942496+00:00 |
-| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | No | 42,155 | 14,680 | 264.4 | 0.64 | -113.4 | 82 | 2026-12-10T00:10:02.334293+00:00 |
-| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | No | 40,846 | 15,403 | 158.5 | 0.39 | -66.4 | 82 | 2026-12-10T00:09:54.463841+00:00 |
-| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | No | 40,024 | 20,723 | 122.8 | 0.31 | -19.5 | 82 | 2026-12-10T00:10:33.528352+00:00 |
-| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | No | 39,536 | 11,850 | 186.6 | 0.48 | -40.3 | 82 | 2026-12-10T00:10:27.014083+00:00 |
-| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | No | 38,104 | 15,934 | 150.8 | 0.40 | 49.1 | 82 | 2026-12-10T00:10:50.334066+00:00 |
-| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | No | 37,807 | 18,919 | 100.5 | 0.27 | -8.7 | 82 | 2026-12-10T00:11:04.592783+00:00 |
-| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | No | 37,485 | 15,880 | 139.6 | 0.38 | 73.4 | 82 | 2026-12-10T00:10:29.594711+00:00 |
-| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | No | 37,354 | 15,221 | 117.2 | 0.32 | -33.7 | 82 | 2026-12-10T00:10:08.809450+00:00 |
-| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | No | 36,918 | 13,762 | 100.0 | 0.27 | -40.9 | 82 | 2026-12-10T00:10:37.397289+00:00 |
-| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | No | 36,726 | 21,125 | 74.8 | 0.20 | 13.6 | 82 | 2026-12-10T00:09:57.066364+00:00 |
-| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | No | 36,340 | 18,590 | 112.1 | 0.31 | -45.3 | 82 | 2026-12-10T00:10:06.235484+00:00 |
-| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | No | 36,002 | 12,412 | 250.1 | 0.70 | 36.1 | 82 | 2026-12-10T00:10:34.815654+00:00 |
-| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | No | 34,720 | 11,194 | 169.2 | 0.49 | -7.2 | 82 | 2026-12-10T00:11:00.700906+00:00 |
-| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | No | 34,600 | 9,991 | 212.0 | 0.62 | 83.7 | 82 | 2026-12-10T00:10:46.470176+00:00 |
-| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | No | 34,582 | 20,255 | 92.2 | 0.27 | 17.1 | 82 | 2026-12-10T00:10:16.687660+00:00 |
-| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | No | 31,098 | 14,292 | 101.1 | 0.33 | -19.2 | 82 | 2026-12-10T00:10:14.111943+00:00 |
-| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | No | 29,289 | 11,502 | 117.1 | 0.40 | 18.4 | 82 | 2026-12-10T00:10:24.437197+00:00 |
-| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | No | 25,310 | 9,281 | 159.1 | 0.64 | 72.9 | 82 | 2026-12-10T00:10:43.877178+00:00 |
-| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | No | 24,529 | 12,596 | 57.1 | 0.23 | 6.4 | 82 | 2026-12-10T00:09:59.668125+00:00 |
-| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | No | 23,086 | 14,098 | 52.2 | 0.23 | -3.0 | 82 | 2026-12-10T00:11:12.328025+00:00 |
-| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | No | 22,309 | 9,530 | 55.7 | 0.25 | -38.6 | 82 | 2026-12-10T00:10:17.973326+00:00 |
-| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | No | 15,885 | 7,466 | 39.2 | 0.25 | 2.6 | 82 | 2026-12-10T00:10:47.756502+00:00 |
-| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | No | 15,451 | 10,424 | 27.8 | 0.18 | 5.7 | 82 | 2026-12-10T00:09:53.144396+00:00 |
-| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | No | 14,049 | 5,648 | 50.4 | 0.36 | 8.3 | 82 | 2026-12-10T00:10:25.722919+00:00 |
-| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | No | 13,002 | 6,857 | 33.3 | 0.26 | 6.7 | 82 | 2026-12-10T00:10:07.513911+00:00 |
-| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | No | 12,901 | 4,950 | 43.4 | 0.34 | 8.3 | 82 | 2026-12-10T00:10:23.153173+00:00 |
-| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | No | 11,774 | 5,354 | 42.1 | 0.36 | -2.5 | 82 | 2026-12-10T00:11:07.168289+00:00 |
-| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | No | 11,724 | 5,308 | 31.5 | 0.27 | 10.5 | 82 | 2026-12-10T00:10:49.045128+00:00 |
-| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | No | 11,710 | 5,909 | 33.6 | 0.29 | -2.4 | 82 | 2026-12-10T00:11:13.615853+00:00 |
-| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | No | 11,143 | 4,924 | 43.1 | 0.39 | 21.1 | 82 | 2026-12-10T00:11:02.019711+00:00 |
-| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | No | 9,315 | 4,677 | 17.5 | 0.19 | -7.1 | 82 | 2026-12-10T00:10:21.840520+00:00 |
-| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | No | 8,637 | 3,882 | 23.9 | 0.28 | -5.7 | 82 | 2026-12-10T00:10:28.308230+00:00 |
-| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | No | 8,332 | 4,549 | 14.9 | 0.18 | -2.6 | 82 | 2026-12-10T00:10:20.539856+00:00 |
-| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | No | 8,284 | 4,525 | 52.4 | 0.64 | 21.8 | 82 | 2026-12-10T00:11:05.879182+00:00 |
-| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | No | 8,244 | 3,737 | 15.0 | 0.18 | -6.1 | 82 | 2026-12-10T00:10:51.619553+00:00 |
-| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | No | 7,059 | 4,640 | 20.9 | 0.30 | 2.4 | 82 | 2026-12-10T00:11:03.300105+00:00 |
-| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | No | 6,849 | 2,781 | 38.3 | 0.57 | 10.8 | 82 | 2026-12-10T00:10:39.990747+00:00 |
-| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | No | 6,063 | 3,051 | 18.1 | 0.30 | 5.5 | 82 | 2026-12-10T00:10:00.965325+00:00 |
-| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | No | 5,275 | 2,291 | 14.7 | 0.28 | -0.3 | 82 | 2026-12-10T00:11:09.750322+00:00 |
-| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | No | 5,268 | 2,612 | 1.4 | 0.03 | -7.1 | 82 | 2026-12-10T00:10:32.245804+00:00 |
-| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | No | 4,373 | 2,504 | 12.6 | 0.29 | -4.9 | 82 | 2026-12-10T00:11:17.480029+00:00 |
-| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | No | 3,673 | 2,080 | 6.8 | 0.19 | -1.2 | 82 | 2026-12-10T00:10:19.261583+00:00 |
-| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | No | 3,538 | 1,829 | 4.8 | 0.14 | -3.7 | 82 | 2026-12-10T00:10:54.232851+00:00 |
-| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | No | 2,553 | 1,352 | 1.9 | 0.07 | -2.1 | 82 | 2026-12-10T00:10:45.160825+00:00 |
-| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | No | 1,316 | 769 | 4.3 | 0.33 | 1.8 | 82 | 2026-12-10T00:10:58.110328+00:00 |
-| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | No | 637 | 238 | 1.4 | 0.23 | -0.1 | 82 | 2026-12-10T00:10:15.392341+00:00 |
-| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | No | 429 | 189 | 1.4 | 0.34 | -0.1 | 82 | 2026-12-10T00:11:16.189263+00:00 |
-| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | No | 419 | 219 | 0.5 | 0.11 | -1.0 | 82 | 2026-12-10T00:10:59.418974+00:00 |
-| [Shirotan](https://myanimelist.net/anime/63901/_/stats)<br>English: Shirotan | No | 396 | 235 | -0.5 | -0.13 | -0.5 | 82 | 2026-12-10T00:10:56.813737+00:00 |
-| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | No | 287 | 186 | 0.0 | 0.00 | 0.0 | 82 | 2026-12-10T00:11:11.034972+00:00 |
-| [Punirunes: Puni 4](https://myanimelist.net/anime/63823/_/stats)<br>English: Punirunes Puni 4 | No | 170 | 89 | 0.0 | 0.00 | 0.0 | 82 | 2026-12-10T00:10:55.524490+00:00 |
-| [Nezumi-kun no Chokki (TV) 2nd Season](https://myanimelist.net/anime/64789/_/stats)<br>English: Nezumi-kun and Chokki Season 2 | No | 148 | 64 | 0.0 | 0.00 | -1.0 | 82 | 2026-12-10T00:11:18.762662+00:00 |
+| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | Yes | 123,035 | 82,571 | 179.7 | 0.15 | 16.1 | 83 | 2026-12-11T02:41:56.097584+00:00 |
+| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | Yes | 114,645 | 61,133 | 269.4 | 0.24 | -75.0 | 83 | 2026-12-11T02:42:14.402508+00:00 |
+| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | No | 113,254 | 48,578 | 625.3 | 0.56 | -212.5 | 83 | 2026-12-11T02:42:40.599963+00:00 |
+| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | No | 102,253 | 42,014 | 538.4 | 0.53 | -255.9 | 83 | 2026-12-11T02:42:15.830329+00:00 |
+| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | No | 98,495 | 26,395 | 1,033.4 | 1.07 | -219.1 | 83 | 2026-12-11T02:43:12.629875+00:00 |
+| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | Yes | 92,034 | 52,579 | 185.6 | 0.20 | -43.3 | 83 | 2026-12-11T02:42:02.575727+00:00 |
+| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | No | 85,423 | 29,939 | 376.6 | 0.45 | -47.8 | 83 | 2026-12-11T02:43:19.003934+00:00 |
+| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | No | 71,231 | 29,411 | 396.0 | 0.56 | -23.3 | 83 | 2026-12-11T02:42:47.052986+00:00 |
+| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | No | 69,787 | 55,571 | 69.8 | 0.10 | 15.0 | 83 | 2026-12-11T02:41:54.809968+00:00 |
+| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | No | 65,954 | 40,319 | 145.0 | 0.22 | 20.8 | 83 | 2026-12-11T02:41:59.981756+00:00 |
+| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | No | 64,607 | 33,061 | 151.4 | 0.24 | -22.3 | 83 | 2026-12-11T02:42:07.768986+00:00 |
+| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | No | 58,911 | 23,053 | 120.3 | 0.21 | -60.0 | 83 | 2026-12-11T02:42:43.183100+00:00 |
+| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | Yes | 56,975 | 27,105 | 138.8 | 0.24 | -47.7 | 83 | 2026-12-11T02:42:17.127713+00:00 |
+| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | No | 52,697 | 21,221 | 262.7 | 0.50 | 21.4 | 83 | 2026-12-11T02:42:45.738426+00:00 |
+| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | No | 47,469 | 17,780 | 230.2 | 0.49 | -17.9 | 83 | 2026-12-11T02:42:35.225805+00:00 |
+| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | No | 45,558 | 16,177 | 171.7 | 0.38 | -78.7 | 83 | 2026-12-11T02:42:09.195721+00:00 |
+| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | No | 44,905 | 19,122 | 86.0 | 0.19 | -25.4 | 83 | 2026-12-11T02:42:57.328968+00:00 |
+| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | No | 42,381 | 14,750 | 220.3 | 0.53 | -194.0 | 83 | 2026-12-11T02:42:06.418162+00:00 |
+| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | No | 40,996 | 15,430 | 147.8 | 0.36 | -91.7 | 83 | 2026-12-11T02:41:58.712722+00:00 |
+| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | No | 40,146 | 20,740 | 107.7 | 0.27 | -22.3 | 83 | 2026-12-11T02:42:38.058687+00:00 |
+| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | No | 39,696 | 11,874 | 163.1 | 0.41 | -108.3 | 83 | 2026-12-11T02:42:31.387291+00:00 |
+| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | No | 38,241 | 15,989 | 146.9 | 0.39 | 32.5 | 83 | 2026-12-11T02:42:54.788769+00:00 |
+| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | No | 37,915 | 18,932 | 92.3 | 0.24 | 3.3 | 83 | 2026-12-11T02:43:08.744414+00:00 |
+| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | No | 37,620 | 15,927 | 117.1 | 0.31 | 28.8 | 83 | 2026-12-11T02:42:33.949830+00:00 |
+| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | No | 37,469 | 15,232 | 112.2 | 0.30 | -45.0 | 83 | 2026-12-11T02:42:13.077966+00:00 |
+| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | No | 37,047 | 13,795 | 108.6 | 0.29 | -14.4 | 83 | 2026-12-11T02:42:41.881914+00:00 |
+| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | No | 36,817 | 21,129 | 81.1 | 0.22 | 24.3 | 83 | 2026-12-11T02:42:01.296289+00:00 |
+| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | No | 36,476 | 18,652 | 115.8 | 0.32 | -18.5 | 83 | 2026-12-11T02:42:10.496065+00:00 |
+| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | No | 36,225 | 12,447 | 209.0 | 0.58 | -67.2 | 83 | 2026-12-11T02:42:39.328616+00:00 |
+| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | No | 34,981 | 11,252 | 209.0 | 0.61 | 38.4 | 83 | 2026-12-11T02:43:04.947387+00:00 |
+| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | No | 34,755 | 10,021 | 151.4 | 0.44 | -2.2 | 83 | 2026-12-11T02:42:50.899698+00:00 |
+| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | No | 34,685 | 20,264 | 93.7 | 0.27 | 17.2 | 83 | 2026-12-11T02:42:20.996218+00:00 |
+| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | No | 31,188 | 14,324 | 86.0 | 0.28 | -35.6 | 83 | 2026-12-11T02:42:18.423235+00:00 |
+| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | No | 29,399 | 11,523 | 102.3 | 0.35 | -18.2 | 83 | 2026-12-11T02:42:28.773599+00:00 |
+| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | No | 25,414 | 9,301 | 112.6 | 0.45 | -55.6 | 83 | 2026-12-11T02:42:48.349745+00:00 |
+| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | No | 24,647 | 12,637 | 82.0 | 0.33 | 38.0 | 83 | 2026-12-11T02:42:03.852501+00:00 |
+| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | No | 23,136 | 14,097 | 48.2 | 0.21 | -12.7 | 83 | 2026-12-11T02:43:16.459241+00:00 |
+| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | No | 22,398 | 9,567 | 68.9 | 0.31 | -24.6 | 83 | 2026-12-11T02:42:22.311047+00:00 |
+| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | No | 15,938 | 7,483 | 38.3 | 0.24 | -12.1 | 83 | 2026-12-11T02:42:52.170901+00:00 |
+| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | No | 15,483 | 10,434 | 27.9 | 0.18 | 1.0 | 83 | 2026-12-11T02:41:57.385100+00:00 |
+| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | No | 14,088 | 5,661 | 45.1 | 0.32 | -10.5 | 83 | 2026-12-11T02:42:30.084332+00:00 |
+| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | No | 13,029 | 6,861 | 30.2 | 0.23 | 2.0 | 83 | 2026-12-11T02:42:11.770110+00:00 |
+| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | No | 12,938 | 4,955 | 37.8 | 0.29 | 6.5 | 83 | 2026-12-11T02:42:27.480862+00:00 |
+| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | No | 11,828 | 5,382 | 47.7 | 0.41 | -0.6 | 83 | 2026-12-11T02:43:11.346621+00:00 |
+| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | No | 11,769 | 5,323 | 32.9 | 0.28 | -0.0 | 83 | 2026-12-11T02:42:53.477239+00:00 |
+| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | No | 11,741 | 5,919 | 30.6 | 0.26 | -16.2 | 83 | 2026-12-11T02:43:17.736668+00:00 |
+| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | No | 11,184 | 4,945 | 35.6 | 0.32 | -2.9 | 83 | 2026-12-11T02:43:06.213476+00:00 |
+| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | No | 9,337 | 4,680 | 17.1 | 0.18 | -3.1 | 83 | 2026-12-11T02:42:26.201563+00:00 |
+| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | No | 8,662 | 3,892 | 22.5 | 0.26 | -13.8 | 83 | 2026-12-11T02:42:32.646222+00:00 |
+| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | No | 8,354 | 4,555 | 14.4 | 0.17 | -5.5 | 83 | 2026-12-11T02:42:24.910949+00:00 |
+| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | No | 8,320 | 4,526 | 37.8 | 0.46 | -25.6 | 83 | 2026-12-11T02:43:10.025795+00:00 |
+| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | No | 8,254 | 3,738 | 9.5 | 0.11 | -8.2 | 83 | 2026-12-11T02:42:56.053661+00:00 |
+| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | No | 7,090 | 4,652 | 23.4 | 0.33 | 4.3 | 83 | 2026-12-11T02:43:07.484900+00:00 |
+| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | No | 6,870 | 2,784 | 25.2 | 0.37 | -15.8 | 83 | 2026-12-11T02:42:44.439892+00:00 |
+| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | No | 6,086 | 3,055 | 19.8 | 0.33 | 4.3 | 83 | 2026-12-11T02:42:05.112488+00:00 |
+| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | No | 5,304 | 2,304 | 21.6 | 0.41 | 8.5 | 83 | 2026-12-11T02:43:13.895679+00:00 |
+| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | No | 5,270 | 2,613 | 1.4 | 0.03 | -6.3 | 83 | 2026-12-11T02:42:36.488009+00:00 |
+| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | No | 4,386 | 2,515 | 11.3 | 0.26 | -0.4 | 83 | 2026-12-11T02:43:21.681724+00:00 |
+| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | No | 3,685 | 2,085 | 8.1 | 0.22 | -0.5 | 83 | 2026-12-11T02:42:23.612190+00:00 |
+| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | No | 3,546 | 1,833 | 5.4 | 0.15 | -4.6 | 83 | 2026-12-11T02:42:58.579910+00:00 |
+| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | No | 2,560 | 1,355 | 3.1 | 0.12 | -2.8 | 83 | 2026-12-11T02:42:49.645764+00:00 |
+| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | No | 1,321 | 769 | 3.6 | 0.27 | -1.5 | 83 | 2026-12-11T02:43:02.381968+00:00 |
+| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | No | 640 | 239 | 1.8 | 0.28 | 0.5 | 83 | 2026-12-11T02:42:19.711774+00:00 |
+| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | No | 430 | 189 | 0.9 | 0.21 | -0.4 | 83 | 2026-12-11T02:43:20.416605+00:00 |
+| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | No | 418 | 219 | -0.4 | -0.11 | -1.3 | 83 | 2026-12-11T02:43:03.652011+00:00 |
+| [Shirotan](https://myanimelist.net/anime/63901/_/stats)<br>English: Shirotan | No | 396 | 235 | -0.5 | -0.11 | -0.5 | 83 | 2026-12-11T02:43:01.104678+00:00 |
+| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | No | 287 | 186 | 0.0 | 0.00 | 0.0 | 83 | 2026-12-11T02:43:15.179985+00:00 |
+| [Punirunes: Puni 4](https://myanimelist.net/anime/63823/_/stats)<br>English: Punirunes Puni 4 | No | 170 | 89 | 0.0 | 0.00 | 0.0 | 83 | 2026-12-11T02:42:59.837485+00:00 |
+| [Nezumi-kun no Chokki (TV) 2nd Season](https://myanimelist.net/anime/64789/_/stats)<br>English: Nezumi-kun and Chokki Season 2 | No | 148 | 64 | 0.0 | 0.00 | -0.4 | 83 | 2026-12-11T02:43:23.108584+00:00 |
 
 ## FAL inputs and schedule
 
@@ -103,73 +103,73 @@ Every title below links directly to its MAL Stats page. English labels are offic
 
 | Title (MAL Stats) | Watching | Completed | W+C | Dropped | Score | Scorers | Status | Premiere |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,034 | 16 | 38,050 | 1,201 | 7.48 | 7,951 | currently_airing | 2026-10-08 |
-| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,372 | 40 | 51,412 | 748 | 8.28 | 12,228 | currently_airing | 2026-10-04 |
-| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,413 | 31 | 60,444 | 2,378 | 7.73 | 14,475 | currently_airing | 2026-10-09 |
-| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | 56,500 | 17 | 56,517 | 2,076 | 7.82 | 14,336 | currently_airing | 2026-10-04 |
-| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | 68,565 | 88 | 68,653 | 1,434 | 7.73 | 18,177 | currently_airing | 2026-10-02 |
-| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | 37,569 | 25 | 37,594 | 717 | 7.82 | 8,262 | currently_airing | 2026-10-03 |
-| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 53,708 | 58 | 53,766 | 432 | 8.43 | 14,195 | currently_airing | 2026-10-02 |
-| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | 39,578 | 10 | 39,588 | 1,145 | 7.75 | 9,713 | currently_airing | 2026-10-05 |
-| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,391 | 5 | 12,396 | 1,122 | 6.81 | 2,876 | currently_airing | 2026-10-07 |
-| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,691 | 11 | 23,702 | 1,021 | 6.93 | 4,617 | currently_airing | 2026-10-08 |
-| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 29,978 | 18 | 29,996 | 693 | 7.33 | 6,207 | currently_airing | 2026-09-28 |
-| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | 34,357 | 9 | 34,366 | 707 | 8.09 | 8,993 | currently_airing | 2026-10-11 |
-| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | 28,893 | 5 | 28,898 | 282 | 8.32 | 6,530 | currently_airing | 2026-10-04 |
-| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | 28,967 | 2 | 28,969 | 1,624 | 7.35 | 6,922 | currently_airing | 2026-10-06 |
-| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | 28,337 | 3 | 28,340 | 593 | 7.54 | 6,092 | currently_airing | 2026-10-03 |
-| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | 27,024 | 8 | 27,032 | 1,557 | 6.79 | 6,566 | currently_airing | 2026-10-04 |
-| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,785 | 3 | 24,788 | 385 | 7.87 | 5,502 | currently_airing | 2026-10-04 |
-| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | 25,847 | 3 | 25,850 | 1,090 | 7.41 | 6,309 | currently_airing | 2026-10-05 |
-| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | 23,485 | 6 | 23,491 | 1,395 | 6.81 | 5,911 | currently_airing | 2026-10-04 |
-| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | 18,276 | 10 | 18,286 | 461 | 7.27 | 3,775 | currently_airing | 2026-10-02 |
-| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | 25,853 | 4 | 25,857 | 1,329 | 6.22 | 5,903 | currently_airing | 2026-10-04 |
-| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | 19,170 | 10 | 19,180 | 2,387 | 6.49 | 5,360 | currently_airing | 2026-10-06 |
-| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | 17,032 | 8 | 17,040 | 1,240 | 6.35 | 3,594 | currently_airing | 2026-10-09 |
-| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | 18,826 | 1 | 18,827 | 2,214 | 6.72 | 4,864 | currently_airing | 2026-10-05 |
-| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | 20,573 | 5 | 20,578 | 1,130 | 7.03 | 5,021 | currently_airing | 2026-10-03 |
-| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | 20,041 | 4 | 20,045 | 2,485 | 6.96 | 5,514 | currently_airing | 2026-10-01 |
-| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | 14,733 | 3 | 14,736 | 513 | 7.15 | 3,285 | currently_airing | 2026-10-07 |
-| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | 16,324 | 4 | 16,328 | 814 | 7.37 | 3,602 | currently_airing | 2026-10-09 |
-| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | 22,073 | 3 | 22,076 | 1,017 | 6.51 | 4,662 | currently_airing | 2026-10-11 |
-| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | 22,042 | 9 | 22,051 | 1,044 | 7.07 | 5,341 | currently_airing | 2026-10-07 |
-| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | 22,521 | 9 | 22,530 | 1,627 | 6.51 | 5,550 | currently_airing | 2026-10-05 |
-| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | 13,521 | 10 | 13,531 | 407 | 7.57 | 3,182 | currently_airing | 2026-10-13 |
-| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | 14,840 | 2 | 14,842 | 1,465 | 6.83 | 3,542 | currently_airing | 2026-10-10 |
-| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | 16,280 | 5 | 16,285 | 1,124 | 6.80 | 3,995 | currently_airing | 2026-10-04 |
-| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | 14,739 | 8 | 14,747 | 782 | 6.84 | 3,324 | currently_airing | 2026-10-05 |
-| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | 10,647 | 29 | 10,676 | 892 | 7.14 | 2,569 | finished_airing | 2026-10-07 |
-| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | 8,364 | 2 | 8,366 | 220 | 7.47 | 1,711 | currently_airing | 2026-10-11 |
-| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | 10,887 | 3 | 10,890 | 1,509 | 6.60 | 2,890 | currently_airing | 2026-10-03 |
-| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | 6,705 | 0 | 6,705 | 1,420 | 6.25 | 2,005 | currently_airing | 2026-10-04 |
-| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | 4,322 | 1 | 4,323 | 492 | 6.61 | 1,091 | currently_airing | 2026-10-06 |
-| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | 7,121 | 4 | 7,125 | 1,026 | 6.58 | 1,910 | currently_airing | 2026-10-04 |
-| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | 4,720 | 0 | 4,720 | 1,146 | 6.29 | 1,488 | currently_airing | 2026-10-03 |
-| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | 6,641 | 2 | 6,643 | 1,080 | 6.70 | 1,942 | currently_airing | 2026-10-06 |
-| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | 5,137 | 1 | 5,138 | 1,035 | 6.53 | 1,473 | currently_airing | 2026-10-03 |
-| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | 5,265 | 1 | 5,266 | 949 | 6.43 | 1,500 | currently_airing | 2026-10-05 |
-| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | 5,535 | 3 | 5,538 | 142 | 7.97 | 1,114 | currently_airing | 2026-10-11 |
-| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | 5,379 | 5 | 5,384 | 612 | 5.47 | 1,417 | currently_airing | 2026-10-05 |
-| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | 3,769 | 0 | 3,769 | 724 | 6.48 | 1,143 | currently_airing | 2026-10-09 |
-| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | 3,497 | 1 | 3,498 | 1,088 | 5.50 | 1,182 | currently_airing | 2026-10-10 |
-| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | 3,372 | 0 | 3,372 | 265 | 6.84 | 749 | currently_airing | 2026-10-04 |
-| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | 2,737 | 539 | 3,276 | 234 | 6.73 | 1,164 | finished_airing | 2026-10-04 |
-| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | 3,188 | 0 | 3,188 | 1,149 | 5.59 | 1,161 | currently_airing | 2026-10-03 |
-| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | 2,088 | 1 | 2,089 | 203 | 6.67 | 461 | currently_airing | 2026-10-02 |
-| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | 3,047 | 450 | 3,497 | 358 | 5.68 | 1,187 | finished_airing | 2026-10-05 |
-| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | 2,137 | 0 | 2,137 | 786 | 5.46 | 754 | currently_airing | 2026-10-14 |
-| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | 2,064 | 1 | 2,065 | 788 | 5.26 | 773 | currently_airing | 2026-10-08 |
-| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | 2,054 | 0 | 2,054 | 491 | 6.54 | 592 | currently_airing | 2026-10-03 |
-| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | 1,504 | 0 | 1,504 | 262 | 5.96 | 338 | currently_airing | 2026-09-05 |
-| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | 1,364 | 2 | 1,366 | 145 | 6.59 | 317 | currently_airing | 2026-10-01 |
-| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | 1,073 | 0 | 1,073 | 547 | 5.45 | 401 | currently_airing | 2026-10-06 |
-| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | 1,043 | 0 | 1,043 | 115 | 6.77 | 271 | currently_airing | 2026-10-04 |
-| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | 108 | 339 | 447 | 84 | 6.80 | 282 | finished_airing | 2026-11-07 |
-| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | 289 | 0 | 289 | 93 | — | 97 | currently_airing | 2026-10-02 |
-| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | 128 | 0 | 128 | 100 | — | 49 | currently_airing | 2026-10-05 |
-| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | 118 | 1 | 119 | 61 | — | 41 | currently_airing | 2026-10-04 |
+| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,214 | 16 | 38,230 | 1,220 | 7.48 | 8,047 | currently_airing | 2026-10-08 |
+| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,612 | 46 | 51,658 | 752 | 8.28 | 12,374 | currently_airing | 2026-10-04 |
+| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,844 | 52 | 60,896 | 2,411 | 7.73 | 14,676 | currently_airing | 2026-10-09 |
+| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | 56,841 | 13 | 56,854 | 2,099 | 7.82 | 14,472 | currently_airing | 2026-10-04 |
+| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | 69,406 | 109 | 69,515 | 1,447 | 7.73 | 18,566 | currently_airing | 2026-10-02 |
+| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | 37,724 | 35 | 37,759 | 723 | 7.83 | 8,326 | currently_airing | 2026-10-03 |
+| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 54,053 | 106 | 54,159 | 443 | 8.44 | 14,505 | currently_airing | 2026-10-02 |
+| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | 39,848 | 14 | 39,862 | 1,160 | 7.75 | 9,837 | currently_airing | 2026-10-05 |
+| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,437 | 9 | 12,446 | 1,137 | 6.80 | 2,899 | currently_airing | 2026-10-07 |
+| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,834 | 15 | 23,849 | 1,037 | 6.93 | 4,670 | currently_airing | 2026-10-08 |
+| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 30,112 | 33 | 30,145 | 702 | 7.32 | 6,270 | currently_airing | 2026-09-28 |
+| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | 34,456 | 9 | 34,465 | 713 | 8.09 | 9,038 | currently_airing | 2026-10-11 |
+| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | 29,021 | 4 | 29,025 | 282 | 8.33 | 6,583 | currently_airing | 2026-10-04 |
+| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | 29,116 | 5 | 29,121 | 1,648 | 7.35 | 6,977 | currently_airing | 2026-10-06 |
+| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | 28,498 | 4 | 28,502 | 602 | 7.55 | 6,165 | currently_airing | 2026-10-03 |
+| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | 27,148 | 11 | 27,159 | 1,569 | 6.78 | 6,623 | currently_airing | 2026-10-04 |
+| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,853 | 6 | 24,859 | 388 | 7.87 | 5,547 | currently_airing | 2026-10-04 |
+| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | 25,973 | 10 | 25,983 | 1,102 | 7.41 | 6,377 | currently_airing | 2026-10-05 |
+| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | 23,583 | 10 | 23,593 | 1,408 | 6.81 | 5,954 | currently_airing | 2026-10-04 |
+| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | 18,351 | 24 | 18,375 | 469 | 7.27 | 3,817 | currently_airing | 2026-10-02 |
+| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | 25,963 | 7 | 25,970 | 1,346 | 6.21 | 5,940 | currently_airing | 2026-10-04 |
+| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | 19,219 | 4 | 19,223 | 2,420 | 6.48 | 5,392 | currently_airing | 2026-10-06 |
+| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | 17,104 | 13 | 17,117 | 1,264 | 6.34 | 3,637 | currently_airing | 2026-10-09 |
+| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | 18,881 | 1 | 18,882 | 2,238 | 6.71 | 4,905 | currently_airing | 2026-10-05 |
+| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | 20,658 | 5 | 20,663 | 1,143 | 7.03 | 5,067 | currently_airing | 2026-10-03 |
+| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | 20,098 | 7 | 20,105 | 2,511 | 6.96 | 5,572 | currently_airing | 2026-10-01 |
+| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | 14,810 | 3 | 14,813 | 520 | 7.15 | 3,316 | currently_airing | 2026-10-07 |
+| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | 16,388 | 3 | 16,391 | 818 | 7.37 | 3,624 | currently_airing | 2026-10-09 |
+| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | 22,237 | 13 | 22,250 | 1,025 | 6.52 | 4,711 | currently_airing | 2026-10-11 |
+| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | 22,226 | 12 | 22,238 | 1,058 | 7.07 | 5,417 | currently_airing | 2026-10-07 |
+| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | 22,630 | 6 | 22,636 | 1,641 | 6.51 | 5,592 | currently_airing | 2026-10-05 |
+| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | 13,604 | 7 | 13,611 | 413 | 7.57 | 3,210 | currently_airing | 2026-10-13 |
+| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | 14,878 | 2 | 14,880 | 1,480 | 6.82 | 3,568 | currently_airing | 2026-10-10 |
+| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | 16,346 | 11 | 16,357 | 1,136 | 6.79 | 4,027 | currently_airing | 2026-10-04 |
+| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | 14,801 | 8 | 14,809 | 792 | 6.84 | 3,349 | currently_airing | 2026-10-05 |
+| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | 10,697 | 13 | 10,710 | 905 | 7.13 | 2,631 | currently_airing | 2026-10-07 |
+| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | 8,411 | 0 | 8,411 | 221 | 7.47 | 1,722 | currently_airing | 2026-10-11 |
+| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | 10,925 | 5 | 10,930 | 1,518 | 6.60 | 2,909 | currently_airing | 2026-10-03 |
+| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | 6,727 | 1 | 6,728 | 1,427 | 6.26 | 2,019 | currently_airing | 2026-10-04 |
+| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | 4,340 | 2 | 4,342 | 495 | 6.61 | 1,099 | currently_airing | 2026-10-06 |
+| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | 7,147 | 1 | 7,148 | 1,032 | 6.58 | 1,923 | currently_airing | 2026-10-04 |
+| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | 4,737 | 1 | 4,738 | 1,154 | 6.28 | 1,493 | currently_airing | 2026-10-03 |
+| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | 6,663 | 1 | 6,664 | 1,089 | 6.70 | 1,956 | currently_airing | 2026-10-06 |
+| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | 5,148 | 2 | 5,150 | 1,046 | 6.53 | 1,481 | currently_airing | 2026-10-03 |
+| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | 5,288 | 0 | 5,288 | 956 | 6.43 | 1,512 | currently_airing | 2026-10-05 |
+| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | 5,557 | 2 | 5,559 | 143 | 7.97 | 1,122 | currently_airing | 2026-10-11 |
+| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | 5,393 | 4 | 5,397 | 614 | 5.47 | 1,425 | currently_airing | 2026-10-05 |
+| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | 3,780 | 1 | 3,781 | 731 | 6.48 | 1,151 | currently_airing | 2026-10-09 |
+| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | 3,500 | 1 | 3,501 | 1,100 | 5.50 | 1,188 | currently_airing | 2026-10-10 |
+| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | 3,386 | 0 | 3,386 | 267 | 6.83 | 752 | currently_airing | 2026-10-04 |
+| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | 2,695 | 616 | 3,311 | 237 | 6.74 | 1,196 | finished_airing | 2026-10-04 |
+| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | 3,191 | 0 | 3,191 | 1,153 | 5.59 | 1,166 | currently_airing | 2026-10-03 |
+| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | 2,101 | 1 | 2,102 | 208 | 6.67 | 466 | currently_airing | 2026-10-02 |
+| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | 2,996 | 515 | 3,511 | 362 | 5.67 | 1,215 | finished_airing | 2026-10-05 |
+| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | 2,148 | 2 | 2,150 | 793 | 5.45 | 762 | currently_airing | 2026-10-14 |
+| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | 2,075 | 0 | 2,075 | 795 | 5.26 | 780 | currently_airing | 2026-10-08 |
+| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | 2,054 | 0 | 2,054 | 493 | 6.54 | 593 | currently_airing | 2026-10-03 |
+| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | 1,507 | 0 | 1,507 | 262 | 5.96 | 341 | currently_airing | 2026-09-05 |
+| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | 1,371 | 1 | 1,372 | 146 | 6.58 | 320 | currently_airing | 2026-10-01 |
+| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | 1,076 | 0 | 1,076 | 548 | 5.45 | 404 | currently_airing | 2026-10-06 |
+| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | 1,046 | 0 | 1,046 | 115 | 6.77 | 275 | currently_airing | 2026-10-04 |
+| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | 107 | 345 | 452 | 85 | 6.80 | 286 | finished_airing | 2026-11-07 |
+| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | 291 | 0 | 291 | 93 | — | 97 | currently_airing | 2026-10-02 |
+| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | 130 | 0 | 130 | 99 | — | 49 | currently_airing | 2026-10-05 |
+| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | 118 | 0 | 118 | 61 | — | 42 | currently_airing | 2026-10-04 |
 | [Shirotan](https://myanimelist.net/anime/63901/_/stats)<br>English: Shirotan | 103 | 0 | 103 | 52 | — | 34 | currently_airing | 2026-10-03 |
-| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | 43 | 0 | 43 | 51 | — | 19 | currently_airing | 2026-10-04 |
+| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | 42 | 0 | 42 | 51 | — | 19 | currently_airing | 2026-10-04 |
 | [Punirunes: Puni 4](https://myanimelist.net/anime/63823/_/stats)<br>English: Punirunes Puni 4 | 28 | 0 | 28 | 46 | — | 11 | currently_airing | 2026-10-04 |
 | [Nezumi-kun no Chokki (TV) 2nd Season](https://myanimelist.net/anime/64789/_/stats)<br>English: Nezumi-kun and Chokki Season 2 | 27 | 0 | 27 | 51 | — | 8 | currently_airing | 2026-10-03 |
 
@@ -201,14 +201,14 @@ Roster positions and Ace history are recorded in team_config.json; update it aft
 
 | Slot | Title | W+C | Audience pts | Discussion pts | Total nowcast | If all counted discussions count | Missing | Below Ace threshold? |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| Active | [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,050 | 19,025.00 | 0 | 14,221.00 | — | none | Yes |
-| Active | [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,412 | 25,706.00 | 0 | 22,714.00 | — | none | No; Ace already used |
-| Active | [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 29,996 | 14,998.00 | 0 | 12,226.00 | — | none | Yes |
-| Active | [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,444 | 30,222.00 | 0 | 20,710.00 | — | none | No; Ace already used |
-| Active | [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,788 | 12,394.00 | 0 | 10,854.00 | — | none | Yes |
-| Bench | [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,396 | 6,198.00 | 0 | 1,710.00 | — | none | Yes |
-| Bench | [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,702 | 11,851.00 | 0 | 7,767.00 | — | none | Yes |
-| Bench | [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 53,766 | 26,883.00 | 0 | 25,155.00 | — | none | No; Ace already used |
+| Active | [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,230 | 19,115.00 | 0 | 14,235.00 | — | none | Yes |
+| Active | [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,658 | 25,829.00 | 0 | 22,821.00 | — | none | No; Ace already used |
+| Active | [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 30,145 | 15,072.50 | 0 | 12,264.50 | — | none | Yes |
+| Active | [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,896 | 30,448.00 | 0 | 20,804.00 | — | none | No; Ace already used |
+| Active | [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,859 | 12,429.50 | 0 | 10,877.50 | — | none | Yes |
+| Bench | [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,446 | 6,223.00 | 0 | 1,675.00 | — | none | Yes |
+| Bench | [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,849 | 11,924.50 | 0 | 7,776.50 | — | none | Yes |
+| Bench | [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 54,159 | 27,079.50 | 0 | 25,307.50 | — | none | No; Ace already used |
 
 ### Week 11 — cutoff 13 December 2026 22:00 UTC
 
@@ -220,75 +220,75 @@ Known subtotal excludes missing inputs, Ace and wildcard. An absent score, discu
 
 | Title (MAL Stats) | Watching / Completed | W+C → pts | MAL score → pts | Dropped → pts | MAL favorites → pts | Discussions | Known subtotal | Discussion-inclusive estimate | Missing / unconfirmed | MAL snapshot UTC |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | 68,565 / 88 | 68,653 → 34,326 | — | 1,434 → -5,736 | — | — | 28,590 | 28,590 | none | 2026-12-10T00:11:08.454766+00:00 |
-| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 53,708 / 58 | 53,766 → 26,883 | — | 432 → -1,728 | — | — | 25,155 | 25,155 | none | 2026-12-10T00:11:14.909083+00:00 |
-| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,372 / 40 | 51,412 → 25,706 | — | 748 → -2,992 | — | — | 22,714 | 22,714 | none | 2026-12-10T00:10:10.102372+00:00 |
-| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,413 / 31 | 60,444 → 30,222 | — | 2,378 → -9,512 | — | — | 20,710 | 20,710 | none | 2026-12-10T00:10:36.106757+00:00 |
-| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | 56,500 / 17 | 56,517 → 28,258 | — | 2,076 → -8,304 | — | — | 19,954 | 19,954 | none | 2026-12-10T00:10:11.493736+00:00 |
-| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | 37,569 / 25 | 37,594 → 18,797 | — | 717 → -2,868 | — | — | 15,929 | 15,929 | none | 2026-12-10T00:09:58.385143+00:00 |
-| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | 39,578 / 10 | 39,588 → 19,794 | — | 1,145 → -4,580 | — | — | 15,214 | 15,214 | none | 2026-12-10T00:10:42.587467+00:00 |
-| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | 34,357 / 9 | 34,366 → 17,183 | — | 707 → -2,828 | — | — | 14,355 | 14,355 | none | 2026-12-10T00:10:38.690170+00:00 |
-| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,034 / 16 | 38,050 → 19,025 | — | 1,201 → -4,804 | — | — | 14,221 | 14,221 | none | 2026-12-10T00:09:51.718046+00:00 |
-| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | 28,893 / 5 | 28,898 → 14,449 | — | 282 → -1,128 | — | — | 13,321 | 13,321 | none | 2026-12-10T00:10:12.778189+00:00 |
-| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 29,978 / 18 | 29,996 → 14,998 | — | 693 → -2,772 | — | — | 12,226 | 12,226 | none | 2026-12-10T00:10:03.625956+00:00 |
-| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | 28,337 / 3 | 28,340 → 14,170 | — | 593 → -2,372 | — | — | 11,798 | 11,798 | none | 2026-12-10T00:10:30.915198+00:00 |
-| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,785 / 3 | 24,788 → 12,394 | — | 385 → -1,540 | — | — | 10,854 | 10,854 | none | 2026-12-10T00:10:52.942496+00:00 |
-| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | 25,847 / 3 | 25,850 → 12,925 | — | 1,090 → -4,360 | — | — | 8,565 | 8,565 | none | 2026-12-10T00:10:02.334293+00:00 |
-| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | 28,967 / 2 | 28,969 → 14,484 | — | 1,624 → -6,496 | — | — | 7,988 | 7,988 | none | 2026-12-10T00:10:41.274426+00:00 |
-| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,691 / 11 | 23,702 → 11,851 | — | 1,021 → -4,084 | — | — | 7,767 | 7,767 | none | 2026-12-10T00:09:55.780633+00:00 |
-| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | 25,853 / 4 | 25,857 → 12,928 | — | 1,329 → -5,316 | — | — | 7,612 | 7,612 | none | 2026-12-10T00:10:27.014083+00:00 |
-| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | 18,276 / 10 | 18,286 → 9,143 | — | 461 → -1,844 | — | — | 7,299 | 7,299 | none | 2026-12-10T00:10:33.528352+00:00 |
-| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | 27,024 / 8 | 27,032 → 13,516 | — | 1,557 → -6,228 | — | — | 7,288 | 7,288 | none | 2026-12-10T00:10:04.941909+00:00 |
-| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | 22,073 / 3 | 22,076 → 11,038 | — | 1,017 → -4,068 | — | — | 6,970 | 6,970 | none | 2026-12-10T00:10:34.815654+00:00 |
-| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | 22,042 / 9 | 22,051 → 11,026 | — | 1,044 → -4,176 | — | — | 6,850 | 6,850 | none | 2026-12-10T00:11:00.700906+00:00 |
-| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | 23,485 / 6 | 23,491 → 11,746 | — | 1,395 → -5,580 | — | — | 6,166 | 6,166 | none | 2026-12-10T00:09:54.463841+00:00 |
-| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | 20,573 / 5 | 20,578 → 10,289 | — | 1,130 → -4,520 | — | — | 5,769 | 5,769 | none | 2026-12-10T00:10:08.809450+00:00 |
-| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | 14,733 / 3 | 14,736 → 7,368 | — | 513 → -2,052 | — | — | 5,316 | 5,316 | none | 2026-12-10T00:09:57.066364+00:00 |
-| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | 13,521 / 10 | 13,531 → 6,766 | — | 407 → -1,628 | — | — | 5,138 | 5,138 | none | 2026-12-10T00:10:16.687660+00:00 |
-| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | 16,324 / 4 | 16,328 → 8,164 | — | 814 → -3,256 | — | — | 4,908 | 4,908 | none | 2026-12-10T00:10:06.235484+00:00 |
-| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | 22,521 / 9 | 22,530 → 11,265 | — | 1,627 → -6,508 | — | — | 4,757 | 4,757 | none | 2026-12-10T00:10:46.470176+00:00 |
-| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | 14,739 / 8 | 14,747 → 7,374 | — | 782 → -3,128 | — | — | 4,246 | 4,246 | none | 2026-12-10T00:10:43.877178+00:00 |
-| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | 16,280 / 5 | 16,285 → 8,142 | — | 1,124 → -4,496 | — | — | 3,646 | 3,646 | none | 2026-12-10T00:10:24.437197+00:00 |
-| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | 17,032 / 8 | 17,040 → 8,520 | — | 1,240 → -4,960 | — | — | 3,560 | 3,560 | none | 2026-12-10T00:11:04.592783+00:00 |
-| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | 8,364 / 2 | 8,366 → 4,183 | — | 220 → -880 | — | — | 3,303 | 3,303 | none | 2026-12-10T00:11:12.328025+00:00 |
-| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | 5,535 / 3 | 5,538 → 2,769 | — | 142 → -568 | — | — | 2,201 | 2,201 | none | 2026-12-10T00:11:13.615853+00:00 |
-| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | 10,647 / 29 | 10,676 → 5,338 | — | 892 → -3,568 | — | — | 1,770 | 1,770 | none | 2026-12-10T00:09:59.668125+00:00 |
-| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,391 / 5 | 12,396 → 6,198 | — | 1,122 → -4,488 | — | — | 1,710 | 1,710 | none | 2026-12-10T00:09:50.332097+00:00 |
-| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | 14,840 / 2 | 14,842 → 7,421 | — | 1,465 → -5,860 | — | — | 1,561 | 1,561 | none | 2026-12-10T00:10:14.111943+00:00 |
-| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | 2,737 / 539 | 3,276 → 1,638 | — | 234 → -936 | — | — | 702 | 702 | none | 2026-12-10T00:11:05.879182+00:00 |
-| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | 3,372 / 0 | 3,372 → 1,686 | — | 265 → -1,060 | — | — | 626 | 626 | none | 2026-12-10T00:10:20.539856+00:00 |
-| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | 18,826 / 1 | 18,827 → 9,414 | — | 2,214 → -8,856 | — | — | 558 | 558 | none | 2026-12-10T00:10:29.594711+00:00 |
-| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | 3,047 / 450 | 3,497 → 1,748 | — | 358 → -1,432 | — | — | 316 | 316 | none | 2026-12-10T00:10:39.990747+00:00 |
-| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | 5,379 / 5 | 5,384 → 2,692 | — | 612 → -2,448 | — | — | 244 | 244 | none | 2026-12-10T00:11:02.019711+00:00 |
-| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | 2,088 / 1 | 2,089 → 1,044 | — | 203 → -812 | — | — | 232 | 232 | none | 2026-12-10T00:11:03.300105+00:00 |
-| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | 4,322 / 1 | 4,323 → 2,162 | — | 492 → -1,968 | — | — | 194 | 194 | none | 2026-12-10T00:09:53.144396+00:00 |
-| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | 1,364 / 2 | 1,366 → 683 | — | 145 → -580 | — | — | 103 | 103 | none | 2026-12-10T00:10:19.261583+00:00 |
-| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | 20,041 / 4 | 20,045 → 10,022 | — | 2,485 → -9,940 | — | — | 82 | 82 | none | 2026-12-10T00:10:37.397289+00:00 |
-| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | 1,043 / 0 | 1,043 → 522 | — | 115 → -460 | — | — | 62 | 62 | none | 2026-12-10T00:10:45.160825+00:00 |
-| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | 19,170 / 10 | 19,180 → 9,590 | — | 2,387 → -9,548 | — | — | 42 | 42 | none | 2026-12-10T00:10:50.334066+00:00 |
-| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | 108 / 339 | 447 → 224 | — | 84 → -336 | — | — | -112 | -112 | none | 2026-12-10T00:10:58.110328+00:00 |
-| [Shirotan](https://myanimelist.net/anime/63901/_/stats)<br>English: Shirotan | 103 / 0 | 103 → 52 | — | 52 → -208 | — | — | -156 | -156 | none | 2026-12-10T00:10:56.813737+00:00 |
-| [Punirunes: Puni 4](https://myanimelist.net/anime/63823/_/stats)<br>English: Punirunes Puni 4 | 28 / 0 | 28 → 14 | — | 46 → -184 | — | — | -170 | -170 | none | 2026-12-10T00:10:55.524490+00:00 |
-| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | 43 / 0 | 43 → 22 | — | 51 → -204 | — | — | -182 | -182 | none | 2026-12-10T00:11:11.034972+00:00 |
-| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | 118 / 1 | 119 → 60 | — | 61 → -244 | — | — | -184 | -184 | none | 2026-12-10T00:10:59.418974+00:00 |
-| [Nezumi-kun no Chokki (TV) 2nd Season](https://myanimelist.net/anime/64789/_/stats)<br>English: Nezumi-kun and Chokki Season 2 | 27 / 0 | 27 → 14 | — | 51 → -204 | — | — | -190 | -190 | none | 2026-12-10T00:11:18.762662+00:00 |
-| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | 289 / 0 | 289 → 144 | — | 93 → -372 | — | — | -228 | -228 | none | 2026-12-10T00:10:15.392341+00:00 |
-| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | 1,504 / 0 | 1,504 → 752 | — | 262 → -1,048 | — | — | -296 | -296 | none | 2026-12-10T00:11:17.480029+00:00 |
-| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | 128 / 0 | 128 → 64 | — | 100 → -400 | — | — | -336 | -336 | none | 2026-12-10T00:11:16.189263+00:00 |
-| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | 7,121 / 4 | 7,125 → 3,562 | — | 1,026 → -4,104 | — | — | -542 | -542 | none | 2026-12-10T00:10:25.722919+00:00 |
-| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | 10,887 / 3 | 10,890 → 5,445 | — | 1,509 → -6,036 | — | — | -591 | -591 | none | 2026-12-10T00:10:17.973326+00:00 |
-| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | 2,054 / 0 | 2,054 → 1,027 | — | 491 → -1,964 | — | — | -937 | -937 | none | 2026-12-10T00:10:32.245804+00:00 |
-| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | 6,641 / 2 | 6,643 → 3,322 | — | 1,080 → -4,320 | — | — | -998 | -998 | none | 2026-12-10T00:10:23.153173+00:00 |
-| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | 3,769 / 0 | 3,769 → 1,884 | — | 724 → -2,896 | — | — | -1,012 | -1,012 | none | 2026-12-10T00:10:21.840520+00:00 |
-| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | 5,265 / 1 | 5,266 → 2,633 | — | 949 → -3,796 | — | — | -1,163 | -1,163 | none | 2026-12-10T00:10:49.045128+00:00 |
-| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | 5,137 / 1 | 5,138 → 2,569 | — | 1,035 → -4,140 | — | — | -1,571 | -1,571 | none | 2026-12-10T00:11:07.168289+00:00 |
-| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | 1,073 / 0 | 1,073 → 536 | — | 547 → -2,188 | — | — | -1,652 | -1,652 | none | 2026-12-10T00:10:54.232851+00:00 |
-| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | 2,137 / 0 | 2,137 → 1,068 | — | 786 → -3,144 | — | — | -2,076 | -2,076 | none | 2026-12-10T00:10:00.965325+00:00 |
-| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | 2,064 / 1 | 2,065 → 1,032 | — | 788 → -3,152 | — | — | -2,120 | -2,120 | none | 2026-12-10T00:11:09.750322+00:00 |
-| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | 4,720 / 0 | 4,720 → 2,360 | — | 1,146 → -4,584 | — | — | -2,224 | -2,224 | none | 2026-12-10T00:10:07.513911+00:00 |
-| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | 6,705 / 0 | 6,705 → 3,352 | — | 1,420 → -5,680 | — | — | -2,328 | -2,328 | none | 2026-12-10T00:10:47.756502+00:00 |
-| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | 3,497 / 1 | 3,498 → 1,749 | — | 1,088 → -4,352 | — | — | -2,603 | -2,603 | none | 2026-12-10T00:10:28.308230+00:00 |
-| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | 3,188 / 0 | 3,188 → 1,594 | — | 1,149 → -4,596 | — | — | -3,002 | -3,002 | none | 2026-12-10T00:10:51.619553+00:00 |
+| [Tempal: Item no Chikara](https://myanimelist.net/anime/64340/_/stats)<br>English: Overgeared | 69,406 / 109 | 69,515 → 34,758 | — | 1,447 → -5,788 | — | — | 28,970 | 28,970 | none | 2026-12-11T02:43:12.629875+00:00 |
+| [Koori no Jouheki 2nd Season](https://myanimelist.net/anime/64534/_/stats)<br>English: The Ramparts of Ice Season 2 | 54,053 / 106 | 54,159 → 27,080 | — | 443 → -1,772 | — | — | 25,308 | 25,308 | none | 2026-12-11T02:43:19.003934+00:00 |
+| [Ao no Hako Season 2](https://myanimelist.net/anime/61323/_/stats)<br>English: Blue Box Season 2 | 51,612 / 46 | 51,658 → 25,829 | — | 752 → -3,008 | — | — | 22,821 | 22,821 | none | 2026-12-11T02:42:14.402508+00:00 |
+| [Hotaru no Yomeiri](https://myanimelist.net/anime/63293/_/stats)<br>English: Firefly Wedding | 60,844 / 52 | 60,896 → 30,448 | — | 2,411 → -9,644 | — | — | 20,804 | 20,804 | none | 2026-12-11T02:42:40.599963+00:00 |
+| [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/_/stats)<br>English: There Is Also a Hole in the Student Organization! | 56,841 / 13 | 56,854 → 28,427 | — | 2,099 → -8,396 | — | — | 20,031 | 20,031 | none | 2026-12-11T02:42:15.830329+00:00 |
+| [Tokyo Revengers: Santen Sensou-hen](https://myanimelist.net/anime/59088/_/stats)<br>English: Tokyo Revengers: War of the Three Titans Arc | 37,724 / 35 | 37,759 → 18,880 | — | 723 → -2,892 | — | — | 15,988 | 15,988 | none | 2026-12-11T02:42:02.575727+00:00 |
+| [Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.](https://myanimelist.net/anime/63409/_/stats)<br>English: Hello, I Am a Witch, and My Crush Wants Me to Make a Love Potion! | 39,848 / 14 | 39,862 → 19,931 | — | 1,160 → -4,640 | — | — | 15,291 | 15,291 | none | 2026-12-11T02:42:47.052986+00:00 |
+| [Dragon Ball Super: Beerus](https://myanimelist.net/anime/63367/_/stats)<br>English: Dragon Ball Super: Beerus | 34,456 / 9 | 34,465 → 17,232 | — | 713 → -2,852 | — | — | 14,380 | 14,380 | none | 2026-12-11T02:42:43.183100+00:00 |
+| [Tensei shitara Ken deshita II](https://myanimelist.net/anime/53913/_/stats)<br>English: Reincarnated as a Sword II | 38,214 / 16 | 38,230 → 19,115 | — | 1,220 → -4,880 | — | — | 14,235 | 14,235 | none | 2026-12-11T02:41:56.097584+00:00 |
+| [Ao Ashi Season 2](https://myanimelist.net/anime/61603/_/stats)<br>English: Aoashi Season 2 | 29,021 / 4 | 29,025 → 14,512 | — | 282 → -1,128 | — | — | 13,384 | 13,384 | none | 2026-12-11T02:42:17.127713+00:00 |
+| [Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season](https://myanimelist.net/anime/60601/_/stats)<br>English: As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3 | 30,112 / 33 | 30,145 → 15,072 | — | 702 → -2,808 | — | — | 12,264 | 12,264 | none | 2026-12-11T02:42:07.768986+00:00 |
+| [Yasei no Last Boss ga Arawareta! 2nd Season](https://myanimelist.net/anime/63140/_/stats)<br>English: A Wild Last Boss Appeared! Season 2 | 28,498 / 4 | 28,502 → 14,251 | — | 602 → -2,408 | — | — | 11,843 | 11,843 | none | 2026-12-11T02:42:35.225805+00:00 |
+| [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/_/stats)<br>English: Ranma ½ (2024) Season 3 | 24,853 / 6 | 24,859 → 12,430 | — | 388 → -1,552 | — | — | 10,878 | 10,878 | none | 2026-12-11T02:42:57.328968+00:00 |
+| [Romelia Senki](https://myanimelist.net/anime/59787/_/stats)<br>English: Romelia War Chronicle | 25,973 / 10 | 25,983 → 12,992 | — | 1,102 → -4,408 | — | — | 8,584 | 8,584 | none | 2026-12-11T02:42:06.418162+00:00 |
+| [Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku](https://myanimelist.net/anime/63382/_/stats)<br>English: Nia Liston: The Merciless Maiden | 29,116 / 5 | 29,121 → 14,560 | — | 1,648 → -6,592 | — | — | 7,968 | 7,968 | none | 2026-12-11T02:42:45.738426+00:00 |
+| [Kikansha no Mahou wa Tokubetsu desu 2nd Season](https://myanimelist.net/anime/57612/_/stats)<br>English: A Returner's Magic Should Be Special Season 2 | 23,834 / 15 | 23,849 → 11,924 | — | 1,037 → -4,148 | — | — | 7,776 | 7,776 | none | 2026-12-11T02:41:59.981756+00:00 |
+| [Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu](https://myanimelist.net/anime/62922/_/stats)<br>English: The Magic Power I Lent Is Being Forcibly Collected Through 'Revo Payment' | 25,963 / 7 | 25,970 → 12,985 | — | 1,346 → -5,384 | — | — | 7,601 | 7,601 | none | 2026-12-11T02:42:31.387291+00:00 |
+| [Tougen Anki: Nikko Kegon no Taki-hen](https://myanimelist.net/anime/63181/_/stats)<br>English: Tougen Anki: Nikko Kegon Falls Arc | 18,351 / 24 | 18,375 → 9,188 | — | 469 → -1,876 | — | — | 7,312 | 7,312 | none | 2026-12-11T02:42:38.058687+00:00 |
+| [Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai](https://myanimelist.net/anime/60948/_/stats)<br>English: Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! | 27,148 / 11 | 27,159 → 13,580 | — | 1,569 → -6,276 | — | — | 7,304 | 7,304 | none | 2026-12-11T02:42:09.195721+00:00 |
+| [Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku](https://myanimelist.net/anime/63292/_/stats)<br>English: Isekai Strategy with the Goddess of Zero Believers | 22,237 / 13 | 22,250 → 11,125 | — | 1,025 → -4,100 | — | — | 7,025 | 7,025 | none | 2026-12-11T02:42:39.328616+00:00 |
+| [Sekai Saikyou no Majo, Hajimemashita](https://myanimelist.net/anime/64084/_/stats)<br>English: The World's Strongest Witch Begins | 22,226 / 12 | 22,238 → 11,119 | — | 1,058 → -4,232 | — | — | 6,887 | 6,887 | none | 2026-12-11T02:43:04.947387+00:00 |
+| [Magical★Explorer](https://myanimelist.net/anime/56733/_/stats)<br>English: Magical★Explorer | 23,583 / 10 | 23,593 → 11,796 | — | 1,408 → -5,632 | — | — | 6,164 | 6,164 | none | 2026-12-11T02:41:58.712722+00:00 |
+| [Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu](https://myanimelist.net/anime/61153/_/stats)<br>English: A Tale of the Secret Saint | 20,658 / 5 | 20,663 → 10,332 | — | 1,143 → -4,572 | — | — | 5,760 | 5,760 | none | 2026-12-11T02:42:13.077966+00:00 |
+| [Sasaki to Pii-chan Season 2](https://myanimelist.net/anime/58518/_/stats)<br>English: Sasaki and Peeps Season 2 | 14,810 / 3 | 14,813 → 7,406 | — | 520 → -2,080 | — | — | 5,326 | 5,326 | none | 2026-12-11T02:42:01.296289+00:00 |
+| [Chitose-kun wa Ramune Bin no Naka Part 2](https://myanimelist.net/anime/62484/_/stats)<br>English: Chitose Is in the Ramune Bottle Part 2 | 13,604 / 7 | 13,611 → 6,806 | — | 413 → -1,652 | — | — | 5,154 | 5,154 | none | 2026-12-11T02:42:20.996218+00:00 |
+| [Toaru Anbu no Item](https://myanimelist.net/anime/61014/_/stats)<br>English: A Certain Dark Side's Item | 16,388 / 3 | 16,391 → 8,196 | — | 818 → -3,272 | — | — | 4,924 | 4,924 | none | 2026-12-11T02:42:10.496065+00:00 |
+| [Tensei Goblin dakedo Shitsumon Aru?](https://myanimelist.net/anime/63712/_/stats)<br>English: Reincarnated as a Goblin, What Should I Do? | 22,630 / 6 | 22,636 → 11,318 | — | 1,641 → -6,564 | — | — | 4,754 | 4,754 | none | 2026-12-11T02:42:50.899698+00:00 |
+| [Dark Summoner to Dekiteiru](https://myanimelist.net/anime/63509/_/stats)<br>English: I'm Dating a Dark Summoner! | 14,801 / 8 | 14,809 → 7,404 | — | 792 → -3,168 | — | — | 4,236 | 4,236 | none | 2026-12-11T02:42:48.349745+00:00 |
+| [Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta](https://myanimelist.net/anime/62753/_/stats)<br>English: Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé | 16,346 / 11 | 16,357 → 8,178 | — | 1,136 → -4,544 | — | — | 3,634 | 3,634 | none | 2026-12-11T02:42:28.773599+00:00 |
+| [Hyouken no Majutsushi ga Sekai wo Suberu II](https://myanimelist.net/anime/64254/_/stats)<br>English: The Iceblade Sorcerer Shall Rule the World II | 17,104 / 13 | 17,117 → 8,558 | — | 1,264 → -5,056 | — | — | 3,502 | 3,502 | none | 2026-12-11T02:43:08.744414+00:00 |
+| [Yozakura-san Chi no Daisakusen 2nd Season Part 2](https://myanimelist.net/anime/64503/_/stats)<br>English: Mission: Yozakura Family Season 2 Part 2 | 8,411 / 0 | 8,411 → 4,206 | — | 221 → -884 | — | — | 3,322 | 3,322 | none | 2026-12-11T02:43:16.459241+00:00 |
+| [Diamond no Ace: Act II Second Season Part 2](https://myanimelist.net/anime/64505/_/stats)<br>English: Ace of Diamond Act II Second Season Part 2 | 5,557 / 2 | 5,559 → 2,780 | — | 143 → -572 | — | — | 2,208 | 2,208 | none | 2026-12-11T02:43:17.736668+00:00 |
+| [Magic Knight Rayearth (2026)](https://myanimelist.net/anime/59204/_/stats)<br>English: Magic Knight Rayearth (2026) | 10,697 / 13 | 10,710 → 5,355 | — | 905 → -3,620 | — | — | 1,735 | 1,735 | none | 2026-12-11T02:42:03.852501+00:00 |
+| [Tantei wa Mou, Shindeiru. Season 2](https://myanimelist.net/anime/52480/_/stats)<br>English: The Detective Is Already Dead Season 2 | 12,437 / 9 | 12,446 → 6,223 | — | 1,137 → -4,548 | — | — | 1,675 | 1,675 | none | 2026-12-11T02:41:54.809968+00:00 |
+| [Shuiro no Kamen](https://myanimelist.net/anime/61999/_/stats)<br>English: The Vermilion Mask | 14,878 / 2 | 14,880 → 7,440 | — | 1,480 → -5,920 | — | — | 1,520 | 1,520 | none | 2026-12-11T02:42:18.423235+00:00 |
+| [Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa](https://myanimelist.net/anime/64298/_/stats)<br>English: The Lonely Snow Widow and the Cursed Ring | 2,695 / 616 | 3,311 → 1,656 | — | 237 → -948 | — | — | 708 | 708 | none | 2026-12-11T02:43:10.025795+00:00 |
+| [Hotel Inhumans 2nd Season](https://myanimelist.net/anime/62590/_/stats)<br>English: Hotel Inhumans Season 2 | 3,386 / 0 | 3,386 → 1,693 | — | 267 → -1,068 | — | — | 625 | 625 | none | 2026-12-11T02:42:24.910949+00:00 |
+| [Psyren](https://myanimelist.net/anime/63098/_/stats)<br>English: Psyren | 18,881 / 1 | 18,882 → 9,441 | — | 2,238 → -8,952 | — | — | 489 | 489 | none | 2026-12-11T02:42:33.949830+00:00 |
+| [Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu](https://myanimelist.net/anime/63381/_/stats)<br>English: I Can Control Reality with My Mouse Cursor, So I'll Click a Bunch of Girls | 2,996 / 515 | 3,511 → 1,756 | — | 362 → -1,448 | — | — | 308 | 308 | none | 2026-12-11T02:42:44.439892+00:00 |
+| [Kanojo no Tomodachi](https://myanimelist.net/anime/64131/_/stats)<br>English: My Girlfriend's Friend | 5,393 / 4 | 5,397 → 2,698 | — | 614 → -2,456 | — | — | 242 | 242 | none | 2026-12-11T02:43:06.213476+00:00 |
+| [Kizu darake Seijo yori Houfuku wo Komete Season 2](https://myanimelist.net/anime/64180/_/stats)<br>English: With Vengeance, Sincerely, Your Broken Saintess Season 2 | 2,101 / 1 | 2,102 → 1,051 | — | 208 → -832 | — | — | 219 | 219 | none | 2026-12-11T02:43:07.484900+00:00 |
+| [Mahou Shoujo Ikusei Keikaku: Restart](https://myanimelist.net/anime/54344/_/stats)<br>English: Magical Girl Raising Project: Restart | 4,340 / 2 | 4,342 → 2,171 | — | 495 → -1,980 | — | — | 191 | 191 | none | 2026-12-11T02:41:57.385100+00:00 |
+| [Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen](https://myanimelist.net/anime/62534/_/stats)<br>English: The Prince of Tennis II: U-17 World Cup Final Member Selection Match | 1,371 / 1 | 1,372 → 686 | — | 146 → -584 | — | — | 102 | 102 | none | 2026-12-11T02:42:23.612190+00:00 |
+| [Mahou no Shimai Lulutto Lilly Part 2](https://myanimelist.net/anime/63667/_/stats)<br>English: Magical Sisters Lulutto Lilly Part 2 | 1,046 / 0 | 1,046 → 523 | — | 115 → -460 | — | — | 63 | 63 | none | 2026-12-11T02:42:49.645764+00:00 |
+| [FX Senshi Kurumi-chan](https://myanimelist.net/anime/63337/_/stats)<br>English: FX Fighter Kurumi-chan | 20,098 / 7 | 20,105 → 10,052 | — | 2,511 → -10,044 | — | — | 8 | 8 | none | 2026-12-11T02:42:41.881914+00:00 |
+| [Shiotaiou no Satou-san ga Ore ni dake Amai](https://myanimelist.net/anime/63754/_/stats)<br>English: The Ice-Cold Satou-san Only Acts Sweet to Me | 19,219 / 4 | 19,223 → 9,612 | — | 2,420 → -9,680 | — | — | -68 | -68 | none | 2026-12-11T02:42:54.788769+00:00 |
+| [Cardfight!! Vanguard: Divinez Unmei Seisen-hen](https://myanimelist.net/anime/63938/_/stats)<br>English: Cardfight!! Vanguard Divinez: Fate Holy War Arc | 107 / 345 | 452 → 226 | — | 85 → -340 | — | — | -114 | -114 | none | 2026-12-11T02:43:02.381968+00:00 |
+| [Shirotan](https://myanimelist.net/anime/63901/_/stats)<br>English: Shirotan | 103 / 0 | 103 → 52 | — | 52 → -208 | — | — | -156 | -156 | none | 2026-12-11T02:43:01.104678+00:00 |
+| [Punirunes: Puni 4](https://myanimelist.net/anime/63823/_/stats)<br>English: Punirunes Puni 4 | 28 / 0 | 28 → 14 | — | 46 → -184 | — | — | -170 | -170 | none | 2026-12-11T02:42:59.837485+00:00 |
+| [Yuruyuru Zukan](https://myanimelist.net/anime/64430/_/stats)<br>English: Yuruyuru Picture Book | 42 / 0 | 42 → 21 | — | 51 → -204 | — | — | -183 | -183 | none | 2026-12-11T02:43:15.179985+00:00 |
+| [Tanuki to Kitsune (TV)](https://myanimelist.net/anime/64028/_/stats)<br>English: Tanuki and Fox | 118 / 0 | 118 → 59 | — | 61 → -244 | — | — | -185 | -185 | none | 2026-12-11T02:43:03.652011+00:00 |
+| [Nezumi-kun no Chokki (TV) 2nd Season](https://myanimelist.net/anime/64789/_/stats)<br>English: Nezumi-kun and Chokki Season 2 | 27 / 0 | 27 → 14 | — | 51 → -204 | — | — | -190 | -190 | none | 2026-12-11T02:43:23.108584+00:00 |
+| [Pan Dorobou](https://myanimelist.net/anime/62039/_/stats)<br>English: The Bread Thief | 291 / 0 | 291 → 146 | — | 93 → -372 | — | — | -226 | -226 | none | 2026-12-11T02:42:19.711774+00:00 |
+| [Ghost Meets Gal!](https://myanimelist.net/anime/64718/_/stats)<br>English: Ghost Meets Gal! | 1,507 / 0 | 1,507 → 754 | — | 262 → -1,048 | — | — | -294 | -294 | none | 2026-12-11T02:43:21.681724+00:00 |
+| [Yuusanchi! from Yuu-hachi](https://myanimelist.net/anime/64717/_/stats)<br>English: Yuusanchi! from Yuu-hachi | 130 / 0 | 130 → 65 | — | 99 → -396 | — | — | -331 | -331 | none | 2026-12-11T02:43:20.416605+00:00 |
+| [Ojisan wa Kawaii Mono ga Osuki.](https://myanimelist.net/anime/62907/_/stats)<br>English: Uncle Is Into Cute Things | 7,147 / 1 | 7,148 → 3,574 | — | 1,032 → -4,128 | — | — | -554 | -554 | none | 2026-12-11T02:42:30.084332+00:00 |
+| [#Zombie Sagashitemasu](https://myanimelist.net/anime/62524/_/stats)<br>English: #I'm Looking for Zombie | 10,925 / 5 | 10,930 → 5,465 | — | 1,518 → -6,072 | — | — | -607 | -607 | none | 2026-12-11T02:42:22.311047+00:00 |
+| [Keroro Gunsou☆](https://myanimelist.net/anime/63157/_/stats)<br>English: Keroro Gunsou☆ | 2,054 / 0 | 2,054 → 1,027 | — | 493 → -1,972 | — | — | -945 | -945 | none | 2026-12-11T02:42:36.488009+00:00 |
+| [Choujun! Choujou-senpai](https://myanimelist.net/anime/62696/_/stats)<br>English: Super Psychic Policeman Chojo! | 6,663 / 1 | 6,664 → 3,332 | — | 1,089 → -4,356 | — | — | -1,024 | -1,024 | none | 2026-12-11T02:42:27.480862+00:00 |
+| [Tetsuryou! Meet with Tetsudou Musume](https://myanimelist.net/anime/62615/_/stats)<br>English: Tetsuryou! Meet the Railway Girl | 3,780 / 1 | 3,781 → 1,890 | — | 731 → -2,924 | — | — | -1,034 | -1,034 | none | 2026-12-11T02:42:26.201563+00:00 |
+| [Kanata kara](https://myanimelist.net/anime/63753/_/stats)<br>English: From Far Away | 5,288 / 0 | 5,288 → 2,644 | — | 956 → -3,824 | — | — | -1,180 | -1,180 | none | 2026-12-11T02:42:53.477239+00:00 |
+| [Marronnier Oukoku no Shichinin no Kishi](https://myanimelist.net/anime/64326/_/stats)<br>English: The Seven Knights of the Marronnier Kingdom | 5,148 / 2 | 5,150 → 2,575 | — | 1,046 → -4,184 | — | — | -1,609 | -1,609 | none | 2026-12-11T02:43:11.346621+00:00 |
+| [Battle Spirits [Re]: Zekkai no Kuu](https://myanimelist.net/anime/63818/_/stats)<br>English: Battle Spirits [Re]: Zekkai no Kuu | 1,076 / 0 | 1,076 → 538 | — | 548 → -2,192 | — | — | -1,654 | -1,654 | none | 2026-12-11T02:42:58.579910+00:00 |
+| [Dark Machine: The Animation](https://myanimelist.net/anime/59415/_/stats)<br>English: Dark Machine: The Animation | 2,148 / 2 | 2,150 → 1,075 | — | 793 → -3,172 | — | — | -2,097 | -2,097 | none | 2026-12-11T02:42:05.112488+00:00 |
+| [Juuou Mujin Dandivine](https://myanimelist.net/anime/64344/_/stats)<br>English: Juuou Mujin Dandivine | 2,075 / 0 | 2,075 → 1,038 | — | 795 → -3,180 | — | — | -2,142 | -2,142 | none | 2026-12-11T02:43:13.895679+00:00 |
+| [Gensou Suikoden](https://myanimelist.net/anime/61140/_/stats)<br>English: Suikoden | 4,737 / 1 | 4,738 → 2,369 | — | 1,154 → -4,616 | — | — | -2,247 | -2,247 | none | 2026-12-11T02:42:11.770110+00:00 |
+| [Tank Chair](https://myanimelist.net/anime/63751/_/stats)<br>English: Tank Chair | 6,727 / 1 | 6,728 → 3,364 | — | 1,427 → -5,708 | — | — | -2,344 | -2,344 | none | 2026-12-11T02:42:52.170901+00:00 |
+| [Kyoufu Collector](https://myanimelist.net/anime/63053/_/stats)<br>English: Horror Collector | 3,500 / 1 | 3,501 → 1,750 | — | 1,100 → -4,400 | — | — | -2,650 | -2,650 | none | 2026-12-11T02:42:32.646222+00:00 |
+| [Vertex Force](https://myanimelist.net/anime/63764/_/stats)<br>English: Vertex Force | 3,191 / 0 | 3,191 → 1,596 | — | 1,153 → -4,612 | — | — | -3,016 | -3,016 | none | 2026-12-11T02:42:56.053661+00:00 |
 
 ## Completed-week observation checkpoints
 
@@ -1180,8 +1180,6 @@ AniList popularity and favorites are separate features, never MAL points or MAL 
 
 | Source | Started UTC | Successes | Expected | Errors | Stop reason |
 |---|---|---:|---:|---:|---|
-| mal | 2026-12-07T01:51:59.191544+00:00 | 69 | 69 | 0 | — |
-| jikan_favorites | 2026-12-07T01:53:32.067014+00:00 | 0 | 69 | 3 | consecutive_failures |
 | mal | 2026-12-07T03:18:56.991574+00:00 | 69 | 69 | 0 | — |
 | jikan_favorites | 2026-12-07T03:20:29.194785+00:00 | 0 | 69 | 3 | consecutive_failures |
 | mal | 2026-12-07T22:57:19.275164+00:00 | 68 | 69 | 1 | — |
@@ -1190,9 +1188,8 @@ AniList popularity and favorites are separate features, never MAL points or MAL 
 | jikan_favorites | 2026-12-08T21:26:49.469748+00:00 | 0 | 69 | 3 | consecutive_failures |
 | mal | 2026-12-10T00:09:50.076340+00:00 | 69 | 69 | 0 | — |
 | jikan_favorites | 2026-12-10T00:11:21.581374+00:00 | 0 | 69 | 3 | consecutive_failures |
-| youtube | 2026-12-07T03:21:35.731010+00:00 | 90 | 90 | 0 | — |
-| anilist | 2026-12-07T23:00:18.790679+00:00 | 0 | 0 | 0 | paused_after_access_denial |
-| reddit | 2026-12-07T23:00:19.617295+00:00 | 0 | 0 | 0 | paused_after_access_denial |
+| mal | 2026-12-11T02:41:54.639676+00:00 | 69 | 69 | 0 | — |
+| jikan_favorites | 2026-12-11T02:43:25.396934+00:00 | 0 | 69 | 3 | consecutive_failures |
 | youtube | 2026-12-07T23:00:20.417326+00:00 | 90 | 90 | 0 | — |
 | anilist | 2026-12-08T21:27:53.416977+00:00 | 0 | 0 | 0 | paused_after_access_denial |
 | reddit | 2026-12-08T21:27:54.053254+00:00 | 0 | 0 | 0 | paused_after_access_denial |
@@ -1200,8 +1197,11 @@ AniList popularity and favorites are separate features, never MAL points or MAL 
 | anilist | 2026-12-10T00:12:26.235491+00:00 | 0 | 0 | 0 | paused_after_access_denial |
 | reddit | 2026-12-10T00:12:27.021073+00:00 | 0 | 0 | 0 | paused_after_access_denial |
 | youtube | 2026-12-10T00:12:27.794190+00:00 | 90 | 90 | 0 | — |
-| mal_episode_discussions | 2026-12-07T01:57:19.203062+00:00 | 56 | 69 | 5 | collection_budget_reached |
+| anilist | 2026-12-11T02:44:29.529435+00:00 | 0 | 0 | 0 | paused_after_access_denial |
+| reddit | 2026-12-11T02:44:30.192067+00:00 | 0 | 0 | 0 | paused_after_access_denial |
+| youtube | 2026-12-11T02:44:30.791136+00:00 | 90 | 90 | 0 | — |
 | mal_episode_discussions | 2026-12-07T03:24:14.400087+00:00 | 58 | 69 | 5 | collection_budget_reached |
 | mal_episode_discussions | 2026-12-07T23:02:57.674939+00:00 | 57 | 69 | 5 | collection_budget_reached |
 | mal_episode_discussions | 2026-12-08T21:30:05.661526+00:00 | 57 | 69 | 6 | collection_budget_reached |
 | mal_episode_discussions | 2026-12-10T00:14:54.324788+00:00 | 56 | 69 | 5 | collection_budget_reached |
+| mal_episode_discussions | 2026-12-11T02:46:45.817658+00:00 | 51 | 69 | 7 | collection_budget_reached |
