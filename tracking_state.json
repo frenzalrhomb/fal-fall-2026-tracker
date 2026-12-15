@@ -274944,6 +274944,2271 @@
       "quality_flags": [],
       "eligible_for_growth": true,
       "snapshot_id": "4b94c30c6057d62db886b486ee6a5a9ade9a088ac914277075c4cdae02123c19"
+    },
+    {
+      "mal_id": 52480,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:51.815725+00:00",
+      "observed_at": "2026-12-15T06:44:51.815740+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tantei wa Mou, Shindeiru. Season 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-07",
+      "metadata": {
+        "end_date": "2026-12-30",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "21:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 70055,
+        "score": 6.78,
+        "scored_by": 2979,
+        "watching": 12556,
+        "completed": 11,
+        "on_hold": 661,
+        "dropped": 1176,
+        "plan_to_watch": 55651
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "f7421858383d0e157b6b1707942a4912b6535b6b010417a1d9f9666a0e942105"
+    },
+    {
+      "mal_id": 53913,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:53.203704+00:00",
+      "observed_at": "2026-12-15T06:44:53.203720+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tensei shitara Ken deshita II",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-08",
+      "metadata": {
+        "end_date": "2026-12-17",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 123819,
+        "score": 7.48,
+        "scored_by": 8401,
+        "watching": 38957,
+        "completed": 27,
+        "on_hold": 1048,
+        "dropped": 1284,
+        "plan_to_watch": 82498
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "35af86b78358b69f74baa2e94db9d15cc0b5707633d8d1150ee1802f4f16e7cb"
+    },
+    {
+      "mal_id": 54344,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:54.764565+00:00",
+      "observed_at": "2026-12-15T06:44:54.764580+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mahou Shoujo Ikusei Keikaku: Restart",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-06",
+      "metadata": {
+        "end_date": "2026-12-22",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "02:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 15570,
+        "score": 6.61,
+        "scored_by": 1125,
+        "watching": 4372,
+        "completed": 1,
+        "on_hold": 227,
+        "dropped": 511,
+        "plan_to_watch": 10459
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "01f5bca8edbff1ec5fa813aedbab976f6adc3655857664f80db305ae336f2b81"
+    },
+    {
+      "mal_id": 56733,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:56.138573+00:00",
+      "observed_at": "2026-12-15T06:44:56.138586+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Magical★Explorer",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "00:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 42183,
+        "score": 6.8,
+        "scored_by": 6398,
+        "watching": 24347,
+        "completed": 63,
+        "on_hold": 592,
+        "dropped": 1486,
+        "plan_to_watch": 15695
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "891e842cf5dec70e6758528a48b30383d1856f7c252d90c72e853da3a3849e20"
+    },
+    {
+      "mal_id": 57612,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:57.514299+00:00",
+      "observed_at": "2026-12-15T06:44:57.514312+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-08",
+      "metadata": {
+        "end_date": "2026-12-24",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:45"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 66663,
+        "score": 6.93,
+        "scored_by": 4941,
+        "watching": 24475,
+        "completed": 29,
+        "on_hold": 783,
+        "dropped": 1087,
+        "plan_to_watch": 40287
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1b548bb17f6656ae5fb93890676af8a336b673bebacad3089a14d9afa1e689b1"
+    },
+    {
+      "mal_id": 58518,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:44:58.939422+00:00",
+      "observed_at": "2026-12-15T06:44:58.939435+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Sasaki to Pii-chan Season 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-07",
+      "metadata": {
+        "end_date": "2026-12-23",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "22:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 37106,
+        "score": 7.14,
+        "scored_by": 3437,
+        "watching": 15053,
+        "completed": 12,
+        "on_hold": 366,
+        "dropped": 547,
+        "plan_to_watch": 21128
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "cfba1bc6649799b90e33bb7b2095e722582c4bb3e598dccd43de91cda9b7b9af"
+    },
+    {
+      "mal_id": 59088,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:00.302251+00:00",
+      "observed_at": "2026-12-15T06:45:00.302265+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tokyo Revengers: Santen Sensou-hen",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": "2026-12-26",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "01:23"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 92923,
+        "score": 7.82,
+        "scored_by": 8703,
+        "watching": 38498,
+        "completed": 42,
+        "on_hold": 1003,
+        "dropped": 745,
+        "plan_to_watch": 52634
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a55512c6c46407d7662ddc502291164f7fe1ce4c54e45a0185e0b3e40f438cb1"
+    },
+    {
+      "mal_id": 59204,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:01.724290+00:00",
+      "observed_at": "2026-12-15T06:45:01.724311+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Magic Knight Rayearth (2026)",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "23:45"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 24869,
+        "score": 7.12,
+        "scored_by": 2739,
+        "watching": 10787,
+        "completed": 2,
+        "on_hold": 441,
+        "dropped": 936,
+        "plan_to_watch": 12702
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "91cf31ee41518e07f33b3503d36b44b224c52ff5b43925f1b5896f117d0154f4"
+    },
+    {
+      "mal_id": 59415,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:03.117450+00:00",
+      "observed_at": "2026-12-15T06:45:03.117463+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Dark Machine: The Animation",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-14",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "01:45"
+        },
+        "source": "mixed_media"
+      },
+      "metrics": {
+        "members": 6144,
+        "score": 5.44,
+        "scored_by": 776,
+        "watching": 2176,
+        "completed": 0,
+        "on_hold": 90,
+        "dropped": 813,
+        "plan_to_watch": 3065
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "983035aea17e6fec29953e704c63cbdba6f22ecc04571ae5197ed40a3e6fd04f"
+    },
+    {
+      "mal_id": 59787,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:04.532480+00:00",
+      "observed_at": "2026-12-15T06:45:04.532493+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Romelia Senki",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-19",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "23:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 43558,
+        "score": 7.42,
+        "scored_by": 6780,
+        "watching": 26745,
+        "completed": 36,
+        "on_hold": 574,
+        "dropped": 1151,
+        "plan_to_watch": 15054
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1fbd559644a4e3cd0c7c277f7bac8745df3c434a7b21231aa56e417d6de02713"
+    },
+    {
+      "mal_id": 60601,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:05.943326+00:00",
+      "observed_at": "2026-12-15T06:45:05.943338+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "airing_status": "finished_airing",
+      "start_date": "2026-09-28",
+      "metadata": {
+        "end_date": "2026-12-13",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 67167,
+        "score": 7.37,
+        "scored_by": 12000,
+        "watching": 23073,
+        "completed": 10396,
+        "on_hold": 690,
+        "dropped": 759,
+        "plan_to_watch": 32245
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "9fb9491858c3a78c81df4ac0babef8d0b52b08ddd92d78cfb1fe9ab5c0233a20"
+    },
+    {
+      "mal_id": 60948,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:07.303869+00:00",
+      "observed_at": "2026-12-15T06:45:07.303883+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "21:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 46593,
+        "score": 6.78,
+        "scored_by": 6967,
+        "watching": 27853,
+        "completed": 35,
+        "on_hold": 684,
+        "dropped": 1649,
+        "plan_to_watch": 16366
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e3490a61f052d10d97b70bf0935b1c49c80a93080dbe1445c4200d5b724a603e"
+    },
+    {
+      "mal_id": 61014,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:08.673097+00:00",
+      "observed_at": "2026-12-15T06:45:08.673110+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Toaru Anbu no Item",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-09",
+      "metadata": {
+        "end_date": "2026-12-25",
+        "media_type": "tv",
+        "num_episodes": 11,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "22:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 36974,
+        "score": 7.36,
+        "scored_by": 3739,
+        "watching": 16601,
+        "completed": 6,
+        "on_hold": 643,
+        "dropped": 847,
+        "plan_to_watch": 18877
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "bdb0f2eccfe47bcf1f813a5b9d16f8aa9f78d9a29cf84708ecdc55be4b5528ec"
+    },
+    {
+      "mal_id": 61140,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:10.087745+00:00",
+      "observed_at": "2026-12-15T06:45:10.087761+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Gensou Suikoden",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 23,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:30"
+        },
+        "source": "game"
+      },
+      "metrics": {
+        "members": 13139,
+        "score": 6.26,
+        "scored_by": 1521,
+        "watching": 4755,
+        "completed": 1,
+        "on_hold": 285,
+        "dropped": 1204,
+        "plan_to_watch": 6894
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ac04b7d30575fa6e29d1fee75f93a18ce550b7ce14f3b6389c2d67441fe9fc99"
+    },
+    {
+      "mal_id": 61153,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:11.491523+00:00",
+      "observed_at": "2026-12-15T06:45:11.491537+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": "2026-12-19",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "22:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 38254,
+        "score": 7.02,
+        "scored_by": 5466,
+        "watching": 21236,
+        "completed": 50,
+        "on_hold": 450,
+        "dropped": 1208,
+        "plan_to_watch": 15307
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "5d54ced80264b9c4c4fa08fab5de76365a8870b36ffe5b161da985be0f95eec4"
+    },
+    {
+      "mal_id": 61323,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:13.089937+00:00",
+      "observed_at": "2026-12-15T06:45:13.089952+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ao no Hako Season 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "16:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 115849,
+        "score": 8.29,
+        "scored_by": 13012,
+        "watching": 52711,
+        "completed": 67,
+        "on_hold": 1146,
+        "dropped": 793,
+        "plan_to_watch": 61123
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "085fce8eee7e856ac08fafeea5401f694b099c542a362ea151d2b919f6112298"
+    },
+    {
+      "mal_id": 61578,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:14.461401+00:00",
+      "observed_at": "2026-12-15T06:45:14.461414+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Seitokai ni mo Ana wa Aru!",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "00:30"
+        },
+        "source": "4_koma_manga"
+      },
+      "metrics": {
+        "members": 104722,
+        "score": 7.84,
+        "scored_by": 15192,
+        "watching": 58332,
+        "completed": 33,
+        "on_hold": 1329,
+        "dropped": 2186,
+        "plan_to_watch": 42835
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "9f8fd8c0e9fbb6b07cca36d593ea968c60d4ad3bdba2e282c05bf7519d09186f"
+    },
+    {
+      "mal_id": 61603,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:15.823691+00:00",
+      "observed_at": "2026-12-15T06:45:15.823704+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ao Ashi Season 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "17:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 57619,
+        "score": 8.34,
+        "scored_by": 6877,
+        "watching": 29664,
+        "completed": 12,
+        "on_hold": 578,
+        "dropped": 291,
+        "plan_to_watch": 27074
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "2050c7c0e926581f0c191a24f5dc9335ca745de1cb0fef1081d35ab3bf5690ca"
+    },
+    {
+      "mal_id": 61999,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:17.184121+00:00",
+      "observed_at": "2026-12-15T06:45:17.184134+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shuiro no Kamen",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "17:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 31717,
+        "score": 6.82,
+        "scored_by": 3735,
+        "watching": 15138,
+        "completed": 4,
+        "on_hold": 529,
+        "dropped": 1583,
+        "plan_to_watch": 14461
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a65cb1d94152e23e9d19048212125495a7d3f9559855e5c58f1163b229c27e49"
+    },
+    {
+      "mal_id": 62039,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:18.546071+00:00",
+      "observed_at": "2026-12-15T06:45:18.546083+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Pan Dorobou",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-02",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "18:40"
+        },
+        "source": "picture_book"
+      },
+      "metrics": {
+        "members": 647,
+        "score": null,
+        "scored_by": 97,
+        "watching": 294,
+        "completed": 0,
+        "on_hold": 18,
+        "dropped": 95,
+        "plan_to_watch": 240
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "65c2c3bc0e90e8e2f30d1d25a31edffd850ec207b0175b1e1b82325e6f076146"
+    },
+    {
+      "mal_id": 62484,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:19.949345+00:00",
+      "observed_at": "2026-12-15T06:45:19.949359+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-13",
+      "metadata": {
+        "end_date": "2026-12-22",
+        "media_type": "tv",
+        "num_episodes": 11,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 35015,
+        "score": 7.57,
+        "scored_by": 3334,
+        "watching": 13876,
+        "completed": 12,
+        "on_hold": 413,
+        "dropped": 431,
+        "plan_to_watch": 20283
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e31ce56aab60d3a4963425360feb816f6e63665fb459cb35fba79d28919b95a8"
+    },
+    {
+      "mal_id": 62524,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:21.316748+00:00",
+      "observed_at": "2026-12-15T06:45:21.316759+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "#Zombie Sagashitemasu",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": "2026-12-21",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 22715,
+        "score": 6.59,
+        "scored_by": 3025,
+        "watching": 11053,
+        "completed": 4,
+        "on_hold": 399,
+        "dropped": 1583,
+        "plan_to_watch": 9676
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "580d6513e778085c1474f7310fd5bf65406156be39c4a5b40b954132330561c1"
+    },
+    {
+      "mal_id": 62534,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:22.674008+00:00",
+      "observed_at": "2026-12-15T06:45:22.674021+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-01",
+      "metadata": {
+        "end_date": "2026-12-24",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 3727,
+        "score": 6.55,
+        "scored_by": 335,
+        "watching": 1395,
+        "completed": 4,
+        "on_hold": 83,
+        "dropped": 151,
+        "plan_to_watch": 2094
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "0bda06a3c6a4fadc75871864c0780c5ecd3c2610b80c1cbcdf5c3b857937ca1c"
+    },
+    {
+      "mal_id": 62590,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:24.035028+00:00",
+      "observed_at": "2026-12-15T06:45:24.035042+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Hotel Inhumans 2nd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:45"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 8427,
+        "score": 6.83,
+        "scored_by": 773,
+        "watching": 3421,
+        "completed": 2,
+        "on_hold": 150,
+        "dropped": 282,
+        "plan_to_watch": 4572
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a9097dc267e097fe9710bda77cf685156b364d2de5083cd267dfe8a95bb6d1f4"
+    },
+    {
+      "mal_id": 62615,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:25.400024+00:00",
+      "observed_at": "2026-12-15T06:45:25.400038+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tetsuryou! Meet with Tetsudou Musume",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-09",
+      "metadata": {
+        "end_date": "2026-12-25",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:00"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 9438,
+        "score": 6.48,
+        "scored_by": 1190,
+        "watching": 3835,
+        "completed": 0,
+        "on_hold": 151,
+        "dropped": 745,
+        "plan_to_watch": 4707
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3822896d875723e603a1d5b74c853e15fb5cf4641fc7b16719b3fac40aa311eb"
+    },
+    {
+      "mal_id": 62696,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:26.771879+00:00",
+      "observed_at": "2026-12-15T06:45:26.771900+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Choujun! Choujou-senpai",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-06",
+      "metadata": {
+        "end_date": "2026-12-22",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 13081,
+        "score": 6.7,
+        "scored_by": 2016,
+        "watching": 6707,
+        "completed": 3,
+        "on_hold": 242,
+        "dropped": 1127,
+        "plan_to_watch": 5002
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "f93240e4b41c6af75b06ae9f4d0e208bfb612321e558e419b8e9d9070401727d"
+    },
+    {
+      "mal_id": 62753,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:28.159200+00:00",
+      "observed_at": "2026-12-15T06:45:28.159215+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 29923,
+        "score": 6.77,
+        "scored_by": 4221,
+        "watching": 16695,
+        "completed": 19,
+        "on_hold": 395,
+        "dropped": 1197,
+        "plan_to_watch": 11615
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "026262bcf74d89b43be0e5a64f466f2956c03ee5d3178b5f02fc5a2c26f680b8"
+    },
+    {
+      "mal_id": 62907,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:29.540597+00:00",
+      "observed_at": "2026-12-15T06:45:29.540610+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ojisan wa Kawaii Mono ga Osuki.",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "22:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 14335,
+        "score": 6.58,
+        "scored_by": 2006,
+        "watching": 7280,
+        "completed": 3,
+        "on_hold": 254,
+        "dropped": 1065,
+        "plan_to_watch": 5733
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "37511e7a9809e127c8f2b2a72f681ddf23ea75f6bf166766c0b44e7f76291442"
+    },
+    {
+      "mal_id": 62922,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:30.900040+00:00",
+      "observed_at": "2026-12-15T06:45:30.900054+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "01:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 40907,
+        "score": 6.18,
+        "scored_by": 6383,
+        "watching": 26811,
+        "completed": 46,
+        "on_hold": 528,
+        "dropped": 1437,
+        "plan_to_watch": 12081
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "44c15ced4e1e2ff89022fe60488d144fa59a66e466ab9fe31045eec220007435"
+    },
+    {
+      "mal_id": 63053,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:32.268137+00:00",
+      "observed_at": "2026-12-15T06:45:32.268150+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kyoufu Collector",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-10",
+      "metadata": {
+        "end_date": "2026-12-26",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:45"
+        },
+        "source": "novel"
+      },
+      "metrics": {
+        "members": 8813,
+        "score": 5.48,
+        "scored_by": 1232,
+        "watching": 3568,
+        "completed": 2,
+        "on_hold": 181,
+        "dropped": 1130,
+        "plan_to_watch": 3932
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3a14d2e7bccae72a5319df4332d72d37410a45efee0e864bbd4e34970db7e450"
+    },
+    {
+      "mal_id": 63098,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:33.844641+00:00",
+      "observed_at": "2026-12-15T06:45:33.844655+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Psyren",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "23:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 38043,
+        "score": 6.69,
+        "scored_by": 5066,
+        "watching": 19074,
+        "completed": 6,
+        "on_hold": 607,
+        "dropped": 2382,
+        "plan_to_watch": 15973
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "773b9e73caa1170be897a10c4033065bffa86067cfd9a91948e6f4f4257f19a9"
+    },
+    {
+      "mal_id": 63140,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:35.208285+00:00",
+      "observed_at": "2026-12-15T06:45:35.208297+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "airing_status": "finished_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": "2026-12-12",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "22:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 50780,
+        "score": 7.65,
+        "scored_by": 13172,
+        "watching": 19661,
+        "completed": 12516,
+        "on_hold": 561,
+        "dropped": 645,
+        "plan_to_watch": 17397
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "30a87f22df9d212575b5297ae888270793e77e98594316424856258833f62151"
+    },
+    {
+      "mal_id": 63157,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:36.586353+00:00",
+      "observed_at": "2026-12-15T06:45:36.586366+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Keroro Gunsou☆",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "09:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 5305,
+        "score": 6.52,
+        "scored_by": 600,
+        "watching": 2055,
+        "completed": 0,
+        "on_hold": 111,
+        "dropped": 508,
+        "plan_to_watch": 2631
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "36050bd1c881d17d2ed35c6937921160a643ea8cc8b2c436f109c6aee952d2f3"
+    },
+    {
+      "mal_id": 63181,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:37.949219+00:00",
+      "observed_at": "2026-12-15T06:45:37.949231+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tougen Anki: Nikko Kegon no Taki-hen",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-02",
+      "metadata": {
+        "end_date": "2026-12-18",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 40761,
+        "score": 7.26,
+        "scored_by": 4041,
+        "watching": 18798,
+        "completed": 31,
+        "on_hold": 584,
+        "dropped": 499,
+        "plan_to_watch": 20848
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "f54e3f293f414edef6aaea8f088504f1198c0bb19516b73dbb4bd0b34445f13e"
+    },
+    {
+      "mal_id": 63292,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:39.305759+00:00",
+      "observed_at": "2026-12-15T06:45:39.305774+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-11",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 37444,
+        "score": 6.51,
+        "scored_by": 5087,
+        "watching": 23209,
+        "completed": 32,
+        "on_hold": 524,
+        "dropped": 1090,
+        "plan_to_watch": 12592
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "fe96f50659fd63662496635ea8d61e144a1fcb467a03f797d4d42275fa049fb2"
+    },
+    {
+      "mal_id": 63293,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:40.682293+00:00",
+      "observed_at": "2026-12-15T06:45:40.682305+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Hotaru no Yomeiri",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-09",
+      "metadata": {
+        "end_date": "2026-12-25",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "23:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 116236,
+        "score": 7.73,
+        "scored_by": 15725,
+        "watching": 62844,
+        "completed": 82,
+        "on_hold": 1455,
+        "dropped": 2574,
+        "plan_to_watch": 49276
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "0f2711e8860a075b6cda2b53dfd1002dafc2ff3c00cfd59046d5a67217399d79"
+    },
+    {
+      "mal_id": 63337,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:42.040197+00:00",
+      "observed_at": "2026-12-15T06:45:42.040210+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "FX Senshi Kurumi-chan",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-01",
+      "metadata": {
+        "end_date": "2026-12-17",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "21:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 37510,
+        "score": 6.95,
+        "scored_by": 5749,
+        "watching": 20271,
+        "completed": 3,
+        "on_hold": 665,
+        "dropped": 2627,
+        "plan_to_watch": 13942
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "73ecbeddb0d05defc41ba6affb7e6388ab8402018dfd051d9ff9b83cc59295f7"
+    },
+    {
+      "mal_id": 63367,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:43.436691+00:00",
+      "observed_at": "2026-12-15T06:45:43.436705+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Dragon Ball Super: Beerus",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-11",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:15"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 59475,
+        "score": 8.09,
+        "scored_by": 9305,
+        "watching": 34945,
+        "completed": 8,
+        "on_hold": 714,
+        "dropped": 760,
+        "plan_to_watch": 23047
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "9dcd2c08f93841491ef88ff7f93bc932f0b8446d90c7c95ab17b53057d2dfc2b"
+    },
+    {
+      "mal_id": 63381,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:44.796005+00:00",
+      "observed_at": "2026-12-15T06:45:44.796021+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+      "airing_status": "finished_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-07",
+        "media_type": "ona",
+        "num_episodes": 8,
+        "broadcast": null,
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 6980,
+        "score": 5.63,
+        "scored_by": 1337,
+        "watching": 2748,
+        "completed": 851,
+        "on_hold": 213,
+        "dropped": 366,
+        "plan_to_watch": 2802
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ad479aca3fbfaf1afb5b49115910b58f40a829a2332b2a78676533c8cdd46da4"
+    },
+    {
+      "mal_id": 63382,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:46.163195+00:00",
+      "observed_at": "2026-12-15T06:45:46.163208+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 25,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "21:25"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 53553,
+        "score": 7.34,
+        "scored_by": 7211,
+        "watching": 29609,
+        "completed": 8,
+        "on_hold": 748,
+        "dropped": 1746,
+        "plan_to_watch": 21441
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "7e2109f9d91825da2eaca4042f5f75f1c1f35ac1151c74c76db18f577140924b"
+    },
+    {
+      "mal_id": 63409,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:47.523828+00:00",
+      "observed_at": "2026-12-15T06:45:47.523842+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-21",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "21:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 72990,
+        "score": 7.78,
+        "scored_by": 10467,
+        "watching": 40947,
+        "completed": 75,
+        "on_hold": 848,
+        "dropped": 1231,
+        "plan_to_watch": 29888
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "8b2958949404f87560563790de997c314d7f2646866837bc735f1a3088e90d45"
+    },
+    {
+      "mal_id": 63509,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:48.888170+00:00",
+      "observed_at": "2026-12-15T06:45:48.888183+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Dark Summoner to Dekiteiru",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-21",
+        "media_type": "ona",
+        "num_episodes": 12,
+        "broadcast": null,
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 26041,
+        "score": 6.84,
+        "scored_by": 3493,
+        "watching": 15176,
+        "completed": 21,
+        "on_hold": 523,
+        "dropped": 820,
+        "plan_to_watch": 9499
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "b2e8304dc4c1a8eae835f6d2157b06ef3d720c30ed5d56a1e95a1e53c4f9eb59"
+    },
+    {
+      "mal_id": 63667,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:50.261238+00:00",
+      "observed_at": "2026-12-15T06:45:50.261252+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mahou no Shimai Lulutto Lilly Part 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "22:30"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 2577,
+        "score": 6.77,
+        "scored_by": 282,
+        "watching": 1053,
+        "completed": 0,
+        "on_hold": 45,
+        "dropped": 118,
+        "plan_to_watch": 1361
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "16dcb321ec360858ffe0ed7ef988dac96c101da94b1fded69f7061638714e2b7"
+    },
+    {
+      "mal_id": 63712,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:51.652208+00:00",
+      "observed_at": "2026-12-15T06:45:51.652223+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tensei Goblin dakedo Shitsumon Aru?",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-21",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "22:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 35585,
+        "score": 6.5,
+        "scored_by": 5867,
+        "watching": 23165,
+        "completed": 37,
+        "on_hold": 485,
+        "dropped": 1732,
+        "plan_to_watch": 10167
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a63f26cd5cabc4498c137870bc41531d219b996bab76ce1b2c64067840a0c3cb"
+    },
+    {
+      "mal_id": 63751,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:53.018681+00:00",
+      "observed_at": "2026-12-15T06:45:53.018696+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tank Chair",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-20",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 16153,
+        "score": 6.26,
+        "scored_by": 2082,
+        "watching": 6806,
+        "completed": 4,
+        "on_hold": 307,
+        "dropped": 1480,
+        "plan_to_watch": 7556
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "690d65b8c2453ff3788fd8197d7176b22d4da5c3863709acbdee377d274504e3"
+    },
+    {
+      "mal_id": 63753,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:54.380040+00:00",
+      "observed_at": "2026-12-15T06:45:54.380056+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kanata kara",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "00:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 11909,
+        "score": 6.43,
+        "scored_by": 1550,
+        "watching": 5344,
+        "completed": 0,
+        "on_hold": 208,
+        "dropped": 990,
+        "plan_to_watch": 5367
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "5df532e1071d311e0ae409805bf7f99ccc30bf43a8773f9b10d0350c1d39d308"
+    },
+    {
+      "mal_id": 63754,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:55.736343+00:00",
+      "observed_at": "2026-12-15T06:45:55.736357+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-06",
+      "metadata": {
+        "end_date": "2026-12-22",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "20:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 38718,
+        "score": 6.46,
+        "scored_by": 5548,
+        "watching": 19404,
+        "completed": 16,
+        "on_hold": 642,
+        "dropped": 2538,
+        "plan_to_watch": 16118
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ba88ff5390fdb7f10edfd6928e5d2c1026b377f834b2d3cbfa7d41e59563ad8d"
+    },
+    {
+      "mal_id": 63764,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:57.101172+00:00",
+      "observed_at": "2026-12-15T06:45:57.101184+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Vertex Force",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": "2026-12-19",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:30"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 8343,
+        "score": 5.57,
+        "scored_by": 1194,
+        "watching": 3222,
+        "completed": 1,
+        "on_hold": 174,
+        "dropped": 1177,
+        "plan_to_watch": 3768
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "0099f13dec8d51594ef886edf4ebc13b5d1a1220a20af0b553cc36bbec4227f1"
+    },
+    {
+      "mal_id": 63801,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:58.481063+00:00",
+      "observed_at": "2026-12-15T06:45:58.481076+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ranma ½ (2024) 3rd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "00:55"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 45321,
+        "score": 7.87,
+        "scored_by": 5783,
+        "watching": 25227,
+        "completed": 13,
+        "on_hold": 552,
+        "dropped": 409,
+        "plan_to_watch": 19120
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "621c64b20487bf1aedbf36f10c336c3ed1bdbf83e1f76dca773cdc6f9ae99629"
+    },
+    {
+      "mal_id": 63818,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:45:59.841916+00:00",
+      "observed_at": "2026-12-15T06:45:59.841932+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Battle Spirits [Re] Zekkai no Kuu",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:00"
+        },
+        "source": "card_game"
+      },
+      "metrics": {
+        "members": 3569,
+        "score": 5.44,
+        "scored_by": 410,
+        "watching": 1083,
+        "completed": 0,
+        "on_hold": 90,
+        "dropped": 557,
+        "plan_to_watch": 1839
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "0daed99708bc36948cdd719cfa60bfd1d544fb89574f3ba7738bc27e3d31a9a9"
+    },
+    {
+      "mal_id": 63823,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:01.201631+00:00",
+      "observed_at": "2026-12-15T06:46:01.201645+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Punirunes: Puni 4",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "09:15"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 171,
+        "score": null,
+        "scored_by": 11,
+        "watching": 28,
+        "completed": 0,
+        "on_hold": 7,
+        "dropped": 46,
+        "plan_to_watch": 90
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "388fb24d7f973e5c0477c213455f067d67e0a14e0a6a98c1331ce3a5f8b6cc23"
+    },
+    {
+      "mal_id": 63901,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:02.563699+00:00",
+      "observed_at": "2026-12-15T06:46:02.563714+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shirotan",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "16:29"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 401,
+        "score": null,
+        "scored_by": 34,
+        "watching": 102,
+        "completed": 0,
+        "on_hold": 5,
+        "dropped": 52,
+        "plan_to_watch": 242
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "9945adb2d39c93d23192974ae650a0449d5873a1f690502272ac3f68235c6bce"
+    },
+    {
+      "mal_id": 63938,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:03.919211+00:00",
+      "observed_at": "2026-12-15T06:46:03.919224+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Cardfight!! Vanguard: Divinez Unmei Seisen-hen",
+      "airing_status": "finished_airing",
+      "start_date": "2026-11-07",
+      "metadata": {
+        "end_date": "2026-11-21",
+        "media_type": "tv",
+        "num_episodes": 3,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "08:00"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 1339,
+        "score": 6.8,
+        "scored_by": 296,
+        "watching": 107,
+        "completed": 364,
+        "on_hold": 15,
+        "dropped": 87,
+        "plan_to_watch": 766
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a7e26efbec3dd0f71a0abd4c4808cccf047ed1683c9915e385830d6dd6495a73"
+    },
+    {
+      "mal_id": 64028,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:05.282926+00:00",
+      "observed_at": "2026-12-15T06:46:05.282940+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tanuki to Kitsune (TV)",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "07:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 423,
+        "score": null,
+        "scored_by": 42,
+        "watching": 118,
+        "completed": 0,
+        "on_hold": 21,
+        "dropped": 61,
+        "plan_to_watch": 223
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "af9aae3b6ad8645c6acde593e657d94adcb70873d0d873bfd9da2aaf2428794d"
+    },
+    {
+      "mal_id": 64084,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:06.646438+00:00",
+      "observed_at": "2026-12-15T06:46:06.646452+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Sekai Saikyou no Majo, Hajimemashita",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-07",
+      "metadata": {
+        "end_date": "2026-12-23",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "22:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 35886,
+        "score": 7.07,
+        "scored_by": 5702,
+        "watching": 22895,
+        "completed": 21,
+        "on_hold": 464,
+        "dropped": 1100,
+        "plan_to_watch": 11406
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "4ff88e05868d4459d4c737de58f7ee9aa71a0524e04f12faaa5b50a849668cd3"
+    },
+    {
+      "mal_id": 64131,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:08.005845+00:00",
+      "observed_at": "2026-12-15T06:46:08.005858+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kanojo no Tomodachi",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": "2026-12-21",
+        "media_type": "ona",
+        "num_episodes": 12,
+        "broadcast": null,
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 11366,
+        "score": 5.44,
+        "scored_by": 1460,
+        "watching": 5481,
+        "completed": 6,
+        "on_hold": 236,
+        "dropped": 632,
+        "plan_to_watch": 5010
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "34ac0a2028d46a3b131fea5cf3c230cff52d90ca93cd549cc338f68b7ddb945f"
+    },
+    {
+      "mal_id": 64180,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:09.360962+00:00",
+      "observed_at": "2026-12-15T06:46:09.360977+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-02",
+      "metadata": {
+        "end_date": "2026-12-18",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 7188,
+        "score": 6.66,
+        "scored_by": 486,
+        "watching": 2152,
+        "completed": 0,
+        "on_hold": 131,
+        "dropped": 214,
+        "plan_to_watch": 4691
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "5ef8cf6526a8e675d2e900f81f66ddc7998ab104c38037b03bf6e0485af7a8d5"
+    },
+    {
+      "mal_id": 64254,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:10.722425+00:00",
+      "observed_at": "2026-12-15T06:46:10.722439+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-09",
+      "metadata": {
+        "end_date": "2026-12-25",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "01:28"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 38469,
+        "score": 6.32,
+        "scored_by": 3826,
+        "watching": 17468,
+        "completed": 30,
+        "on_hold": 626,
+        "dropped": 1360,
+        "plan_to_watch": 18988
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "401d0cbf4b3f5c70d7cf00b8214b7d1f4f5ebab4944947d5c771c2b4b0f18a93"
+    },
+    {
+      "mal_id": 64298,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:12.083719+00:00",
+      "observed_at": "2026-12-15T06:46:12.083733+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+      "airing_status": "finished_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": "2026-12-07",
+        "media_type": "ona",
+        "num_episodes": 8,
+        "broadcast": null,
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 8472,
+        "score": 6.68,
+        "scored_by": 1331,
+        "watching": 2492,
+        "completed": 948,
+        "on_hold": 237,
+        "dropped": 240,
+        "plan_to_watch": 4555
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ff06d9af15488ce30caa7b72e1165482e1c1fc66e22817dd66d6537c136e6e71"
+    },
+    {
+      "mal_id": 64326,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:13.453697+00:00",
+      "observed_at": "2026-12-15T06:46:13.453711+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Marronnier Oukoku no Shichinin no Kishi",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 20,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "18:25"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 11994,
+        "score": 6.53,
+        "scored_by": 1522,
+        "watching": 5192,
+        "completed": 2,
+        "on_hold": 259,
+        "dropped": 1081,
+        "plan_to_watch": 5458
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3ef95338b99f30510a40db9cfe67be58c03af4220ff78dfb30b9525098351261"
+    },
+    {
+      "mal_id": 64340,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:14.819344+00:00",
+      "observed_at": "2026-12-15T06:46:14.819357+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Tempal: Item no Chikara",
+      "airing_status": "finished_airing",
+      "start_date": "2026-10-02",
+      "metadata": {
+        "end_date": "2026-12-13",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "23:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 110122,
+        "score": 7.86,
+        "scored_by": 35109,
+        "watching": 52554,
+        "completed": 28608,
+        "on_hold": 1072,
+        "dropped": 1518,
+        "plan_to_watch": 26282
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "8a44c949cc2035120e6822afc64811eee319a6be6ec13957ea15fbbdbfbb1c70"
+    },
+    {
+      "mal_id": 64344,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:16.192127+00:00",
+      "observed_at": "2026-12-15T06:46:16.192138+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Juuou Mujin Dandivine",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-08",
+      "metadata": {
+        "end_date": "2026-12-24",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:30"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 5358,
+        "score": 5.26,
+        "scored_by": 792,
+        "watching": 2090,
+        "completed": 1,
+        "on_hold": 131,
+        "dropped": 812,
+        "plan_to_watch": 2324
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "5fcd8fbe1a9c2ec1ef9ff3939cf6464e64ce05b0e538b0c5a6eeb90c83fb27d9"
+    },
+    {
+      "mal_id": 64430,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:17.557301+00:00",
+      "observed_at": "2026-12-15T06:46:17.557315+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yuruyuru Zukan",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "07:00"
+        },
+        "source": "picture_book"
+      },
+      "metrics": {
+        "members": 294,
+        "score": null,
+        "scored_by": 19,
+        "watching": 42,
+        "completed": 0,
+        "on_hold": 8,
+        "dropped": 51,
+        "plan_to_watch": 193
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3eb9b2a9c755301839b85a3e4a3519add76ccbcd0260b9941a660772302aa7e2"
+    },
+    {
+      "mal_id": 64503,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:18.942148+00:00",
+      "observed_at": "2026-12-15T06:46:18.942161+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-11",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "17:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 23403,
+        "score": 7.47,
+        "scored_by": 1797,
+        "watching": 8593,
+        "completed": 4,
+        "on_hold": 426,
+        "dropped": 231,
+        "plan_to_watch": 14147
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a0b7d0961307079c869cf6091bd69998d52a51a1e89fa2ea52af05e414e22277"
+    },
+    {
+      "mal_id": 64505,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:20.309170+00:00",
+      "observed_at": "2026-12-15T06:46:20.309185+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Diamond no Ace: Act II Second Season Part 2",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-11",
+      "metadata": {
+        "end_date": "2026-12-27",
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "17:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 11904,
+        "score": 7.96,
+        "scored_by": 1187,
+        "watching": 5681,
+        "completed": 9,
+        "on_hold": 126,
+        "dropped": 146,
+        "plan_to_watch": 5941
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a08acd2e3cf0bd8ee833736842472bf96321928001f49ca7d7c0b11744e8d2a8"
+    },
+    {
+      "mal_id": 64534,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:21.666053+00:00",
+      "observed_at": "2026-12-15T06:46:21.666067+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Koori no Jouheki 2nd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-02",
+      "metadata": {
+        "end_date": "2026-12-24",
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "23:56"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 87117,
+        "score": 8.46,
+        "scored_by": 15510,
+        "watching": 55550,
+        "completed": 123,
+        "on_hold": 908,
+        "dropped": 465,
+        "plan_to_watch": 30057
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "27815334938e27060fe4b46c96081eeb01289275ccc1e23b3aabc05d311f8f4a"
+    },
+    {
+      "mal_id": 64717,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:23.046679+00:00",
+      "observed_at": "2026-12-15T06:46:23.046694+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yuusanchi! from Yuu-hachi",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "11:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 438,
+        "score": null,
+        "scored_by": 50,
+        "watching": 131,
+        "completed": 0,
+        "on_hold": 12,
+        "dropped": 100,
+        "plan_to_watch": 195
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "83ea97e9883ad389ad9151e00b07ae76367d3f5fab230458621aa5e4e12dc95c"
+    },
+    {
+      "mal_id": 64718,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:24.825760+00:00",
+      "observed_at": "2026-12-15T06:46:24.825773+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ghost Meets Gal!",
+      "airing_status": "currently_airing",
+      "start_date": "2026-09-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "08:00"
+        },
+        "source": "4_koma_manga"
+      },
+      "metrics": {
+        "members": 4459,
+        "score": 5.96,
+        "scored_by": 359,
+        "watching": 1529,
+        "completed": 1,
+        "on_hold": 106,
+        "dropped": 271,
+        "plan_to_watch": 2552
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "11ee3c4d8f994d257debe716c4bd7d06eecae7a5dffce93a4ce1997b8c7bd13b"
+    },
+    {
+      "mal_id": 64789,
+      "source": "mal_official",
+      "retrieved_at": "2026-12-15T06:46:26.197048+00:00",
+      "observed_at": "2026-12-15T06:46:26.197060+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Nezumi-kun no Chokki (TV) 2nd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2026-10-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "09:30"
+        },
+        "source": "picture_book"
+      },
+      "metrics": {
+        "members": 150,
+        "score": null,
+        "scored_by": 8,
+        "watching": 27,
+        "completed": 0,
+        "on_hold": 6,
+        "dropped": 51,
+        "plan_to_watch": 66
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "92587ae3c082a9e6479f85a71d45daa8ba8fbf923bb98c128425acaab0dc7831"
     }
   ],
   "runs": [
@@ -279510,6 +281775,49 @@
       "usable_new_records": 0,
       "stopped_reason": "consecutive_failures",
       "finished_at": "2026-12-14T09:59:16.214867+00:00"
+    },
+    {
+      "started_at": "2026-12-15T06:44:51.434291+00:00",
+      "source": "mal",
+      "expected": 69,
+      "attempted": 69,
+      "successes": 69,
+      "errors": [],
+      "usable_new_records": 69,
+      "finished_at": "2026-12-15T06:46:27.437590+00:00"
+    },
+    {
+      "started_at": "2026-12-15T06:46:29.494679+00:00",
+      "source": "jikan_favorites",
+      "expected": 69,
+      "attempted": 3,
+      "successes": 0,
+      "errors": [
+        {
+          "mal_id": 52480,
+          "endpoint": "detail",
+          "http_status": null,
+          "error": "URLError",
+          "at": "2026-12-15T06:46:49.723407+00:00"
+        },
+        {
+          "mal_id": 53913,
+          "endpoint": "detail",
+          "http_status": null,
+          "error": "URLError",
+          "at": "2026-12-15T06:47:10.990930+00:00"
+        },
+        {
+          "mal_id": 54344,
+          "endpoint": "detail",
+          "http_status": null,
+          "error": "URLError",
+          "at": "2026-12-15T06:47:32.254999+00:00"
+        }
+      ],
+      "usable_new_records": 0,
+      "stopped_reason": "consecutive_failures",
+      "finished_at": "2026-12-15T06:47:32.255071+00:00"
     }
   ],
   "source_access_checks": [
