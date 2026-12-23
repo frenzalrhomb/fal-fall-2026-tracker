@@ -1,0 +1,566 @@
+{
+  "season": "winter_2027",
+  "observed_date": "2026-12-23",
+  "source": "user_saved_fal_registration_html",
+  "timestamp_precision": "date_only",
+  "roster": [
+    {
+      "mal_id": 63139,
+      "title": "Sakamoto Days 2nd Season",
+      "members": 73737,
+      "premiere_date_jst": "2027-01-19",
+      "fal_id": 838,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 61035,
+      "title": "Kininatteru Hito ga Otoko ja Nakatta",
+      "members": 65164,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 840,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63193,
+      "title": "One Punch Man 3 Part 2",
+      "members": 59073,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 839,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 59928,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "members": 56129,
+      "premiere_date_jst": "2027-01-14",
+      "fal_id": 841,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 63822,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "members": 39079,
+      "premiere_date_jst": "2027-01-13",
+      "fal_id": 842,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 64524,
+      "title": "Marriagetoxin 2nd Season",
+      "members": 36052,
+      "premiere_date_jst": "2027-01-05",
+      "fal_id": 843,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 65032,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "members": 34214,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 844,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 62989,
+      "title": "Kakunaru Ue wa",
+      "members": 32597,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 845,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63174,
+      "title": "Jirai nan desu ka? Chihara-san",
+      "members": 28686,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 847,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 61304,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+      "members": 26461,
+      "premiere_date_jst": "2027-01-06",
+      "fal_id": 846,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 61015,
+      "title": "Himekishi-sama no Himo",
+      "members": 25519,
+      "premiere_date_jst": "2027-01-03",
+      "fal_id": 850,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63419,
+      "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "members": 23796,
+      "premiere_date_jst": "2027-01-04",
+      "fal_id": 849,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 63632,
+      "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "members": 23076,
+      "premiere_date_jst": "2027-01-01",
+      "fal_id": 848,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 60253,
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "members": 21717,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 851,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62100,
+      "title": "Hirayasumi",
+      "members": 21231,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 853,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64439,
+      "title": "Akane-banashi 2nd Season",
+      "members": 17887,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 852,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 62311,
+      "title": "Kekkaishi no Ichirinka",
+      "members": 17315,
+      "premiere_date_jst": "2027-01-06",
+      "fal_id": 856,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63215,
+      "title": "Historie",
+      "members": 17051,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 855,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63640,
+      "title": "Bless",
+      "members": 16614,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 857,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63885,
+      "title": "The Fable 2nd Season",
+      "members": 16037,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 854,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 62808,
+      "title": "Isshiki-san wa Koi wo Shiritai.",
+      "members": 15177,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 858,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64555,
+      "title": "Murciélago",
+      "members": 13068,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 859,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64374,
+      "title": "Dengeki Daisy",
+      "members": 12259,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 860,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64950,
+      "title": "Shishite Ikiru SSS-kyuu Hunter",
+      "members": 11771,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 866,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63763,
+      "title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "members": 11694,
+      "premiere_date_jst": "2027-01-04",
+      "fal_id": 863,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "members": 11405,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 868,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63476,
+      "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "members": 11378,
+      "premiere_date_jst": "2027-01-01",
+      "fal_id": 862,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 61135,
+      "title": "Giant Ojousama",
+      "members": 10521,
+      "premiere_date_jst": "2027-01-12",
+      "fal_id": 865,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62483,
+      "title": "Kaze wo Tsugumono",
+      "members": 9508,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 867,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62188,
+      "title": "Kaketa Tsuki no Mercedes",
+      "members": 9289,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 871,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62605,
+      "title": "Matsurika Kanriden",
+      "members": 9280,
+      "premiere_date_jst": "2027-01-05",
+      "fal_id": 869,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64467,
+      "title": "Sudachi no Maoujou",
+      "members": 8859,
+      "premiere_date_jst": "2027-01-04",
+      "fal_id": 872,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 61324,
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "members": 8829,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 864,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 65025,
+      "title": "Neko to Ryuu 2nd Season",
+      "members": 8375,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 870,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 61756,
+      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "members": 7728,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 874,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63730,
+      "title": "Isekai Tensei Soudouki",
+      "members": 7484,
+      "premiere_date_jst": "2027-01-06",
+      "fal_id": 875,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64600,
+      "title": "Kizuguchi to Houtai",
+      "members": 7150,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 877,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63256,
+      "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+      "members": 6967,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 879,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 62580,
+      "title": "Shin Samurai-den Yaiba: Kaguya-hen",
+      "members": 6466,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 873,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 63998,
+      "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "members": 6321,
+      "premiere_date_jst": "2027-01-04",
+      "fal_id": 882,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64665,
+      "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "members": 6024,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 883,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63706,
+      "title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
+      "members": 5989,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 885,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64608,
+      "title": "Toratsugumi: Tsugumi Project",
+      "members": 5804,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 889,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 61282,
+      "title": "Ore to Yuu-nii!",
+      "members": 5475,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 880,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63851,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "members": 5356,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 878,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 63970,
+      "title": "Pen to Wappa to Jijitsukon",
+      "members": 5272,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 881,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 63424,
+      "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "members": 4603,
+      "premiere_date_jst": "2027-01-09",
+      "fal_id": 888,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 60549,
+      "title": "Arcanadea",
+      "members": 4232,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 886,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64782,
+      "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "members": 4050,
+      "premiere_date_jst": "2027-01-11",
+      "fal_id": 891,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65078,
+      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "members": 3682,
+      "premiere_date_jst": "2027-01-05",
+      "fal_id": 892,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 60555,
+      "title": "Ramen Akaneko: Sono Ni",
+      "members": 3294,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 887,
+      "restricted": false,
+      "sequel": true
+    },
+    {
+      "mal_id": 63038,
+      "title": "Charisma",
+      "members": 3185,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 890,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65437,
+      "title": "Isekai Douraku ni Akitara",
+      "members": 3183,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 895,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64906,
+      "title": "Aoharu Once More",
+      "members": 2573,
+      "premiere_date_jst": "2027-01-08",
+      "fal_id": 894,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64466,
+      "title": "Nabe ni Tama wo Ukenagara",
+      "members": 2482,
+      "premiere_date_jst": "2027-01-06",
+      "fal_id": 893,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65053,
+      "title": "Shin Oishinbo",
+      "members": 1217,
+      "premiere_date_jst": "2027-01-05",
+      "fal_id": 897,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65584,
+      "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "members": 905,
+      "premiere_date_jst": "2027-01-07",
+      "fal_id": 901,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 57821,
+      "title": "Wanpaku! Touken Ranbu",
+      "members": 584,
+      "premiere_date_jst": "2027-01-06",
+      "fal_id": 899,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64746,
+      "title": "Komadori Mofmof Parade",
+      "members": 341,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 900,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65423,
+      "title": "Peropero★Sparkles",
+      "members": 183,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 903,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 64744,
+      "title": "Josemaru",
+      "members": 180,
+      "premiere_date_jst": "2027-01-10",
+      "fal_id": 902,
+      "restricted": false,
+      "sequel": false
+    },
+    {
+      "mal_id": 65601,
+      "title": "Neko Neko Sangokushi",
+      "members": 70,
+      "premiere_date_jst": "2027-01-18",
+      "fal_id": 904,
+      "restricted": false,
+      "sequel": false
+    }
+  ]
+}
