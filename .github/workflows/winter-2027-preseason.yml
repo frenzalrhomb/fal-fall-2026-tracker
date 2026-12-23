@@ -8,6 +8,7 @@ on:
       - 'winter_2027/discover_youtube.py'
       - 'winter_2027/collect_context.py'
       - 'winter_2027/youtube_registry.json'
+      - 'winter_2027/youtube_web_discovery.json'
       - '.github/workflows/winter-2027-preseason.yml'
   schedule:
     - cron: '17 9,17 * 12,1 *'
