@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "snapshots": [],
+  "runs": [
+    {
+      "source": "youtube",
+      "started_at": "2026-12-23T12:26:20.767127+00:00",
+      "expected": 3,
+      "successes": 3,
+      "errors": [],
+      "finished_at": "2026-12-23T12:26:23.356380+00:00"
+    }
+  ],
+  "paused": {},
+  "youtube_observations": [
+    {
+      "video_id": "2KPFnP1othM",
+      "mal_ids": [
+        61035
+      ],
+      "observed_at": "2026-12-23T12:26:21.533883+00:00",
+      "url": "https://www.youtube.com/watch?v=2KPFnP1othM",
+      "video_title": "The Guy She Was Interested In Wasn't a Guy at All | Official Trailer | Crunchyroll",
+      "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
+      "channel_title": "Crunchyroll",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "default_language": "en",
+      "default_audio_language": "ja",
+      "video_text_language_bucket": "english",
+      "published_at": "2026-10-08T20:06:09Z",
+      "region_restriction": {
+        "blocked": [
+          "JP"
+        ]
+      },
+      "view_count": 8819006,
+      "like_count": 221047,
+      "comment_count": 4069,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 99,
+          "language_counts": {
+            "english": 95,
+            "japanese": 0,
+            "other": 5,
+            "ambiguous": 0
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 92,
+          "language_counts": {
+            "english": 67,
+            "japanese": 0,
+            "other": 21,
+            "ambiguous": 12
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official Crunchyroll trailer; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "AcUK2UCwxrk",
+      "mal_ids": [
+        64950
+      ],
+      "observed_at": "2026-12-23T12:26:22.329802+00:00",
+      "url": "https://www.youtube.com/watch?v=AcUK2UCwxrk",
+      "video_title": "TVアニメ『死して生きるSSS級ハンター』本PV｜2027年1月6日放送開始",
+      "channel_id": "UCdzAULVFl59kleJife9ck-A",
+      "channel_title": "HAYATE Inc.チャンネル",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "default_language": "ja",
+      "default_audio_language": null,
+      "video_text_language_bucket": "japanese",
+      "published_at": "2026-12-09T09:00:22Z",
+      "region_restriction": null,
+      "view_count": 938290,
+      "like_count": 1754,
+      "comment_count": 137,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 99,
+          "unique_commenters": 96,
+          "language_counts": {
+            "english": 40,
+            "japanese": 31,
+            "other": 20,
+            "ambiguous": 8
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 97,
+          "language_counts": {
+            "english": 43,
+            "japanese": 32,
+            "other": 18,
+            "ambiguous": 7
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official main PV; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "C6ecZk2mHqA",
+      "mal_ids": [
+        64950
+      ],
+      "observed_at": "2026-12-23T12:26:23.105465+00:00",
+      "url": "https://www.youtube.com/watch?v=C6ecZk2mHqA",
+      "video_title": "TVアニメ『死して生きるSSS級ハンター』第2弾PV｜2027年1月放送",
+      "channel_id": "UCdzAULVFl59kleJife9ck-A",
+      "channel_title": "HAYATE Inc.チャンネル",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "default_language": "ja",
+      "default_audio_language": null,
+      "video_text_language_bucket": "japanese",
+      "published_at": "2026-10-11T01:30:00Z",
+      "region_restriction": null,
+      "view_count": 35067,
+      "like_count": 500,
+      "comment_count": 53,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 40,
+          "unique_commenters": 39,
+          "language_counts": {
+            "english": 13,
+            "japanese": 13,
+            "other": 13,
+            "ambiguous": 1
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 40,
+          "unique_commenters": 39,
+          "language_counts": {
+            "english": 13,
+            "japanese": 13,
+            "other": 13,
+            "ambiguous": 1
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official second PV; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    }
+  ]
+}
