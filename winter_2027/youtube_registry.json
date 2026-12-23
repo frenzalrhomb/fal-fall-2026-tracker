@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "description": "Verified official uploads; initial subset, expand across all eligible titles.",
+  "videos": [
+    {
+      "mal_id": 61035,
+      "video_id": "2KPFnP1othM",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "verified_official": true,
+      "notes": "Official Crunchyroll trailer; Dec 23 research."
+    },
+    {
+      "mal_id": 64950,
+      "video_id": "AcUK2UCwxrk",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "verified_official": true,
+      "notes": "Official main PV; Dec 23 research."
+    },
+    {
+      "mal_id": 64950,
+      "video_id": "C6ecZk2mHqA",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "verified_official": true,
+      "notes": "Official second PV; Dec 23 research."
+    }
+  ]
+}
