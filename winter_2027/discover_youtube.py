@@ -137,6 +137,12 @@ def main():
     selected={}
     for (mid,vid),r in verified.items():
         selected[(mid,vid)]={"identity":"verified_official","publisher":r.get("publisher")}
+    web_path=ROOT/"youtube_web_discovery.json"
+    if web_path.exists():
+        for title in json.loads(web_path.read_text())["titles"]:
+            for r in title["videos"]:
+                pair=(title["mal_id"],r["video_id"])
+                selected.setdefault(pair,{"identity":r["identity"],"publisher":r.get("publisher")})
     # Preserve search results even if excluded from tracking; never silently accept an
     # unrelated previous season, fan upload or a publisher merely claiming to be official.
     by_mid={}
@@ -206,12 +212,13 @@ def main():
     latest={}
     for r in data["observations"]:latest[(r["mal_id"],r["video_id"])]=r
     searched={s["mal_id"] for s in data["searches"] if s["status"]=="success"}
+    web_searched=len(json.loads(web_path.read_text())["titles"]) if web_path.exists() else 0
     found={mid for mid,vid in latest}
     verified_titles={mid for (mid,vid),r in latest.items() if r["identity"]=="verified_official"}
     native={s["mal_id"] for s in data["searches"] if s["status"]=="success" and s["market"]=="native"}
     english={s["mal_id"] for s in data["searches"] if s["status"]=="success" and s["market"]=="english"}
     lines=["# Winter 2027 trailer discovery","",
-        f"Searched titles: {len(searched)}/{len(roster)}; native pass: {len(native)}; English pass: {len(english)}.",
+        f"API-searched titles: {len(searched)}/{len(roster)}; native pass: {len(native)}; English pass: {len(english)}; individual web searches: {web_searched}/{len(roster)}.",
         f"Titles with measured videos: {len(found)}/{len(roster)}; verified official titles: {len(verified_titles)}; distinct measured videos: {len({v for m,v in latest})}.",
         f"Most recent run: {data['runs'][-1]['finished_at']}; search attempts today (Pacific): {used}/{MAX_SEARCH_PER_DAY}.",
         "Candidates are not verified; historical views and comment language samples are not unique viewers. No result means not found, not no trailer.","",
