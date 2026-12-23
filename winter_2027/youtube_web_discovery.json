@@ -1064,7 +1064,22 @@
       "mal_id": 64782,
       "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
       "search_status": "searched",
-      "videos": []
+      "videos": [
+        {
+          "video_id": "dRYjeN1IDcA",
+          "publisher": "Pony Canyon",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=dRYjeN1IDcA",
+          "source_url": "https://news.ponycanyon.co.jp/2026/12/129054"
+        },
+        {
+          "video_id": "ArgPiBXOZew",
+          "publisher": "Pony Canyon",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=ArgPiBXOZew",
+          "source_url": "https://news.ponycanyon.co.jp/2026/12/129054"
+        }
+      ]
     },
     {
       "mal_id": 65078,
@@ -1139,7 +1154,22 @@
       "mal_id": 64906,
       "title": "Aoharu Once More",
       "search_status": "searched",
-      "videos": []
+      "videos": [
+        {
+          "video_id": "zydSyuyy0q8",
+          "publisher": "Official anime site",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=zydSyuyy0q8",
+          "source_url": "https://animationid.com/aoharuoncemore/"
+        },
+        {
+          "video_id": "CFt-HcAYCvY",
+          "publisher": "Official anime site",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=CFt-HcAYCvY",
+          "source_url": "https://animationid.com/aoharuoncemore/"
+        }
+      ]
     },
     {
       "mal_id": 64466,
@@ -1194,7 +1224,9 @@
       "mal_id": 57821,
       "title": "Wanpaku! Touken Ranbu",
       "search_status": "searched",
-      "videos": []
+      "videos": [],
+      "notes": "Official promotional movie released December 7 and confirmed on official site; YouTube ID not established.",
+      "source_url": "https://touken-ranbu.athree3pr.com/"
     },
     {
       "mal_id": 64746,
@@ -1214,7 +1246,15 @@
       "mal_id": 65423,
       "title": "Peropero★Sparkles",
       "search_status": "searched",
-      "videos": []
+      "videos": [
+        {
+          "video_id": "c_BSOlzYNyE",
+          "publisher": "TV Tokyo official anime site",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=c_BSOlzYNyE",
+          "source_url": "https://www.tv-tokyo.co.jp/anime/peroperosparkles/news/index.html"
+        }
+      ]
     },
     {
       "mal_id": 64744,
