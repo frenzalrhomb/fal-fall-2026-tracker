@@ -25,6 +25,38 @@
       "channel_market": "japanese",
       "verified_official": true,
       "notes": "Official second PV; Dec 23 research."
+    },
+    {
+      "mal_id": 63139,
+      "video_id": "EwWkyHaSmkE",
+      "publisher": "Netflix Anime",
+      "channel_market": "english_global",
+      "verified_official": true,
+      "notes": "Verified official trailer from December 23 research."
+    },
+    {
+      "mal_id": 63632,
+      "video_id": "pm0sk3Mx1a0",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "verified_official": true,
+      "notes": "Verified official trailer from December 23 research."
+    },
+    {
+      "mal_id": 62989,
+      "video_id": "YkAwZkeBAJg",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "verified_official": true,
+      "notes": "Verified official trailer from December 23 research."
+    },
+    {
+      "mal_id": 64524,
+      "video_id": "ZomfvjCytlY",
+      "publisher": "Bandai Namco Filmworks Channel",
+      "channel_market": "japanese",
+      "verified_official": true,
+      "notes": "Verified official trailer from December 23 research."
     }
   ]
 }
