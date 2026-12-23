@@ -1,0 +1,1248 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-23",
+  "method": "Individual web searches for all eligible titles plus native-language followups. Exclude unrelated seasons, season-wide compilations, unofficial reuploads, and livestream announcements. Cached counts not a precise live snapshot.",
+  "titles": [
+    {
+      "mal_id": 63139,
+      "title": "Sakamoto Days 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "EwWkyHaSmkE",
+          "video_title": "SAKAMOTO DAYS Season 2 | Official Trailer | Netflix Anime",
+          "publisher": "Netflix Anime",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=EwWkyHaSmkE",
+          "published_at": "2026-11-27",
+          "views": 2221283,
+          "likes": 26000
+        },
+        {
+          "video_id": "mBHmbRKY7LE",
+          "video_title": "TVアニメ『SAKAMOTO DAYS』第2期 メインPV第2弾｜Season 2 Main Trailer 2｜2027.01.18 ON AIR",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=mBHmbRKY7LE"
+        }
+      ]
+    },
+    {
+      "mal_id": 61035,
+      "title": "Kininatteru Hito ga Otoko ja Nakatta",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "qWJo5abhQ08",
+          "video_title": "TVアニメ『気になってる人が男じゃなかった』ティザーPV | 2027.01.ON AIR",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=qWJo5abhQ08"
+        }
+      ]
+    },
+    {
+      "mal_id": 63193,
+      "title": "One Punch Man 3 Part 2",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "VR9MRmP2GF8",
+          "video_title": "アニメ『ワンパンマン』第3期第2クールPV第1弾 | One-Punch Man Season 3 Part 2 PV1 [English sub]",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=VR9MRmP2GF8"
+        },
+        {
+          "video_id": "iOFHoZWeEw4",
+          "video_title": "Official Season 3 Part 2 Trailer | One-Punch Man | VIZ",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=iOFHoZWeEw4"
+        }
+      ]
+    },
+    {
+      "mal_id": 59928,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "f57L5B90WSM",
+          "video_title": "【Theme Song Revealed】\"Spice and Wolf: MERCHANT MEETS THE WISE WOLF\" S2 Trailer / 2027.01.13, 24:00～",
+          "publisher": "TOHO animation",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=f57L5B90WSM",
+          "published_at": "2026-12-02",
+          "views": 229726,
+          "likes": 3500
+        },
+        {
+          "video_id": "e8Heas5oYOw",
+          "video_title": "[Teaser Trailer] TV Anime \"Spice and Wolf: MERCHANT MEETS THE WISE WOLF\" Season 2/On Air in 2027",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=e8Heas5oYOw"
+        }
+      ]
+    },
+    {
+      "mal_id": 63822,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "cYa9xrbOYZU",
+          "video_title": "Cheat Skill Season 2 | Official Trailer | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=cYa9xrbOYZU",
+          "published_at": "2026-12-06",
+          "views": 463808,
+          "likes": 6700
+        },
+        {
+          "video_id": "twGVFfRI-7s",
+          "video_title": "TVアニメ『異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season』 PV第1弾 | 2027年1月より放送・配信開始",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=twGVFfRI-7s"
+        }
+      ]
+    },
+    {
+      "mal_id": 64524,
+      "title": "Marriagetoxin 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "ssp3tY8SbPE",
+          "video_title": "MARRIAGETOXIN Season 2 Main PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=ssp3tY8SbPE",
+          "published_at": "2026-12-01",
+          "views": 460422,
+          "likes": 7900
+        },
+        {
+          "video_id": "ZomfvjCytlY",
+          "video_title": "TVアニメ『マリッジトキシン』第2期メインPV",
+          "publisher": "Bandai Namco Filmworks Channel",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=ZomfvjCytlY",
+          "published_at": "2026-12-01",
+          "views": 675135,
+          "likes": 6100
+        }
+      ]
+    },
+    {
+      "mal_id": 65032,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "jJKK3qoVlCI",
+          "video_title": "TV Anime \"Though I Am an Inept Villainess\" Second Cour Teaser Trailer",
+          "publisher": "TOHO animation",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=jJKK3qoVlCI",
+          "published_at": "2026-10-23",
+          "views": 1746912,
+          "likes": 20000
+        },
+        {
+          "video_id": "qtIKkR-RIm4",
+          "video_title": "TV Anime \"Though I Am an Inept Villainess\" Second Cour Pre-Broadcast Trailer",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=qtIKkR-RIm4"
+        }
+      ]
+    },
+    {
+      "mal_id": 62989,
+      "title": "Kakunaru Ue wa",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "95LE9JQNpRI",
+          "video_title": "TVアニメ「描くなるうえは」メインPV【2027年1月8日より毎週金曜24:30から放送】",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=95LE9JQNpRI",
+          "published_at": "2026-11-25",
+          "views": 186653,
+          "likes": 4700
+        },
+        {
+          "video_id": "u05QQa7wun4",
+          "video_title": "【2027年1月放送】TVアニメ「描くなるうえは」第1弾PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=u05QQa7wun4",
+          "published_at": "2026-09-24",
+          "views": 283038,
+          "likes": 5000
+        }
+      ]
+    },
+    {
+      "mal_id": 63174,
+      "title": "Jirai nan desu ka? Chihara-san",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "7E3wnk_UAy0",
+          "video_title": "TVアニメ「地雷なんですか？地原さん』」Main PV | 2027.01.07 MBS/TBS系28局にて全国同時放送",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=7E3wnk_UAy0"
+        },
+        {
+          "video_id": "9MXzPz2cOYk",
+          "video_title": "「Are You a Jilai Girl. Chihara-san?」 starts broadcasting in January 2027",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=9MXzPz2cOYk"
+        }
+      ]
+    },
+    {
+      "mal_id": 61304,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "OOHTPQCmfYA",
+          "video_title": "TV Anime \"Kuroiwa Medaka Doesn't Understand My Cuteness Season 2\" Teaser PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=OOHTPQCmfYA",
+          "published_at": "2026-05-14",
+          "views": 248580,
+          "likes": 8200
+        }
+      ]
+    },
+    {
+      "mal_id": 61015,
+      "title": "Himekishi-sama no Himo",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "yavypPvVcnw",
+          "video_title": "TVアニメ『姫騎士様のヒモ』メインPV第1弾",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=yavypPvVcnw",
+          "published_at": "2026-10-03",
+          "views": 2117409,
+          "likes": 15000
+        },
+        {
+          "video_id": "HHkhpN-DwxM",
+          "video_title": "TVアニメ『姫騎士様のヒモ』ティザーPV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=HHkhpN-DwxM",
+          "published_at": "2026-06-29",
+          "views": 280873,
+          "likes": 5200
+        }
+      ]
+    },
+    {
+      "mal_id": 63419,
+      "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "RLMGjNFwfnI",
+          "video_title": "【公式】アニメ「魔入りました！入間くん if Episode of 魔フィア」予告映像",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=RLMGjNFwfnI",
+          "published_at": "2026-12-18",
+          "views": 188325,
+          "likes": 6200
+        }
+      ]
+    },
+    {
+      "mal_id": 63632,
+      "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "9tMmoeKQe68",
+          "video_title": "《Lord of Mysteries Season 2》 - PV",
+          "publisher": "Muse Asia",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=9tMmoeKQe68",
+          "published_at": "2026-12-06",
+          "views": 93913,
+          "likes": 2100
+        },
+        {
+          "video_id": "pm0sk3Mx1a0",
+          "video_title": "Lord of Mysteries Season 2 | Official Trailer | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=pm0sk3Mx1a0",
+          "published_at": "2026-12-06",
+          "views": 1311367,
+          "likes": 30000
+        }
+      ]
+    },
+    {
+      "mal_id": 60253,
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "9EdDQ2QNmEs",
+          "video_title": "TVアニメ『異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー』PV第1弾│",
+          "publisher": "isekai channel @バンダイナムコフィルムワークス",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=9EdDQ2QNmEs"
+        },
+        {
+          "video_id": "xQ6qdEHfIaQ",
+          "video_title": "TVアニメ『異世界マンチキン －HP1のままで最強最速ダンジョン攻略－』PV第2弾│2027年1月7日放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=xQ6qdEHfIaQ",
+          "published_at": "2026-11-17",
+          "views": 79063,
+          "likes": 1200
+        }
+      ]
+    },
+    {
+      "mal_id": 62100,
+      "title": "Hirayasumi",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "UcqvcRTlY8M",
+          "video_title": "Hirayasumi | Official Trailer | Netflix Anime",
+          "publisher": "Netflix Anime",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=UcqvcRTlY8M",
+          "published_at": "2026-12-06",
+          "views": 999127,
+          "likes": 18000
+        },
+        {
+          "video_id": "3uHJk9TRiV4",
+          "video_title": "ひらやすみ | 予告編 | Netflix Japan",
+          "publisher": "Netflix Japan",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=3uHJk9TRiV4",
+          "published_at": "2026-12-06",
+          "views": 156244,
+          "likes": 1400
+        }
+      ]
+    },
+    {
+      "mal_id": 64439,
+      "title": "Akane-banashi 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "ReQ3j3cldMc",
+          "video_title": "TV Anime “Akane-banashi” Season 2 Main Trailer ｜ Premieres January 9, 2027!",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=ReQ3j3cldMc",
+          "published_at": "2026-12-19",
+          "views": 14527,
+          "likes": 702
+        },
+        {
+          "video_id": "3Cucmh-mK24",
+          "video_title": "Akane-Banashi: Season 2 | Official Teaser | Netflix Anime",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=3Cucmh-mK24"
+        }
+      ]
+    },
+    {
+      "mal_id": 62311,
+      "title": "Kekkaishi no Ichirinka",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "QCC-PqpQCCo",
+          "video_title": "TVアニメ『結界師の一輪華』ティザーPV｜2027年1月放送開始",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=QCC-PqpQCCo"
+        },
+        {
+          "video_id": "X6R__ZiTM2Y",
+          "video_title": "【結界師の一輪華】メインPV｜OP主題歌 なにわ男子『一輪華』",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y"
+        }
+      ]
+    },
+    {
+      "mal_id": 63215,
+      "title": "Historie",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "MSYV142dqsg",
+          "video_title": "TV Animation “Historie” Second PV",
+          "publisher": "MBS Animation 公式チャンネル",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=MSYV142dqsg",
+          "published_at": "2026-11-24",
+          "views": 512212,
+          "likes": 4600
+        },
+        {
+          "video_id": "GM1Y206Unwg",
+          "video_title": "TV Animation “Historie” First PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=GM1Y206Unwg",
+          "published_at": "2026-05-25",
+          "views": 672240,
+          "likes": 8000
+        }
+      ]
+    },
+    {
+      "mal_id": 63640,
+      "title": "Bless",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "t5rzce-3_OQ",
+          "video_title": "BLESS | Official Teaser | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=t5rzce-3_OQ",
+          "published_at": "2026-10-22",
+          "views": 375015,
+          "likes": 8900
+        },
+        {
+          "video_id": "ReaOTTRlJw0",
+          "video_title": "BLESS | Official Trailer | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=ReaOTTRlJw0",
+          "published_at": "2026-12-11",
+          "views": 1050609,
+          "likes": 34000
+        }
+      ]
+    },
+    {
+      "mal_id": 63885,
+      "title": "The Fable 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "VoZ43A3XE-Q",
+          "video_title": "TVアニメ『ザ・ファブル』第2期 ティザーPV【日本テレビ系にて2027年1月より放送──‼︎】",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=VoZ43A3XE-Q"
+        },
+        {
+          "video_id": "1qNTgdkMDLM",
+          "video_title": "TVアニメ『ザ・ファブル』第2期 本PV vol.1【2027年1月9日（土）より毎週土曜24時55分から日本テレビ系にて順次全国放送──‼︎】",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=1qNTgdkMDLM"
+        }
+      ]
+    },
+    {
+      "mal_id": 62808,
+      "title": "Isshiki-san wa Koi wo Shiritai.",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "Kpa0x8lAjr0",
+          "video_title": "\"Isshiki-san Wants to Know Love\" TV commercial",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=Kpa0x8lAjr0",
+          "published_at": "2026-12-15",
+          "views": 68355,
+          "likes": 1600
+        },
+        {
+          "video_id": "M4Hd-y86hIs",
+          "video_title": "TVアニメ『一式さんは恋を知りたい。』ティザーPV|2027年1月放送開始",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=M4Hd-y86hIs"
+        }
+      ]
+    },
+    {
+      "mal_id": 64555,
+      "title": "Murciélago",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "CJSnuR0ZxyU",
+          "video_title": "MURCIÉLAGO | Main PV Released | Broadcasting Starts Saturday, January 9, 2027!",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=CJSnuR0ZxyU"
+        },
+        {
+          "video_id": "hpgnQtFWjes",
+          "video_title": "Murciélago | Teaser | Coming Jan 2027 to HIDIVE",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=hpgnQtFWjes"
+        }
+      ]
+    },
+    {
+      "mal_id": 64374,
+      "title": "Dengeki Daisy",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "QFz7Rzn7Cdk",
+          "video_title": "Dengeki Daisy | Official Teaser | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=QFz7Rzn7Cdk",
+          "published_at": "2026-07-03",
+          "views": 74917,
+          "likes": 4400
+        },
+        {
+          "video_id": "QwcQ0mZb1nY",
+          "video_title": "Dengeki Daisy | Offizieller Trailer – OmU",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=QwcQ0mZb1nY",
+          "published_at": "2026-07-14",
+          "views": 1369,
+          "likes": 58
+        }
+      ]
+    },
+    {
+      "mal_id": 64950,
+      "title": "Shishite Ikiru SSS-kyuu Hunter",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "O0t7qKLUDQg",
+          "video_title": "SSS-Class Revival Hunter | Official Teaser 2 | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=O0t7qKLUDQg",
+          "published_at": "2026-10-10",
+          "views": 2108664,
+          "likes": 20000
+        }
+      ]
+    },
+    {
+      "mal_id": 63763,
+      "title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "Glbj6ELFK18",
+          "video_title": "TVアニメ『雑用付与術師が自分の最強に気付くまで』第1弾PV｜2027年1月から放送開始",
+          "publisher": "StarryCube 公式チャンネル",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=Glbj6ELFK18"
+        },
+        {
+          "video_id": "yqvAv5li9Pw",
+          "video_title": "TVアニメ『雑用付与術師が自分の最強に気付くまで』第2弾PV｜2027.1.4ON AIR｜LiSA「Ecstatic Buffer」",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=yqvAv5li9Pw",
+          "published_at": "2026-10-08",
+          "views": 421755,
+          "likes": 1100
+        }
+      ]
+    },
+    {
+      "mal_id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "B-F4BU0CzzI",
+          "video_title": "The Reincarnated Elf Left on a Journey to Master His Magic | Official Trailer | Crunchyroll",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=B-F4BU0CzzI",
+          "published_at": "2026-12-15",
+          "views": 175258,
+          "likes": 2900
+        }
+      ]
+    },
+    {
+      "mal_id": 63476,
+      "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "OL9U8xq13Jo",
+          "video_title": "【2027年1月放送】TVアニメ「おデブ悪女に転生したら、なぜかラスボス王子様に執着されています」第1弾PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=OL9U8xq13Jo"
+        },
+        {
+          "video_id": "FTug94f5v68",
+          "video_title": "TVアニメ「おデブ悪女に転生したら、なぜかラスボス王子様に執着されています」メインPV｜【2027年1月8日放送開始！】",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=FTug94f5v68"
+        }
+      ]
+    },
+    {
+      "mal_id": 61135,
+      "title": "Giant Ojousama",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "D9EYrJpxqNI",
+          "video_title": "Anime 『GIANT OJOSAMA』 – Main Trailer",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=D9EYrJpxqNI",
+          "published_at": "2026-12-03",
+          "views": 124751,
+          "likes": 2700
+        },
+        {
+          "video_id": "VgtnNPMtSe0",
+          "video_title": "Giant Ojosama | Main Trailer | Coming January 2027 to HIDIVE",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=VgtnNPMtSe0"
+        }
+      ]
+    },
+    {
+      "mal_id": 62483,
+      "title": "Kaze wo Tsugumono",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "VMJnMpyTC5o",
+          "video_title": "オリジナルTVアニメーション『風を継ぐもの』メインPV｜2027年1月10日（日）から放送開始",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=VMJnMpyTC5o"
+        },
+        {
+          "video_id": "V4jtmbW-sqA",
+          "video_title": "オリジナルTVアニメーション『風を継ぐもの』キャスト解禁PV第二弾",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=V4jtmbW-sqA"
+        }
+      ]
+    },
+    {
+      "mal_id": 62188,
+      "title": "Kaketa Tsuki no Mercedes",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "BeBqd3yuV9U",
+          "video_title": "TV Anime \"Mercedes of the Waning Moon\" PV 2 | Airing January 2027",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=BeBqd3yuV9U"
+        }
+      ]
+    },
+    {
+      "mal_id": 62605,
+      "title": "Matsurika Kanriden",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "UkiFIcxXTxk",
+          "video_title": "TVアニメ『茉莉花官吏伝』ティザービジュアル解禁PV｜2027年1月放送決定",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=UkiFIcxXTxk"
+        },
+        {
+          "video_id": "KM5nCIwvmbQ",
+          "video_title": "TV animation \"Tales of Matsurika: The Girl Who Never Forgets\" PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=KM5nCIwvmbQ",
+          "published_at": "2026-12-12",
+          "views": 469599,
+          "likes": 1200
+        }
+      ]
+    },
+    {
+      "mal_id": 64467,
+      "title": "Sudachi no Maoujou",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "zhjpTiaaC8U",
+          "video_title": "Main PV丨The Fledgling Demon Lord's Starter Shop",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=zhjpTiaaC8U",
+          "published_at": "2026-12-06",
+          "views": 253335,
+          "likes": 3900
+        }
+      ]
+    },
+    {
+      "mal_id": 61324,
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "95Xa2W6uq8E",
+          "video_title": "BanG Dream! MyGO!!!!! // Ave Mujica | Main Trailer",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=95Xa2W6uq8E"
+        }
+      ]
+    },
+    {
+      "mal_id": 65025,
+      "title": "Neko to Ryuu 2nd Season",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "PPBZK_tA8C0",
+          "video_title": "TV Anime \"The Cat and the Dragon\" Season 2 Trailer 2 [Airing & Streaming from January 2027!]",
+          "publisher": "宝島社公式",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=PPBZK_tA8C0"
+        }
+      ]
+    },
+    {
+      "mal_id": 61756,
+      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "5mxvOqtVwzs",
+          "video_title": "TVアニメ『ガチャを回して仲間を増やす　最強の美少女軍団を作り上げろ』メインPV第1弾|2027年1月7日(木)からTOKYO MXほかにて放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=5mxvOqtVwzs"
+        },
+        {
+          "video_id": "EmAwUt5QZug",
+          "video_title": "TVアニメ『ガチャを回して仲間を増やす　最強の美少女軍団を作り上げろ』ティザーPV|2027年1月放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=EmAwUt5QZug",
+          "published_at": "2026-07-03",
+          "views": 334793,
+          "likes": 1400
+        }
+      ]
+    },
+    {
+      "mal_id": 63730,
+      "title": "Isekai Tensei Soudouki",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "VOTBMA4yLzM",
+          "video_title": "\"Isekai Tensei Soudouki\" Promo CM | Broadcasting & Streaming Starts Wednesday, January 6, 2027!",
+          "publisher": "アルファポリス公式",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=VOTBMA4yLzM"
+        },
+        {
+          "video_id": "6iXEjuyhGNM",
+          "video_title": "Anime adaptation confirmed! TV commercial for \"Isekai Tensei Soudouki\" (Bald: Yusuke Kobayashi)",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=6iXEjuyhGNM",
+          "published_at": "2026-04-19",
+          "views": 1503,
+          "likes": 37
+        }
+      ]
+    },
+    {
+      "mal_id": 64600,
+      "title": "Kizuguchi to Houtai",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "DyimnIi9nJk",
+          "video_title": "TVアニメ『傷口と包帯』本PV",
+          "publisher": "ABC Animation Channel",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=DyimnIi9nJk",
+          "published_at": "2026-11-05",
+          "views": 340359,
+          "likes": 4600
+        },
+        {
+          "video_id": "sYUcOmm1pAk",
+          "video_title": "TVアニメ『傷口と包帯』ティザーPV「愛」編",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=sYUcOmm1pAk"
+        }
+      ]
+    },
+    {
+      "mal_id": 63256,
+      "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "inKTTHeuzds",
+          "video_title": "TVアニメ『冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する』ティザーPV/ 2027年1月放送決定",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=inKTTHeuzds"
+        }
+      ]
+    },
+    {
+      "mal_id": 62580,
+      "title": "Shin Samurai-den Yaiba: Kaguya-hen",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "tvlnX7dBve0",
+          "video_title": "TVアニメ「真･侍伝 YAIBA」第2期かぐや編 メインPV｜2027年1月9日（土）夕方5時30分放送開始！読売テレビ・日本テレビ系全国ネットにて！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=tvlnX7dBve0",
+          "published_at": "2026-12-11",
+          "views": 741499,
+          "likes": 3400
+        }
+      ]
+    },
+    {
+      "mal_id": 63998,
+      "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "FKMTWu5Lzok",
+          "video_title": "TVアニメ『アラフォー賢者の異世界生活日記』メインPV | 2027年1月4日(月)より放送・配信開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=FKMTWu5Lzok"
+        },
+        {
+          "video_id": "Y3dcKEXFC8M",
+          "video_title": "TVアニメ『アラフォー賢者の異世界生活日記』ティザーPV | 2027年1月より放送・配信開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=Y3dcKEXFC8M",
+          "published_at": "2026-09-17",
+          "views": 199619,
+          "likes": 1100
+        }
+      ]
+    },
+    {
+      "mal_id": 64665,
+      "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "ohwH_V7nhqE",
+          "video_title": "【メインPV】27年1月10日放送開始！｜TVアニメ『真の聖女である私は追放されました。だからこの国はもう終わりです』",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=ohwH_V7nhqE"
+        },
+        {
+          "video_id": "AgwEj6-rVdw",
+          "video_title": "【ティザーPV】TVアニメ『真の聖女である私は追放されました。だからこの国はもう終わりです』｜2027年1月放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=AgwEj6-rVdw"
+        }
+      ]
+    },
+    {
+      "mal_id": 63706,
+      "title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "KXRkR5KP_WA",
+          "video_title": "TVアニメ『ダン活』ティザーPV ｜ 2027年1月放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=KXRkR5KP_WA"
+        },
+        {
+          "video_id": "LLWWHSvOb1k",
+          "video_title": "TVアニメ『ダン活』メインPV ｜ 2027年1月9日（土）より放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=LLWWHSvOb1k"
+        }
+      ]
+    },
+    {
+      "mal_id": 64608,
+      "title": "Toratsugumi: Tsugumi Project",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "4q9Li59FBcY",
+          "video_title": "TVアニメ『虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－』メインPV｜2027年1月7日放送開始！｜OPテーマ：Mili「SHIMA」",
+          "publisher": "NBCUniversal Anime/Music",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=4q9Li59FBcY",
+          "published_at": "2026-12-03",
+          "views": 576258,
+          "likes": 2600
+        },
+        {
+          "video_id": "v79n9_MRLrk",
+          "video_title": "TVアニメ 『虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－』 Teaser PV",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=v79n9_MRLrk",
+          "published_at": "2026-07-13",
+          "views": 53709,
+          "likes": 776
+        }
+      ]
+    },
+    {
+      "mal_id": 61282,
+      "title": "Ore to Yuu-nii!",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "gVausulga54",
+          "video_title": "TV Anime \"Me and Yu-ni!\" Main PV | Premiering January 10, 2027 (Sun) at 10:00 PM!",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=gVausulga54"
+        },
+        {
+          "video_id": "D9XV4WQ7ok0",
+          "video_title": "TV Anime \"Yu-ni and I!\" Teaser PV | Premiering January 2027!",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=D9XV4WQ7ok0",
+          "published_at": "2026-08-21",
+          "views": 923999,
+          "likes": 45000
+        }
+      ]
+    },
+    {
+      "mal_id": 63851,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "5ejsy0KTY-Y",
+          "video_title": "【ストーリーティザー】TVアニメ『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』2027年1月10日(日)放送開始！",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=5ejsy0KTY-Y"
+        },
+        {
+          "video_id": "o1_YosA1cLU",
+          "video_title": "【TVアニメ映像初解禁！】スペシャルPV／TVアニメ『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』2027年1月10日(日)放送開始！",
+          "publisher": "(Love Live! hasu)蓮ノ空女学院スクールアイドルクラブ公式チャンネル",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=o1_YosA1cLU"
+        }
+      ]
+    },
+    {
+      "mal_id": 63970,
+      "title": "Pen to Wappa to Jijitsukon",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "pLuS4_5FziQ",
+          "video_title": "TVアニメ『ペンと手錠と事実婚』2027年1月9日(土)より放送開始！｜メインPV",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=pLuS4_5FziQ"
+        },
+        {
+          "video_id": "GpsgYnS0p8I",
+          "video_title": "TVアニメ『ペンと手錠と事実婚』2027年1月放送決定！｜ティザーPV",
+          "publisher": "KING AMUSEMENT CREATIVE official channel",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=GpsgYnS0p8I"
+        }
+      ]
+    },
+    {
+      "mal_id": 63424,
+      "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "FwBIfpNSV4E",
+          "video_title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure | Official Teaser",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=FwBIfpNSV4E",
+          "published_at": "2026-07-12",
+          "views": 72272,
+          "likes": 2000
+        },
+        {
+          "video_id": "nlTJz-N_LtI",
+          "video_title": "TV Anime \"The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure”  Teaser PV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=nlTJz-N_LtI",
+          "published_at": "2026-07-12",
+          "views": 26620,
+          "likes": 742
+        }
+      ]
+    },
+    {
+      "mal_id": 60549,
+      "title": "Arcanadea",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "7HofR1ZgeGM",
+          "video_title": "ARCANADEA | Official Trailer | Crunchyroll",
+          "publisher": "Crunchyroll",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=7HofR1ZgeGM",
+          "published_at": "2026-12-15",
+          "views": 127186,
+          "likes": 1900
+        },
+        {
+          "video_id": "sS9vinZEljw",
+          "video_title": "TVアニメ『アルカナディア』ティザーPV｜2027年1月放送予定！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=sS9vinZEljw"
+        }
+      ]
+    },
+    {
+      "mal_id": 64782,
+      "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "search_status": "searched",
+      "videos": []
+    },
+    {
+      "mal_id": 65078,
+      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "Cu4MFO3yFOE",
+          "video_title": "【PV】アニメ「メラ×デス　死神と僕の異常な恋」｜モンスターストライク",
+          "publisher": "【モンスト】ストライクワールド公式",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=Cu4MFO3yFOE",
+          "published_at": "2026-09-27",
+          "views": 61366,
+          "likes": 707
+        },
+        {
+          "video_id": "s4ruL8ccJL8",
+          "video_title": "【PV】動畫《至燃×至死　死神與我的異常之戀》｜怪物彈珠",
+          "publisher": null,
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=s4ruL8ccJL8"
+        }
+      ]
+    },
+    {
+      "mal_id": 60555,
+      "title": "Ramen Akaneko: Sono Ni",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "DK7UiS4hMz0",
+          "video_title": "TV Anime \"Ramen Akaneko: Season 2\" Teaser PV | Starts broadcasting on January 10, 2027 (Sun) on T...",
+          "publisher": "ギャガ公式チャンネル",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=DK7UiS4hMz0",
+          "published_at": "2026-06-19",
+          "views": 186481,
+          "likes": 4100
+        }
+      ]
+    },
+    {
+      "mal_id": 63038,
+      "title": "Charisma",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "5JO4G4NRRx0",
+          "video_title": "【ティザーPV】TVアニメ『カリスマ』| 2027年1月7日毎週木曜よる11時56分放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=5JO4G4NRRx0"
+        }
+      ]
+    },
+    {
+      "mal_id": 65437,
+      "title": "Isekai Douraku ni Akitara",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "F4JA84cA5VY",
+          "video_title": "【ライトアニメ】TVアニメ「異世界道楽に飽きたら」 メインPV | 2027年1月7日(木)より放送開始",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=F4JA84cA5VY"
+        }
+      ]
+    },
+    {
+      "mal_id": 64906,
+      "title": "Aoharu Once More",
+      "search_status": "searched",
+      "videos": []
+    },
+    {
+      "mal_id": 64466,
+      "title": "Nabe ni Tama wo Ukenagara",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "r3LJQQ7y_w0",
+          "video_title": "TVアニメ「鍋に弾丸を受けながら」メインPV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=r3LJQQ7y_w0"
+        }
+      ]
+    },
+    {
+      "mal_id": 65053,
+      "title": "Shin Oishinbo",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "Hs1AlE91RYQ",
+          "video_title": "TVアニメ『新 美味しんぼ』ティザーPV | 美味しんぼ",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=Hs1AlE91RYQ"
+        },
+        {
+          "video_id": "K7DZiGev_8I",
+          "video_title": "TVアニメ『新 美味しんぼ』メインPV | 美味しんぼ",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=K7DZiGev_8I"
+        }
+      ]
+    },
+    {
+      "mal_id": 65584,
+      "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "7FeqpsQzIEA",
+          "video_title": "【メインPV】TVアニメ『モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～』｜2027年1月7日放送開始！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=7FeqpsQzIEA"
+        }
+      ]
+    },
+    {
+      "mal_id": 57821,
+      "title": "Wanpaku! Touken Ranbu",
+      "search_status": "searched",
+      "videos": []
+    },
+    {
+      "mal_id": 64746,
+      "title": "Komadori Mofmof Parade",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "RghB387JEVQ",
+          "video_title": "「こまどり モフモフパレード」PV｜1月10日より毎週日曜あさ7時～放送！",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=RghB387JEVQ"
+        }
+      ]
+    },
+    {
+      "mal_id": 65423,
+      "title": "Peropero★Sparkles",
+      "search_status": "searched",
+      "videos": []
+    },
+    {
+      "mal_id": 64744,
+      "title": "Josemaru",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "xqd-K8q1fOs",
+          "video_title": "『じょせまる』本PV  TVアニメ『じょせまる』テレビ朝日にて2027年1月10日（日）より 毎週日曜午前10時「PicoAniTime」内で放送スタート！",
+          "publisher": "TVアニメ『じょせまる』公式YouTubeチャンネル",
+          "identity": "verified_official",
+          "url": "https://www.youtube.com/watch?v=xqd-K8q1fOs"
+        }
+      ]
+    },
+    {
+      "mal_id": 65601,
+      "title": "Neko Neko Sangokushi",
+      "search_status": "searched",
+      "videos": [
+        {
+          "video_id": "zBsfuFfmoxs",
+          "video_title": "アニメ『ねこねこ三国志』ティザーPV",
+          "publisher": null,
+          "identity": "candidate_needs_review",
+          "url": "https://www.youtube.com/watch?v=zBsfuFfmoxs"
+        }
+      ]
+    }
+  ]
+}
