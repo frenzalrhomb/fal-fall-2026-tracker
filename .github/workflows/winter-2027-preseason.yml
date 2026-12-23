@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'winter_2027/collect.py'
+      - 'winter_2027/discover_youtube.py'
       - 'winter_2027/collect_context.py'
       - 'winter_2027/youtube_registry.json'
       - '.github/workflows/winter-2027-preseason.yml'
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - name: Check preseason window
@@ -39,7 +40,15 @@ jobs:
         if: steps.window.outputs.run == 'true'
         run: |
           python -m unittest discover -v
-          python -m py_compile winter_2027/collect.py winter_2027/collect_context.py
+          python -m py_compile winter_2027/collect.py winter_2027/collect_context.py winter_2027/discover_youtube.py
+      - name: Discover and measure Winter trailers
+        id: discover
+        if: steps.tests.outcome == 'success'
+        continue-on-error: true
+        env:
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python winter_2027/discover_youtube.py
       - name: Collect Winter signals
         id: collect
         if: steps.tests.outcome == 'success'
@@ -60,7 +69,7 @@ jobs:
         run: |
           git config user.name 'FAL data collector'
           git config user.email 'actions@users.noreply.github.com'
-          for file in tracking_state.json tracking_report.md external_state.json external_report.md context_state.json context_report.md; do
+          for file in tracking_state.json tracking_report.md external_state.json external_report.md context_state.json context_report.md youtube_discovery_state.json youtube_discovery_report.md; do
             if [[ -f "winter_2027/$file" ]]; then git add "winter_2027/$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
@@ -70,6 +79,9 @@ jobs:
             sleep 3
           done
           exit 1
+      - name: Signal trailer discovery error
+        if: steps.discover.outcome == 'failure'
+        run: exit 1
       - name: Signal context collection error
         if: steps.context.outcome == 'failure'
         run: exit 1
