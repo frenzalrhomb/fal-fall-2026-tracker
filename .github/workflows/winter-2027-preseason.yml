@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'winter_2027/collect.py'
+      - 'winter_2027/collect_reactivation.py'
+      - 'test_reactivation.py'
       - 'winter_2027/discover_youtube.py'
       - 'winter_2027/collect_context.py'
       - 'winter_2027/youtube_registry.json'
@@ -41,7 +43,14 @@ jobs:
         if: steps.window.outputs.run == 'true'
         run: |
           python -m unittest discover -v
-          python -m py_compile winter_2027/collect.py winter_2027/collect_context.py winter_2027/discover_youtube.py
+          python -m py_compile winter_2027/collect.py winter_2027/collect_context.py winter_2027/discover_youtube.py winter_2027/collect_reactivation.py
+      - name: Collect prequel reactivation baseline and controls
+        id: reactivation
+        if: steps.tests.outcome == 'success'
+        continue-on-error: true
+        env:
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+        run: python winter_2027/collect_reactivation.py
       - name: Discover and measure Winter trailers
         id: discover
         if: steps.tests.outcome == 'success'
@@ -70,7 +79,7 @@ jobs:
         run: |
           git config user.name 'FAL data collector'
           git config user.email 'actions@users.noreply.github.com'
-          for file in tracking_state.json tracking_report.md external_state.json external_report.md context_state.json context_report.md youtube_discovery_state.json youtube_discovery_report.md; do
+          for file in tracking_state.json tracking_report.md external_state.json external_report.md context_state.json context_report.md youtube_discovery_state.json youtube_discovery_report.md reactivation_state.json reactivation_report.md; do
             if [[ -f "winter_2027/$file" ]]; then git add "winter_2027/$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
@@ -80,6 +89,9 @@ jobs:
             sleep 3
           done
           exit 1
+      - name: Signal incomplete prequel reactivation collection
+        if: steps.reactivation.outcome == 'failure'
+        run: exit 1
       - name: Signal trailer discovery error
         if: steps.discover.outcome == 'failure'
         run: exit 1
