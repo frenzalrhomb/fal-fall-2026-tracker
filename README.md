@@ -112,3 +112,11 @@ scoring.py provides rule arithmetic with `bonus_mode="fal_2026"`; earlier generi
 No forecast accuracy or winning-team claim has been established.
 
 
+
+## Winter 2027 prequel reactivation (experimental)
+
+- [Daily reactivation report](winter_2027/reactivation_report.md) — prequel Watching/Completed counts, matched controls, absolute and percentage changes, excess growth and current Watching/member share.
+- [Timestamped panel data](winter_2027/reactivation_state.json) — frozen control IDs, matching metadata, raw MAL observations, errors, and per-run metrics.
+- [Collector](winter_2027/collect_reactivation.py) and [tests](test_reactivation.py).
+
+The existing Winter preseason workflow (09:17 and 17:17 UTC, through January 3 at 22:00 UTC) collects this independent panel using MAL_CLIENT_ID. The baseline is the first UTC date on which a prequel and its fixed matched controls have observations. The first observation per title per UTC day is used for comparison; stale or missing results are not zero. At least three controls and approximately one day of elapsed time are required for excess growth. The matching procedure prioritizes the same season, format, members, rating, genre, completion date and episode count; known direct sequel links and Winter-related entries are excluded. Unknown external franchise promotion is a limitation. The Prequel Reactivation Index is the percentage-point excess growth in Watching + Completed versus the median matched control growth adjusted for elapsed time. No predictive weight or causal interpretation is assigned. MAL public favorites and rewatching counts are not assumed available from the official detail endpoint.
