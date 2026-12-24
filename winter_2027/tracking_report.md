@@ -6,65 +6,65 @@ Latest MAL run: 62/62; YouTube: 7/7 (registry subset only).
 
 | Title | MAL members | PTW | Members/day | Last observed UTC |
 |---|---:|---:|---:|---|
-| Sakamoto Days 2nd Season | 74494 | 74466 | 613.5 | 2026-12-24T16:37:40.090952+00:00 |
-| Kininatteru Hito ga Otoko ja Nakatta | 66109 | 65431 | 763.1 | 2026-12-24T16:37:21.987378+00:00 |
-| One Punch Man 3 Part 2 | 59670 | 59642 | 496.8 | 2026-12-24T16:37:42.333274+00:00 |
-| Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | 56550 | 56526 | 349.1 | 2026-12-24T16:37:16.331104+00:00 |
-| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | 39569 | 39540 | 406.0 | 2026-12-24T16:37:54.766742+00:00 |
-| Marriagetoxin 2nd Season | 36501 | 36481 | 363.1 | 2026-12-24T16:38:04.955645+00:00 |
-| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 34616 | 34610 | 319.2 | 2026-12-24T16:38:17.376452+00:00 |
-| Kakunaru Ue wa | 33070 | 33047 | 383.1 | 2026-12-24T16:37:37.812014+00:00 |
-| Jirai nan desu ka? Chihara-san | 29197 | 29168 | 428.9 | 2026-12-24T16:37:41.215079+00:00 |
-| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 26669 | 26443 | 172.6 | 2026-12-24T16:37:25.380454+00:00 |
-| Himekishi-sama no Himo | 26061 | 26039 | 445.9 | 2026-12-24T16:37:20.865139+00:00 |
-| Mairimashita! Iruma-kun: If Episode of Mafia | 24083 | 24076 | 236.4 | 2026-12-24T16:37:45.711669+00:00 |
-| Guimi Zhi Zhu: Wu Mian Ren Pian | 23319 | 23305 | 212.5 | 2026-12-24T16:37:49.110019+00:00 |
-| Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 22056 | 22044 | 275.3 | 2026-12-24T16:37:17.483989+00:00 |
-| Hirayasumi | 21725 | 21712 | 397.0 | 2026-12-24T16:37:28.774410+00:00 |
-| Akane-banashi 2nd Season | 18084 | 18076 | 154.6 | 2026-12-24T16:38:01.585421+00:00 |
-| Kekkaishi no Ichirinka | 17628 | 17616 | 246.4 | 2026-12-24T16:37:31.042635+00:00 |
-| Historie | 17294 | 17288 | 203.5 | 2026-12-24T16:37:43.457948+00:00 |
-| Bless | 16900 | 16663 | 222.5 | 2026-12-24T16:37:50.246246+00:00 |
-| The Fable 2nd Season | 16189 | 16181 | 125.7 | 2026-12-24T16:37:57.051561+00:00 |
-| Isshiki-san wa Koi wo Shiritai. | 15589 | 15576 | 321.2 | 2026-12-24T16:37:35.567690+00:00 |
-| Murciélago | 13289 | 13283 | 186.5 | 2026-12-24T16:38:06.088424+00:00 |
-| Dengeki Daisy | 12509 | 12405 | 203.5 | 2026-12-24T16:38:00.438639+00:00 |
-| Shishite Ikiru SSS-kyuu Hunter | 12075 | 12058 | 257.4 | 2026-12-24T16:38:15.110550+00:00 |
-| Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made | 11979 | 11606 | 228.4 | 2026-12-24T16:37:53.638975+00:00 |
-| Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 11768 | 11754 | 295.3 | 2026-12-24T16:37:36.690065+00:00 |
-| Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu | 11618 | 11609 | 196.5 | 2026-12-24T16:37:47.977114+00:00 |
-| Giant Ojousama | 10697 | 10687 | 134.7 | 2026-12-24T16:37:23.118442+00:00 |
-| Kaze wo Tsugumono | 9685 | 9677 | 139.7 | 2026-12-24T16:37:32.172725+00:00 |
-| Kaketa Tsuki no Mercedes | 9543 | 9521 | 214.5 | 2026-12-24T16:37:29.915887+00:00 |
-| Matsurika Kanriden | 9448 | 9443 | 134.7 | 2026-12-24T16:37:34.431601+00:00 |
-| Sudachi no Maoujou | 9073 | 9061 | 178.6 | 2026-12-24T16:38:03.828516+00:00 |
-| BanG Dream! MyGO!!!!! // Ave Mujica | 8862 | 8859 | 26.9 | 2026-12-24T16:37:26.522282+00:00 |
-| Neko to Ryuu 2nd Season | 8486 | 8479 | 89.8 | 2026-12-24T16:38:16.252596+00:00 |
-| Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | 7902 | 7895 | 152.6 | 2026-12-24T16:37:27.655909+00:00 |
-| Isekai Tensei Soudouki | 7701 | 7693 | 185.5 | 2026-12-24T16:37:52.497652+00:00 |
-| Kizuguchi to Houtai | 7312 | 7303 | 130.7 | 2026-12-24T16:38:07.213267+00:00 |
-| Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 7150 | 7148 | 155.6 | 2026-12-24T16:37:44.586037+00:00 |
-| Shin Samurai-den Yaiba: Kaguya-hen | 6517 | 6516 | 41.9 | 2026-12-24T16:37:33.303061+00:00 |
-| Around 40 Kenja no Isekai Seikatsu Nikki | 6556 | 6549 | 196.5 | 2026-12-24T16:37:59.311560+00:00 |
-| Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 6188 | 6183 | 140.7 | 2026-12-24T16:38:09.466300+00:00 |
-| Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 6205 | 6202 | 184.5 | 2026-12-24T16:37:51.377555+00:00 |
-| Toratsugumi: Tsugumi Project | 6018 | 6013 | 175.6 | 2026-12-24T16:38:08.336867+00:00 |
-| Ore to Yuu-nii! | 5581 | 5576 | 88.8 | 2026-12-24T16:37:24.238965+00:00 |
-| Love Live! Hasunosora Jogakuin School Idol Club | 5388 | 5386 | 26.9 | 2026-12-24T16:37:55.924225+00:00 |
-| Pen to Wappa to Jijitsukon | 5394 | 5390 | 96.8 | 2026-12-24T16:37:58.174526+00:00 |
-| Yuukyuu no Gusha Asley no, Kenja no Susume | 4757 | 4756 | 136.7 | 2026-12-24T16:37:46.834906+00:00 |
-| Arcanadea | 4328 | 4322 | 71.8 | 2026-12-24T16:37:18.622245+00:00 |
-| Akazukin, Tabi no Tochuu de Shitai to Deau. | 4189 | 4187 | 104.7 | 2026-12-24T16:38:12.855370+00:00 |
-| Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | 3824 | 3817 | 116.7 | 2026-12-24T16:38:19.625242+00:00 |
-| Ramen Akaneko: Sono Ni | 3316 | 3313 | 18.0 | 2026-12-24T16:37:19.745212+00:00 |
-| Charisma | 3244 | 3243 | 44.9 | 2026-12-24T16:37:38.953585+00:00 |
-| Isekai Douraku ni Akitara | 3349 | 3345 | 136.7 | 2026-12-24T16:38:21.877283+00:00 |
-| Aoharu Once More | 2656 | 2654 | 69.8 | 2026-12-24T16:38:13.982993+00:00 |
-| Nabe ni Tama wo Ukenagara | 2547 | 2546 | 53.9 | 2026-12-24T16:38:02.707545+00:00 |
-| Shin Oishinbo | 1237 | 1235 | 18.0 | 2026-12-24T16:38:18.504833+00:00 |
-| Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta | 957 | 957 | 43.9 | 2026-12-24T16:38:23.000656+00:00 |
-| Wanpaku! Touken Ranbu | 587 | 587 | 3.0 | 2026-12-24T16:37:15.209446+00:00 |
-| Komadori Mofmof Parade | 342 | 342 | 0.0 | 2026-12-24T16:38:11.719688+00:00 |
-| Peropero★Sparkles | 187 | 186 | 3.0 | 2026-12-24T16:38:20.745666+00:00 |
-| Josemaru | 181 | 180 | 1.0 | 2026-12-24T16:38:10.590739+00:00 |
-| Neko Neko Sangokushi | 71 | 71 | 0.0 | 2026-12-24T16:38:24.124932+00:00 |
+| Sakamoto Days 2nd Season | 74648 | 74573 | 583.8 | 2026-12-24T22:05:09.073834+00:00 |
+| Kininatteru Hito ga Otoko ja Nakatta | 66300 | 65607 | 727.2 | 2026-12-24T22:04:50.403630+00:00 |
+| One Punch Man 3 Part 2 | 59791 | 59727 | 455.3 | 2026-12-24T22:05:11.759866+00:00 |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | 56631 | 56600 | 336.7 | 2026-12-24T22:04:44.635510+00:00 |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | 39651 | 39612 | 373.6 | 2026-12-24T22:05:24.369172+00:00 |
+| Marriagetoxin 2nd Season | 36597 | 36560 | 353.6 | 2026-12-24T22:05:34.596133+00:00 |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 34708 | 34689 | 314.8 | 2026-12-24T22:05:47.075910+00:00 |
+| Kakunaru Ue wa | 33181 | 33160 | 395.5 | 2026-12-24T22:05:06.720160+00:00 |
+| Jirai nan desu ka? Chihara-san | 29310 | 29276 | 425.4 | 2026-12-24T22:05:10.279689+00:00 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 26722 | 26487 | 179.3 | 2026-12-24T22:04:53.987318+00:00 |
+| Himekishi-sama no Himo | 26165 | 26121 | 422.4 | 2026-12-24T22:04:49.248625+00:00 |
+| Mairimashita! Iruma-kun: If Episode of Mafia | 24152 | 24132 | 232.1 | 2026-12-24T22:05:15.185719+00:00 |
+| Guimi Zhi Zhu: Wu Mian Ren Pian | 23383 | 23349 | 225.1 | 2026-12-24T22:05:18.637385+00:00 |
+| Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 22121 | 22099 | 257.0 | 2026-12-24T22:04:45.811522+00:00 |
+| Hirayasumi | 21826 | 21801 | 390.5 | 2026-12-24T22:04:57.506226+00:00 |
+| Akane-banashi 2nd Season | 18128 | 18111 | 154.4 | 2026-12-24T22:05:31.184850+00:00 |
+| Kekkaishi no Ichirinka | 17694 | 17688 | 230.1 | 2026-12-24T22:04:59.808901+00:00 |
+| Historie | 17340 | 17318 | 185.3 | 2026-12-24T22:05:12.888380+00:00 |
+| Bless | 16958 | 16728 | 215.2 | 2026-12-24T22:05:19.762401+00:00 |
+| The Fable 2nd Season | 16215 | 16207 | 115.6 | 2026-12-24T22:05:26.644663+00:00 |
+| Isshiki-san wa Koi wo Shiritai. | 15665 | 15650 | 305.8 | 2026-12-24T22:05:04.412265+00:00 |
+| Murciélago | 13336 | 13323 | 183.3 | 2026-12-24T22:05:35.736103+00:00 |
+| Dengeki Daisy | 12552 | 12448 | 181.3 | 2026-12-24T22:05:30.050957+00:00 |
+| Shishite Ikiru SSS-kyuu Hunter | 12140 | 12120 | 239.1 | 2026-12-24T22:05:44.796310+00:00 |
+| Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made | 12042 | 11663 | 216.2 | 2026-12-24T22:05:23.190191+00:00 |
+| Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 11840 | 11820 | 274.0 | 2026-12-24T22:05:05.585172+00:00 |
+| Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu | 11674 | 11658 | 186.3 | 2026-12-24T22:05:17.454560+00:00 |
+| Giant Ojousama | 10728 | 10718 | 132.5 | 2026-12-24T22:04:51.610442+00:00 |
+| Kaze wo Tsugumono | 9711 | 9702 | 124.5 | 2026-12-24T22:05:00.954237+00:00 |
+| Kaketa Tsuki no Mercedes | 9588 | 9570 | 201.2 | 2026-12-24T22:04:58.640707+00:00 |
+| Matsurika Kanriden | 9475 | 9468 | 120.5 | 2026-12-24T22:05:03.231085+00:00 |
+| Sudachi no Maoujou | 9114 | 9098 | 168.4 | 2026-12-24T22:05:33.463638+00:00 |
+| BanG Dream! MyGO!!!!! // Ave Mujica | 8873 | 8868 | 34.9 | 2026-12-24T22:04:55.179635+00:00 |
+| Neko to Ryuu 2nd Season | 8517 | 8507 | 87.7 | 2026-12-24T22:05:45.940911+00:00 |
+| Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | 7945 | 7928 | 149.4 | 2026-12-24T22:04:56.322579+00:00 |
+| Isekai Tensei Soudouki | 7752 | 7740 | 179.3 | 2026-12-24T22:05:22.036081+00:00 |
+| Kizuguchi to Houtai | 7347 | 7338 | 132.5 | 2026-12-24T22:05:36.892725+00:00 |
+| Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 7183 | 7179 | 138.5 | 2026-12-24T22:05:14.061324+00:00 |
+| Shin Samurai-den Yaiba: Kaguya-hen | 6529 | 6526 | 43.8 | 2026-12-24T22:05:02.093988+00:00 |
+| Around 40 Kenja no Isekai Seikatsu Nikki | 6600 | 6593 | 183.3 | 2026-12-24T22:05:28.917541+00:00 |
+| Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 6236 | 6227 | 144.4 | 2026-12-24T22:05:39.161269+00:00 |
+| Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 6254 | 6246 | 172.3 | 2026-12-24T22:05:20.887587+00:00 |
+| Toratsugumi: Tsugumi Project | 6060 | 6049 | 163.4 | 2026-12-24T22:05:38.026632+00:00 |
+| Ore to Yuu-nii! | 5609 | 5598 | 92.6 | 2026-12-24T22:04:52.824918+00:00 |
+| Love Live! Hasunosora Jogakuin School Idol Club | 5395 | 5395 | 25.9 | 2026-12-24T22:05:25.516018+00:00 |
+| Pen to Wappa to Jijitsukon | 5422 | 5416 | 93.6 | 2026-12-24T22:05:27.766763+00:00 |
+| Yuukyuu no Gusha Asley no, Kenja no Susume | 4789 | 4779 | 130.5 | 2026-12-24T22:05:16.309830+00:00 |
+| Arcanadea | 4364 | 4352 | 90.7 | 2026-12-24T22:04:46.949595+00:00 |
+| Akazukin, Tabi no Tochuu de Shitai to Deau. | 4217 | 4210 | 97.6 | 2026-12-24T22:05:42.537919+00:00 |
+| Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | 3860 | 3852 | 112.6 | 2026-12-24T22:05:49.331443+00:00 |
+| Ramen Akaneko: Sono Ni | 3321 | 3316 | 17.9 | 2026-12-24T22:04:48.114885+00:00 |
+| Charisma | 3253 | 3252 | 35.9 | 2026-12-24T22:05:07.850941+00:00 |
+| Isekai Douraku ni Akitara | 3380 | 3374 | 121.5 | 2026-12-24T22:05:51.593289+00:00 |
+| Aoharu Once More | 2673 | 2669 | 72.7 | 2026-12-24T22:05:43.669009+00:00 |
+| Nabe ni Tama wo Ukenagara | 2558 | 2558 | 51.8 | 2026-12-24T22:05:32.321415+00:00 |
+| Shin Oishinbo | 1241 | 1239 | 17.9 | 2026-12-24T22:05:48.206071+00:00 |
+| Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta | 968 | 966 | 39.8 | 2026-12-24T22:05:52.736244+00:00 |
+| Wanpaku! Touken Ranbu | 589 | 588 | 3.0 | 2026-12-24T22:04:43.433255+00:00 |
+| Komadori Mofmof Parade | 343 | 343 | 1.0 | 2026-12-24T22:05:41.413947+00:00 |
+| Peropero★Sparkles | 188 | 187 | 4.0 | 2026-12-24T22:05:50.469403+00:00 |
+| Josemaru | 182 | 181 | 2.0 | 2026-12-24T22:05:40.289888+00:00 |
+| Neko Neko Sangokushi | 72 | 72 | 1.0 | 2026-12-24T22:05:53.871713+00:00 |
