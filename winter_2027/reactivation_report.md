@@ -1,0 +1,83 @@
+# Prequel reactivation — Winter 2027
+
+Latest run UTC: 2026-12-24T09:43:57.466306+00:00; status observations 77/77; errors 0.
+
+PRI = baseline-relative excess growth (percentage points) in Watching + Completed, versus the median time-normalized growth of matched controls. Positive = above catalogue baseline; not a probability, calibrated forecast or causal estimate.
+Watching and Completed are also reported separately (net status changes, not observed user transitions). Favorites and rewatch counts are unavailable in this official endpoint and remain null. A single UTC day is a baseline only.
+Controls are frozen per prequel at enrollment, matched on format, season (±1), completion date (±150 days), members (within factor 3), score, genre and episode count when available. Known direct sequel links and Winter-related titles are excluded. Unlinked franchise promotions cannot be ruled out. At least three date-aligned controls are required.
+
+| Winter sequel | Direct prequel | Watching | Completed | W+C | Controls | W+C Δ users | W+C Δ % | PRI (pp) | Excess users |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Sakamoto Days 2nd Season | Sakamoto Days Part 2 | 27,182 | 181,411 | 208,593 | 5/5 | — | — | — | — |
+| One Punch Man 3 Part 2 | One Punch Man 3 | 37,374 | 141,991 | 179,365 | 0/0 | — | — | — | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | Ookami to Koushinryou: Merchant Meets the Wise Wolf | 52,083 | 95,092 | 147,175 | 5/5 | — | — | — | — |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 1,823 | 24,343 | 26,166 | 1/1 | — | — | — | — |
+| Marriagetoxin 2nd Season | Marriagetoxin | 35,335 | 79,010 | 114,345 | 5/5 | — | — | — | — |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 16,902 | 71,373 | 88,275 | 5/5 | — | — | — | — |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 16,878 | 70,600 | 87,478 | 5/5 | — | — | — | — |
+| Guimi Zhi Zhu: Wu Mian Ren Pian | Guimi Zhi Zhu: Xiaochou Pian | 45,248 | 96,901 | 142,149 | 2/2 | — | — | — | — |
+| Akane-banashi 2nd Season | Akane-banashi | 12,512 | 32,380 | 44,892 | 5/5 | — | — | — | — |
+| The Fable 2nd Season | The Fable | 15,680 | 51,305 | 66,985 | 5/5 | — | — | — | — |
+| BanG Dream! MyGO!!!!! // Ave Mujica | BanG Dream! Ave Mujica | 4,581 | 19,418 | 23,999 | 5/5 | — | — | — | — |
+| Neko to Ryuu 2nd Season | Neko to Ryuu | 11,566 | 23,558 | 35,124 | 5/5 | — | — | — | — |
+| Shin Samurai-den Yaiba: Kaguya-hen | Shin Samurai-den Yaiba | 9,658 | 11,003 | 20,661 | 5/5 | — | — | — | — |
+| Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 145 | 1,227 | 1,372 | 5/5 | — | — | — | — |
+| Ramen Akaneko: Sono Ni | Ramen Akaneko | 2,277 | 8,256 | 10,533 | 5/5 | — | — | — | — |
+
+## Frozen control cohorts
+
+- [Guimi Zhi Zhu: Xiaochou Pian](https://myanimelist.net/anime/49818): [Tu Bian Yingxiong X](https://myanimelist.net/anime/53447), [Takopii no Genzai](https://myanimelist.net/anime/60489) (limited match availability)
+- [Ookami to Koushinryou: Merchant Meets the Wise Wolf](https://myanimelist.net/anime/51122): [Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?](https://myanimelist.net/anime/53434), [Jiisan Baasan Wakagaeru](https://myanimelist.net/anime/56230), [Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2](https://myanimelist.net/anime/48418), [Giji Harem](https://myanimelist.net/anime/54968), [Isekai Shikkaku](https://myanimelist.net/anime/52367)
+- [One Punch Man 3](https://myanimelist.net/anime/52807): no qualifying controls (limited match availability)
+- [The Fable](https://myanimelist.net/anime/55911): [Karasu wa Aruji wo Erabanai](https://myanimelist.net/anime/56980), [Hibike! Euphonium 3](https://myanimelist.net/anime/39894), [Bartender: Kami no Glass](https://myanimelist.net/anime/53407), [Jiisan Baasan Wakagaeru](https://myanimelist.net/anime/56230), [Kenka Dokugaku](https://myanimelist.net/anime/58080)
+- [BanG Dream! Ave Mujica](https://myanimelist.net/anime/56653): [Hana wa Saku, Shura no Gotoku](https://myanimelist.net/anime/59055), [Tasokare Hotel](https://myanimelist.net/anime/59136), [Ishura 2nd Season](https://myanimelist.net/anime/58484), [Grisaia: Phantom Trigger](https://myanimelist.net/anime/51119), [Unnamed Memory Act.2](https://myanimelist.net/anime/59142)
+- [Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)](https://myanimelist.net/anime/56906): [Boku no Hero Academia: More](https://myanimelist.net/anime/63130) (limited match availability)
+- [Ramen Akaneko](https://myanimelist.net/anime/57325): [Shy 2nd Season](https://myanimelist.net/anime/57567), [Sengoku Youko: Senma Konton-hen](https://myanimelist.net/anime/58488), [Dungeon no Naka no Hito](https://myanimelist.net/anime/56348), [Grendizer U](https://myanimelist.net/anime/56189), [Tonari no Youkai-san](https://myanimelist.net/anime/51461)
+- [Shin Samurai-den Yaiba](https://myanimelist.net/anime/58812): [Teogonia](https://myanimelist.net/anime/58614), [Zatsu Tabi: That's Journey](https://myanimelist.net/anime/55514), [Anne Shirley](https://myanimelist.net/anime/60334), [Ballpark de Tsukamaete!](https://myanimelist.net/anime/60293), [Your Forma](https://myanimelist.net/anime/55995)
+- [Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai](https://myanimelist.net/anime/58853): [Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi](https://myanimelist.net/anime/59349), [Honey Lemon Soda](https://myanimelist.net/anime/58271), [Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu](https://myanimelist.net/anime/55997), [Fuguushoku "Kanteishi" ga Jitsu wa Saikyou Datta](https://myanimelist.net/anime/59144), [Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.](https://myanimelist.net/anime/59135)
+- [Sakamoto Days Part 2](https://myanimelist.net/anime/60285): [Yofukashi no Uta Season 2](https://myanimelist.net/anime/58390), [Silent Witch: Chinmoku no Majo no Kakushigoto](https://myanimelist.net/anime/59459), [Mizu Zokusei no Mahoutsukai](https://myanimelist.net/anime/60732), [Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu 2nd Season](https://myanimelist.net/anime/59095), [Sono Bisque Doll wa Koi wo Suru Season 2](https://myanimelist.net/anime/53065)
+- [Neko to Ryuu](https://myanimelist.net/anime/61048): [Ryoumin 0-nin Start no Henkyou Ryoushu-sama](https://myanimelist.net/anime/62078), [Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu](https://myanimelist.net/anime/62289), [Hanaori-san wa Tensei shitemo Kenka ga Shitai](https://myanimelist.net/anime/62535), [Saikyou Degarashi Ouji no Anyaku Teii Arasoi](https://myanimelist.net/anime/56736), [Heroine? Seijo? Iie, All Works Maid desu (Hokori)!](https://myanimelist.net/anime/61686)
+- [Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den](https://myanimelist.net/anime/61240): [Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.](https://myanimelist.net/anime/62936), [Tenmaku no Jaadugar](https://myanimelist.net/anime/61483), [Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou](https://myanimelist.net/anime/62513), [Nijusseiki Denki Mokuroku: Eureka Evrika](https://myanimelist.net/anime/62856), [Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season](https://myanimelist.net/anime/62811)
+- [Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party](https://myanimelist.net/anime/61806): [Meitantei Conan Movie 29: Highway no Datenshi](https://myanimelist.net/anime/62387), [Kujira wo Yumemu](https://myanimelist.net/anime/64102), [Mob Psycho 100: 10-shuunen Kinen Tokubetsu Eizou](https://myanimelist.net/anime/64597), [Chiikawa Movie: Ningyo no Shima no Himitsu](https://myanimelist.net/anime/63011), [Paris ni Saku Etoile](https://myanimelist.net/anime/62193)
+- [Akane-banashi](https://myanimelist.net/anime/62164): [Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi](https://myanimelist.net/anime/61425), [Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.](https://myanimelist.net/anime/61687), [Isekai Nonbiri Nouka 2](https://myanimelist.net/anime/62146), [Needy Girl Overdose](https://myanimelist.net/anime/62913), [Mairimashita! Iruma-kun 4th Season](https://myanimelist.net/anime/60310)
+- [Marriagetoxin](https://myanimelist.net/anime/62601): [Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta](https://myanimelist.net/anime/56734), [Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2](https://myanimelist.net/anime/56876), [Otaku ni Yasashii Gal wa Inai!?](https://myanimelist.net/anime/62604), [Aishiteru Game wo Owarasetai](https://myanimelist.net/anime/61839), [Himekishi wa Barbaroi no Yome](https://myanimelist.net/anime/60028)
+
+## Current watching share (cross-sectional diagnostic, not growth)
+
+| Prequel | Watching / members % | Control median % | Difference pp |
+|---|---:|---:|---:|
+| Sakamoto Days Part 2 | 9.51 | 10.84 | -1.33 |
+| One Punch Man 3 | 7.99 | — | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf | 18.86 | 12.81 | 6.05 |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 3.21 | — | — |
+| Marriagetoxin | 19.41 | 16.29 | 3.12 |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 13.53 | 16.85 | -3.31 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 11.93 | 12.57 | -0.64 |
+| Guimi Zhi Zhu: Xiaochou Pian | 18.71 | — | — |
+| Akane-banashi | 15.11 | 16.00 | -0.90 |
+| The Fable | 12.98 | 12.35 | 0.62 |
+| BanG Dream! Ave Mujica | 11.15 | 10.60 | 0.55 |
+| Neko to Ryuu | 20.76 | 16.83 | 3.93 |
+| Shin Samurai-den Yaiba | 21.24 | 13.18 | 8.06 |
+| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 3.95 | 3.80 | 0.15 |
+| Ramen Akaneko | 11.67 | 11.65 | 0.01 |
+
+## Separate status signals
+
+| Prequel | Watching Δ | Watching excess pp | Completed Δ | Completed excess pp | PTW Δ | PTW excess pp |
+|---|---:|---:|---:|---:|---:|---:|
+| Sakamoto Days Part 2 | — | — | — | — | — | — |
+| One Punch Man 3 | — | — | — | — | — | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf | — | — | — | — | — | — |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | — | — | — | — | — | — |
+| Marriagetoxin | — | — | — | — | — | — |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | — | — | — | — | — | — |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | — | — | — | — | — | — |
+| Guimi Zhi Zhu: Xiaochou Pian | — | — | — | — | — | — |
+| Akane-banashi | — | — | — | — | — | — |
+| The Fable | — | — | — | — | — | — |
+| BanG Dream! Ave Mujica | — | — | — | — | — | — |
+| Neko to Ryuu | — | — | — | — | — | — |
+| Shin Samurai-den Yaiba | — | — | — | — | — | — |
+| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | — | — | — | — | — | — |
+| Ramen Akaneko | — | — | — | — | — | — |
