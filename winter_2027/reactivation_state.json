@@ -49209,6 +49209,1546 @@
       },
       "source": "mal_official",
       "airing_status": "finished_airing"
+    },
+    {
+      "id": 39894,
+      "title": "Hibike! Euphonium 3",
+      "observed_at": "2026-12-24T16:33:52.749297+00:00",
+      "metrics": {
+        "watching": 9179,
+        "completed": 47962,
+        "on_hold": 1830,
+        "dropped": 1143,
+        "plan_to_watch": 43977,
+        "watching_completed": 57141,
+        "members": 104160,
+        "scoring_users": 42297,
+        "score": 8.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 48418,
+      "title": "Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",
+      "observed_at": "2026-12-24T16:33:54.011521+00:00",
+      "metrics": {
+        "watching": 20409,
+        "completed": 86685,
+        "on_hold": 4705,
+        "dropped": 9650,
+        "plan_to_watch": 98275,
+        "watching_completed": 107094,
+        "members": 220087,
+        "scoring_users": 61940,
+        "score": 6.5,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 49818,
+      "title": "Guimi Zhi Zhu: Xiaochou Pian",
+      "observed_at": "2026-12-24T16:33:55.499841+00:00",
+      "metrics": {
+        "watching": 45254,
+        "completed": 96930,
+        "on_hold": 10272,
+        "dropped": 10642,
+        "plan_to_watch": 78225,
+        "watching_completed": 142184,
+        "members": 241837,
+        "scoring_users": 92518,
+        "score": 8.61,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51119,
+      "title": "Grisaia: Phantom Trigger",
+      "observed_at": "2026-12-24T16:33:56.732016+00:00",
+      "metrics": {
+        "watching": 3528,
+        "completed": 7884,
+        "on_hold": 1034,
+        "dropped": 1959,
+        "plan_to_watch": 23039,
+        "watching_completed": 11412,
+        "members": 37564,
+        "scoring_users": 6487,
+        "score": 6.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51122,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+      "observed_at": "2026-12-24T16:33:57.961925+00:00",
+      "metrics": {
+        "watching": 52083,
+        "completed": 95104,
+        "on_hold": 16290,
+        "dropped": 14289,
+        "plan_to_watch": 97809,
+        "watching_completed": 147187,
+        "members": 276191,
+        "scoring_users": 91857,
+        "score": 8.13,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51461,
+      "title": "Tonari no Youkai-san",
+      "observed_at": "2026-12-24T16:33:59.193374+00:00",
+      "metrics": {
+        "watching": 3044,
+        "completed": 9269,
+        "on_hold": 1008,
+        "dropped": 2525,
+        "plan_to_watch": 10213,
+        "watching_completed": 12313,
+        "members": 26119,
+        "scoring_users": 8364,
+        "score": 7.27,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 52367,
+      "title": "Isekai Shikkaku",
+      "observed_at": "2026-12-24T16:34:00.413781+00:00",
+      "metrics": {
+        "watching": 34926,
+        "completed": 134202,
+        "on_hold": 6566,
+        "dropped": 18312,
+        "plan_to_watch": 58306,
+        "watching_completed": 169128,
+        "members": 252836,
+        "scoring_users": 106516,
+        "score": 7.23,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 52807,
+      "title": "One Punch Man 3",
+      "observed_at": "2026-12-24T16:34:01.637618+00:00",
+      "metrics": {
+        "watching": 37371,
+        "completed": 142010,
+        "on_hold": 6127,
+        "dropped": 37882,
+        "plan_to_watch": 243928,
+        "watching_completed": 179381,
+        "members": 467740,
+        "scoring_users": 137886,
+        "score": 4.78,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53065,
+      "title": "Sono Bisque Doll wa Koi wo Suru Season 2",
+      "observed_at": "2026-12-24T16:34:02.850733+00:00",
+      "metrics": {
+        "watching": 55472,
+        "completed": 312830,
+        "on_hold": 8161,
+        "dropped": 6625,
+        "plan_to_watch": 148045,
+        "watching_completed": 368302,
+        "members": 531565,
+        "scoring_users": 250743,
+        "score": 8.15,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53407,
+      "title": "Bartender: Kami no Glass",
+      "observed_at": "2026-12-24T16:34:04.111266+00:00",
+      "metrics": {
+        "watching": 17836,
+        "completed": 64208,
+        "on_hold": 5389,
+        "dropped": 10518,
+        "plan_to_watch": 44347,
+        "watching_completed": 82044,
+        "members": 142522,
+        "scoring_users": 55234,
+        "score": 7.37,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53434,
+      "title": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
+      "observed_at": "2026-12-24T16:34:05.322193+00:00",
+      "metrics": {
+        "watching": 23608,
+        "completed": 149060,
+        "on_hold": 4150,
+        "dropped": 7485,
+        "plan_to_watch": 42365,
+        "watching_completed": 172668,
+        "members": 227091,
+        "scoring_users": 111110,
+        "score": 7.29,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53447,
+      "title": "Tu Bian Yingxiong X",
+      "observed_at": "2026-12-24T16:34:06.544597+00:00",
+      "metrics": {
+        "watching": 56340,
+        "completed": 127835,
+        "on_hold": 11208,
+        "dropped": 10718,
+        "plan_to_watch": 71207,
+        "watching_completed": 184175,
+        "members": 277817,
+        "scoring_users": 126614,
+        "score": 8.65,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 54968,
+      "title": "Giji Harem",
+      "observed_at": "2026-12-24T16:34:07.755719+00:00",
+      "metrics": {
+        "watching": 33355,
+        "completed": 119063,
+        "on_hold": 8870,
+        "dropped": 16312,
+        "plan_to_watch": 70853,
+        "watching_completed": 152418,
+        "members": 249028,
+        "scoring_users": 106358,
+        "score": 7.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55514,
+      "title": "Zatsu Tabi: That's Journey",
+      "observed_at": "2026-12-24T16:34:08.966329+00:00",
+      "metrics": {
+        "watching": 5547,
+        "completed": 14337,
+        "on_hold": 1680,
+        "dropped": 3844,
+        "plan_to_watch": 16326,
+        "watching_completed": 19884,
+        "members": 41853,
+        "scoring_users": 13894,
+        "score": 6.93,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55911,
+      "title": "The Fable",
+      "observed_at": "2026-12-24T16:34:10.183651+00:00",
+      "metrics": {
+        "watching": 15681,
+        "completed": 51311,
+        "on_hold": 3733,
+        "dropped": 5589,
+        "plan_to_watch": 44264,
+        "watching_completed": 66992,
+        "members": 120822,
+        "scoring_users": 45171,
+        "score": 8.15,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55995,
+      "title": "Your Forma",
+      "observed_at": "2026-12-24T16:34:11.413284+00:00",
+      "metrics": {
+        "watching": 5674,
+        "completed": 10049,
+        "on_hold": 1543,
+        "dropped": 5922,
+        "plan_to_watch": 21689,
+        "watching_completed": 15723,
+        "members": 45091,
+        "scoring_users": 10351,
+        "score": 6.25,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55997,
+      "title": "Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",
+      "observed_at": "2026-12-24T16:34:12.636819+00:00",
+      "metrics": {
+        "watching": 20908,
+        "completed": 87182,
+        "on_hold": 4064,
+        "dropped": 13014,
+        "plan_to_watch": 33862,
+        "watching_completed": 108090,
+        "members": 159296,
+        "scoring_users": 71458,
+        "score": 6.63,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56189,
+      "title": "Grendizer U",
+      "observed_at": "2026-12-24T16:34:13.870742+00:00",
+      "metrics": {
+        "watching": 1032,
+        "completed": 2321,
+        "on_hold": 331,
+        "dropped": 1082,
+        "plan_to_watch": 3917,
+        "watching_completed": 3353,
+        "members": 8713,
+        "scoring_users": 2273,
+        "score": 5.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56230,
+      "title": "Jiisan Baasan Wakagaeru",
+      "observed_at": "2026-12-24T16:34:15.090427+00:00",
+      "metrics": {
+        "watching": 20234,
+        "completed": 62185,
+        "on_hold": 6057,
+        "dropped": 16244,
+        "plan_to_watch": 52922,
+        "watching_completed": 82419,
+        "members": 158015,
+        "scoring_users": 55201,
+        "score": 7.45,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56348,
+      "title": "Dungeon no Naka no Hito",
+      "observed_at": "2026-12-24T16:34:16.369983+00:00",
+      "metrics": {
+        "watching": 6470,
+        "completed": 27897,
+        "on_hold": 1644,
+        "dropped": 4036,
+        "plan_to_watch": 16455,
+        "watching_completed": 34367,
+        "members": 56678,
+        "scoring_users": 22536,
+        "score": 7.14,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56653,
+      "title": "BanG Dream! Ave Mujica",
+      "observed_at": "2026-12-24T16:34:17.588463+00:00",
+      "metrics": {
+        "watching": 4580,
+        "completed": 19422,
+        "on_hold": 861,
+        "dropped": 1209,
+        "plan_to_watch": 14929,
+        "watching_completed": 24002,
+        "members": 41074,
+        "scoring_users": 17613,
+        "score": 8.08,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56734,
+      "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+      "observed_at": "2026-12-24T16:34:18.794332+00:00",
+      "metrics": {
+        "watching": 31680,
+        "completed": 109458,
+        "on_hold": 3226,
+        "dropped": 4871,
+        "plan_to_watch": 45417,
+        "watching_completed": 141138,
+        "members": 195396,
+        "scoring_users": 96085,
+        "score": 7.74,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56736,
+      "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+      "observed_at": "2026-12-24T16:34:20.030979+00:00",
+      "metrics": {
+        "watching": 8622,
+        "completed": 26178,
+        "on_hold": 736,
+        "dropped": 3135,
+        "plan_to_watch": 12565,
+        "watching_completed": 34800,
+        "members": 51236,
+        "scoring_users": 20855,
+        "score": 6.61,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56876,
+      "title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+      "observed_at": "2026-12-24T16:34:21.241051+00:00",
+      "metrics": {
+        "watching": 30244,
+        "completed": 54542,
+        "on_hold": 4971,
+        "dropped": 10974,
+        "plan_to_watch": 73462,
+        "watching_completed": 84786,
+        "members": 174715,
+        "scoring_users": 54137,
+        "score": 6.96,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56906,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "observed_at": "2026-12-24T16:34:22.466326+00:00",
+      "metrics": {
+        "watching": 1824,
+        "completed": 24355,
+        "on_hold": 412,
+        "dropped": 342,
+        "plan_to_watch": 29559,
+        "watching_completed": 26179,
+        "members": 56750,
+        "scoring_users": 15771,
+        "score": 6.68,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56980,
+      "title": "Karasu wa Aruji wo Erabanai",
+      "observed_at": "2026-12-24T16:34:23.682117+00:00",
+      "metrics": {
+        "watching": 8155,
+        "completed": 23459,
+        "on_hold": 2060,
+        "dropped": 2665,
+        "plan_to_watch": 29529,
+        "watching_completed": 31614,
+        "members": 66010,
+        "scoring_users": 20603,
+        "score": 8.05,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 57325,
+      "title": "Ramen Akaneko",
+      "observed_at": "2026-12-24T16:34:24.893600+00:00",
+      "metrics": {
+        "watching": 2278,
+        "completed": 8258,
+        "on_hold": 603,
+        "dropped": 1630,
+        "plan_to_watch": 6721,
+        "watching_completed": 10536,
+        "members": 19523,
+        "scoring_users": 7125,
+        "score": 7.41,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 57567,
+      "title": "Shy 2nd Season",
+      "observed_at": "2026-12-24T16:34:26.117436+00:00",
+      "metrics": {
+        "watching": 3244,
+        "completed": 14646,
+        "on_hold": 1069,
+        "dropped": 1379,
+        "plan_to_watch": 13109,
+        "watching_completed": 17890,
+        "members": 33565,
+        "scoring_users": 11638,
+        "score": 6.91,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58080,
+      "title": "Kenka Dokugaku",
+      "observed_at": "2026-12-24T16:34:27.337105+00:00",
+      "metrics": {
+        "watching": 11723,
+        "completed": 57640,
+        "on_hold": 2374,
+        "dropped": 6397,
+        "plan_to_watch": 23788,
+        "watching_completed": 69363,
+        "members": 102183,
+        "scoring_users": 45526,
+        "score": 7.31,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58271,
+      "title": "Honey Lemon Soda",
+      "observed_at": "2026-12-24T16:34:28.550143+00:00",
+      "metrics": {
+        "watching": 14171,
+        "completed": 66924,
+        "on_hold": 3392,
+        "dropped": 10911,
+        "plan_to_watch": 47861,
+        "watching_completed": 81095,
+        "members": 143543,
+        "scoring_users": 56732,
+        "score": 7.14,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58390,
+      "title": "Yofukashi no Uta Season 2",
+      "observed_at": "2026-12-24T16:34:29.782628+00:00",
+      "metrics": {
+        "watching": 29890,
+        "completed": 138471,
+        "on_hold": 6401,
+        "dropped": 3719,
+        "plan_to_watch": 96732,
+        "watching_completed": 168361,
+        "members": 275670,
+        "scoring_users": 112561,
+        "score": 8.33,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58484,
+      "title": "Ishura 2nd Season",
+      "observed_at": "2026-12-24T16:34:31.000362+00:00",
+      "metrics": {
+        "watching": 5092,
+        "completed": 24892,
+        "on_hold": 1086,
+        "dropped": 1332,
+        "plan_to_watch": 17878,
+        "watching_completed": 29984,
+        "members": 50450,
+        "scoring_users": 18224,
+        "score": 7.19,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58488,
+      "title": "Sengoku Youko: Senma Konton-hen",
+      "observed_at": "2026-12-24T16:34:32.226393+00:00",
+      "metrics": {
+        "watching": 3847,
+        "completed": 11498,
+        "on_hold": 1099,
+        "dropped": 1186,
+        "plan_to_watch": 13440,
+        "watching_completed": 15345,
+        "members": 31190,
+        "scoring_users": 9519,
+        "score": 7.57,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58614,
+      "title": "Teogonia",
+      "observed_at": "2026-12-24T16:34:33.438533+00:00",
+      "metrics": {
+        "watching": 4667,
+        "completed": 24116,
+        "on_hold": 762,
+        "dropped": 2411,
+        "plan_to_watch": 11378,
+        "watching_completed": 28783,
+        "members": 43470,
+        "scoring_users": 18687,
+        "score": 6.89,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58812,
+      "title": "Shin Samurai-den Yaiba",
+      "observed_at": "2026-12-24T16:34:34.683584+00:00",
+      "metrics": {
+        "watching": 9657,
+        "completed": 11005,
+        "on_hold": 2786,
+        "dropped": 4766,
+        "plan_to_watch": 17137,
+        "watching_completed": 20662,
+        "members": 45469,
+        "scoring_users": 12717,
+        "score": 7.19,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58853,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "observed_at": "2026-12-24T16:34:35.916002+00:00",
+      "metrics": {
+        "watching": 16876,
+        "completed": 70606,
+        "on_hold": 3355,
+        "dropped": 12035,
+        "plan_to_watch": 38229,
+        "watching_completed": 87482,
+        "members": 141434,
+        "scoring_users": 60074,
+        "score": 6.53,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59055,
+      "title": "Hana wa Saku, Shura no Gotoku",
+      "observed_at": "2026-12-24T16:34:37.133886+00:00",
+      "metrics": {
+        "watching": 4911,
+        "completed": 14007,
+        "on_hold": 1657,
+        "dropped": 3205,
+        "plan_to_watch": 19845,
+        "watching_completed": 18918,
+        "members": 43778,
+        "scoring_users": 13153,
+        "score": 7.09,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59095,
+      "title": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu 2nd Season",
+      "observed_at": "2026-12-24T16:34:38.352343+00:00",
+      "metrics": {
+        "watching": 14593,
+        "completed": 109961,
+        "on_hold": 1828,
+        "dropped": 2757,
+        "plan_to_watch": 28829,
+        "watching_completed": 124554,
+        "members": 158201,
+        "scoring_users": 78449,
+        "score": 7.59,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59135,
+      "title": "Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.",
+      "observed_at": "2026-12-24T16:34:39.565245+00:00",
+      "metrics": {
+        "watching": 20845,
+        "completed": 107891,
+        "on_hold": 3912,
+        "dropped": 11017,
+        "plan_to_watch": 40063,
+        "watching_completed": 128736,
+        "members": 184143,
+        "scoring_users": 89687,
+        "score": 6.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59136,
+      "title": "Tasokare Hotel",
+      "observed_at": "2026-12-24T16:34:40.794008+00:00",
+      "metrics": {
+        "watching": 4101,
+        "completed": 13960,
+        "on_hold": 1154,
+        "dropped": 2670,
+        "plan_to_watch": 15756,
+        "watching_completed": 18061,
+        "members": 37734,
+        "scoring_users": 12082,
+        "score": 7.23,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59142,
+      "title": "Unnamed Memory Act.2",
+      "observed_at": "2026-12-24T16:34:42.024823+00:00",
+      "metrics": {
+        "watching": 7065,
+        "completed": 29962,
+        "on_hold": 1819,
+        "dropped": 2697,
+        "plan_to_watch": 24915,
+        "watching_completed": 37027,
+        "members": 66631,
+        "scoring_users": 23591,
+        "score": 7.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59144,
+      "title": "Fuguushoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+      "observed_at": "2026-12-24T16:34:43.250275+00:00",
+      "metrics": {
+        "watching": 18490,
+        "completed": 89932,
+        "on_hold": 2706,
+        "dropped": 12216,
+        "plan_to_watch": 23428,
+        "watching_completed": 108422,
+        "members": 147063,
+        "scoring_users": 68781,
+        "score": 6.32,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59349,
+      "title": "Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi",
+      "observed_at": "2026-12-24T16:34:44.463583+00:00",
+      "metrics": {
+        "watching": 17791,
+        "completed": 74500,
+        "on_hold": 2884,
+        "dropped": 11491,
+        "plan_to_watch": 25014,
+        "watching_completed": 92291,
+        "members": 131936,
+        "scoring_users": 58780,
+        "score": 6.57,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59459,
+      "title": "Silent Witch: Chinmoku no Majo no Kakushigoto",
+      "observed_at": "2026-12-24T16:34:45.692383+00:00",
+      "metrics": {
+        "watching": 28987,
+        "completed": 153887,
+        "on_hold": 4093,
+        "dropped": 5771,
+        "plan_to_watch": 57213,
+        "watching_completed": 182874,
+        "members": 250323,
+        "scoring_users": 126160,
+        "score": 8.1,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60028,
+      "title": "Himekishi wa Barbaroi no Yome",
+      "observed_at": "2026-12-24T16:34:46.908013+00:00",
+      "metrics": {
+        "watching": 20444,
+        "completed": 51988,
+        "on_hold": 2465,
+        "dropped": 7594,
+        "plan_to_watch": 36653,
+        "watching_completed": 72432,
+        "members": 119615,
+        "scoring_users": 44142,
+        "score": 6.91,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60285,
+      "title": "Sakamoto Days Part 2",
+      "observed_at": "2026-12-24T16:34:48.147312+00:00",
+      "metrics": {
+        "watching": 27182,
+        "completed": 181432,
+        "on_hold": 4698,
+        "dropped": 3868,
+        "plan_to_watch": 68499,
+        "watching_completed": 208614,
+        "members": 285979,
+        "scoring_users": 135780,
+        "score": 7.9,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60293,
+      "title": "Ballpark de Tsukamaete!",
+      "observed_at": "2026-12-24T16:34:49.372522+00:00",
+      "metrics": {
+        "watching": 6777,
+        "completed": 23532,
+        "on_hold": 1695,
+        "dropped": 3559,
+        "plan_to_watch": 15647,
+        "watching_completed": 30309,
+        "members": 51416,
+        "scoring_users": 20445,
+        "score": 7.12,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60310,
+      "title": "Mairimashita! Iruma-kun 4th Season",
+      "observed_at": "2026-12-24T16:34:50.592286+00:00",
+      "metrics": {
+        "watching": 25616,
+        "completed": 34086,
+        "on_hold": 2302,
+        "dropped": 1624,
+        "plan_to_watch": 39429,
+        "watching_completed": 59702,
+        "members": 103399,
+        "scoring_users": 31464,
+        "score": 8.07,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60334,
+      "title": "Anne Shirley",
+      "observed_at": "2026-12-24T16:34:51.804451+00:00",
+      "metrics": {
+        "watching": 10112,
+        "completed": 17695,
+        "on_hold": 3212,
+        "dropped": 3959,
+        "plan_to_watch": 22879,
+        "watching_completed": 27807,
+        "members": 57948,
+        "scoring_users": 18505,
+        "score": 7.86,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60489,
+      "title": "Takopii no Genzai",
+      "observed_at": "2026-12-24T16:34:53.022827+00:00",
+      "metrics": {
+        "watching": 34211,
+        "completed": 240456,
+        "on_hold": 5235,
+        "dropped": 3460,
+        "plan_to_watch": 89675,
+        "watching_completed": 274667,
+        "members": 373467,
+        "scoring_users": 209342,
+        "score": 8.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60732,
+      "title": "Mizu Zokusei no Mahoutsukai",
+      "observed_at": "2026-12-24T16:34:54.253013+00:00",
+      "metrics": {
+        "watching": 24225,
+        "completed": 153901,
+        "on_hold": 2719,
+        "dropped": 8356,
+        "plan_to_watch": 33993,
+        "watching_completed": 178126,
+        "members": 223555,
+        "scoring_users": 117794,
+        "score": 7.06,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61048,
+      "title": "Neko to Ryuu",
+      "observed_at": "2026-12-24T16:34:55.499684+00:00",
+      "metrics": {
+        "watching": 11566,
+        "completed": 23561,
+        "on_hold": 1110,
+        "dropped": 2199,
+        "plan_to_watch": 17293,
+        "watching_completed": 35127,
+        "members": 55730,
+        "scoring_users": 20901,
+        "score": 7.81,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61240,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "observed_at": "2026-12-24T16:34:56.739517+00:00",
+      "metrics": {
+        "watching": 16896,
+        "completed": 71424,
+        "on_hold": 1277,
+        "dropped": 1310,
+        "plan_to_watch": 33999,
+        "watching_completed": 88320,
+        "members": 124907,
+        "scoring_users": 59531,
+        "score": 8.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61425,
+      "title": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "observed_at": "2026-12-24T16:34:57.960040+00:00",
+      "metrics": {
+        "watching": 11718,
+        "completed": 37922,
+        "on_hold": 1653,
+        "dropped": 2815,
+        "plan_to_watch": 21750,
+        "watching_completed": 49640,
+        "members": 76114,
+        "scoring_users": 32819,
+        "score": 7.59,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61483,
+      "title": "Tenmaku no Jaadugar",
+      "observed_at": "2026-12-24T16:34:59.175715+00:00",
+      "metrics": {
+        "watching": 20578,
+        "completed": 38823,
+        "on_hold": 2117,
+        "dropped": 2185,
+        "plan_to_watch": 44458,
+        "watching_completed": 59401,
+        "members": 108162,
+        "scoring_users": 37563,
+        "score": 8.34,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61686,
+      "title": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "observed_at": "2026-12-24T16:35:00.395991+00:00",
+      "metrics": {
+        "watching": 8066,
+        "completed": 25126,
+        "on_hold": 768,
+        "dropped": 2265,
+        "plan_to_watch": 12048,
+        "watching_completed": 33192,
+        "members": 48273,
+        "scoring_users": 20367,
+        "score": 7,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61687,
+      "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "observed_at": "2026-12-24T16:35:01.621273+00:00",
+      "metrics": {
+        "watching": 11069,
+        "completed": 46298,
+        "on_hold": 1217,
+        "dropped": 2425,
+        "plan_to_watch": 18513,
+        "watching_completed": 57367,
+        "members": 79812,
+        "scoring_users": 36947,
+        "score": 7.66,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61806,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+      "observed_at": "2026-12-24T16:35:02.864744+00:00",
+      "metrics": {
+        "watching": 145,
+        "completed": 1227,
+        "on_hold": 89,
+        "dropped": 67,
+        "plan_to_watch": 2137,
+        "watching_completed": 1372,
+        "members": 3673,
+        "scoring_users": 977,
+        "score": 7.38,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61839,
+      "title": "Aishiteru Game wo Owarasetai",
+      "observed_at": "2026-12-24T16:35:04.084066+00:00",
+      "metrics": {
+        "watching": 17702,
+        "completed": 52203,
+        "on_hold": 2728,
+        "dropped": 5437,
+        "plan_to_watch": 40425,
+        "watching_completed": 69905,
+        "members": 118848,
+        "scoring_users": 46257,
+        "score": 7.4,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62078,
+      "title": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+      "observed_at": "2026-12-24T16:35:05.310021+00:00",
+      "metrics": {
+        "watching": 11582,
+        "completed": 37031,
+        "on_hold": 835,
+        "dropped": 3641,
+        "plan_to_watch": 13235,
+        "watching_completed": 48613,
+        "members": 66324,
+        "scoring_users": 30162,
+        "score": 6.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62146,
+      "title": "Isekai Nonbiri Nouka 2",
+      "observed_at": "2026-12-24T16:35:06.523541+00:00",
+      "metrics": {
+        "watching": 17056,
+        "completed": 55562,
+        "on_hold": 1812,
+        "dropped": 2358,
+        "plan_to_watch": 29291,
+        "watching_completed": 72618,
+        "members": 106553,
+        "scoring_users": 41954,
+        "score": 7.27,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62164,
+      "title": "Akane-banashi",
+      "observed_at": "2026-12-24T16:35:07.737234+00:00",
+      "metrics": {
+        "watching": 12507,
+        "completed": 32397,
+        "on_hold": 2474,
+        "dropped": 3197,
+        "plan_to_watch": 32129,
+        "watching_completed": 44904,
+        "members": 82845,
+        "scoring_users": 29563,
+        "score": 7.92,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62193,
+      "title": "Paris ni Saku Etoile",
+      "observed_at": "2026-12-24T16:35:08.950659+00:00",
+      "metrics": {
+        "watching": 210,
+        "completed": 299,
+        "on_hold": 125,
+        "dropped": 46,
+        "plan_to_watch": 5840,
+        "watching_completed": 509,
+        "members": 6521,
+        "scoring_users": 246,
+        "score": 7.05,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62289,
+      "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+      "observed_at": "2026-12-24T16:35:10.166550+00:00",
+      "metrics": {
+        "watching": 8519,
+        "completed": 31552,
+        "on_hold": 713,
+        "dropped": 2844,
+        "plan_to_watch": 13044,
+        "watching_completed": 40071,
+        "members": 56672,
+        "scoring_users": 25956,
+        "score": 6.86,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62387,
+      "title": "Meitantei Conan Movie 29: Highway no Datenshi",
+      "observed_at": "2026-12-24T16:35:11.379807+00:00",
+      "metrics": {
+        "watching": 195,
+        "completed": 2329,
+        "on_hold": 88,
+        "dropped": 64,
+        "plan_to_watch": 2382,
+        "watching_completed": 2524,
+        "members": 5058,
+        "scoring_users": 1836,
+        "score": 7.24,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62513,
+      "title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+      "observed_at": "2026-12-24T16:35:12.610049+00:00",
+      "metrics": {
+        "watching": 19139,
+        "completed": 59612,
+        "on_hold": 1417,
+        "dropped": 1368,
+        "plan_to_watch": 32190,
+        "watching_completed": 78751,
+        "members": 113727,
+        "scoring_users": 48751,
+        "score": 7.8,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62535,
+      "title": "Hanaori-san wa Tensei shitemo Kenka ga Shitai",
+      "observed_at": "2026-12-24T16:35:13.826023+00:00",
+      "metrics": {
+        "watching": 9941,
+        "completed": 23208,
+        "on_hold": 1186,
+        "dropped": 3249,
+        "plan_to_watch": 16950,
+        "watching_completed": 33149,
+        "members": 54536,
+        "scoring_users": 20822,
+        "score": 7.39,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62601,
+      "title": "Marriagetoxin",
+      "observed_at": "2026-12-24T16:35:15.041665+00:00",
+      "metrics": {
+        "watching": 35339,
+        "completed": 79029,
+        "on_hold": 4542,
+        "dropped": 8076,
+        "plan_to_watch": 54495,
+        "watching_completed": 114368,
+        "members": 182062,
+        "scoring_users": 70752,
+        "score": 7.55,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62604,
+      "title": "Otaku ni Yasashii Gal wa Inai!?",
+      "observed_at": "2026-12-24T16:35:16.285143+00:00",
+      "metrics": {
+        "watching": 22964,
+        "completed": 71289,
+        "on_hold": 2667,
+        "dropped": 4411,
+        "plan_to_watch": 39283,
+        "watching_completed": 94253,
+        "members": 140949,
+        "scoring_users": 61272,
+        "score": 7.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62811,
+      "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+      "observed_at": "2026-12-24T16:35:17.498350+00:00",
+      "metrics": {
+        "watching": 15547,
+        "completed": 47065,
+        "on_hold": 1535,
+        "dropped": 1923,
+        "plan_to_watch": 29871,
+        "watching_completed": 62612,
+        "members": 95942,
+        "scoring_users": 40656,
+        "score": 8.01,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62856,
+      "title": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "observed_at": "2026-12-24T16:35:18.716700+00:00",
+      "metrics": {
+        "watching": 21989,
+        "completed": 34837,
+        "on_hold": 2462,
+        "dropped": 4555,
+        "plan_to_watch": 48279,
+        "watching_completed": 56826,
+        "members": 112128,
+        "scoring_users": 33741,
+        "score": 7.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62913,
+      "title": "Needy Girl Overdose",
+      "observed_at": "2026-12-24T16:35:19.932823+00:00",
+      "metrics": {
+        "watching": 15364,
+        "completed": 16174,
+        "on_hold": 3020,
+        "dropped": 7605,
+        "plan_to_watch": 30242,
+        "watching_completed": 31538,
+        "members": 72667,
+        "scoring_users": 19747,
+        "score": 6.89,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62936,
+      "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "observed_at": "2026-12-24T16:35:21.144403+00:00",
+      "metrics": {
+        "watching": 20452,
+        "completed": 58071,
+        "on_hold": 2227,
+        "dropped": 3138,
+        "plan_to_watch": 43364,
+        "watching_completed": 78523,
+        "members": 127252,
+        "scoring_users": 53074,
+        "score": 8.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 63011,
+      "title": "Chiikawa Movie: Ningyo no Shima no Himitsu",
+      "observed_at": "2026-12-24T16:35:22.377359+00:00",
+      "metrics": {
+        "watching": 154,
+        "completed": 1883,
+        "on_hold": 48,
+        "dropped": 71,
+        "plan_to_watch": 3117,
+        "watching_completed": 2037,
+        "members": 5273,
+        "scoring_users": 1560,
+        "score": 8.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 63130,
+      "title": "Boku no Hero Academia: More",
+      "observed_at": "2026-12-24T16:35:23.591911+00:00",
+      "metrics": {
+        "watching": 1776,
+        "completed": 61589,
+        "on_hold": 440,
+        "dropped": 175,
+        "plan_to_watch": 19221,
+        "watching_completed": 63365,
+        "members": 83255,
+        "scoring_users": 44348,
+        "score": 8.08,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 64102,
+      "title": "Kujira wo Yumemu",
+      "observed_at": "2026-12-24T16:35:24.816166+00:00",
+      "metrics": {
+        "watching": 91,
+        "completed": 568,
+        "on_hold": 23,
+        "dropped": 40,
+        "plan_to_watch": 873,
+        "watching_completed": 659,
+        "members": 1596,
+        "scoring_users": 420,
+        "score": 6.88,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 64597,
+      "title": "Mob Psycho 100: 10-shuunen Kinen Tokubetsu Eizou",
+      "observed_at": "2026-12-24T16:35:26.040738+00:00",
+      "metrics": {
+        "watching": 179,
+        "completed": 2431,
+        "on_hold": 57,
+        "dropped": 58,
+        "plan_to_watch": 1428,
+        "watching_completed": 2610,
+        "members": 4153,
+        "scoring_users": 1542,
+        "score": 7.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
     }
   ],
   "runs": [
@@ -49218,11 +50758,430 @@
       "expected": 77,
       "successes": 77,
       "finished_at": "2026-12-24T09:46:38.476066+00:00"
+    },
+    {
+      "started_at": "2026-12-24T16:33:51.257472+00:00",
+      "errors": [],
+      "expected": 77,
+      "successes": 77,
+      "finished_at": "2026-12-24T16:35:26.040799+00:00"
     }
   ],
   "results": [
     {
       "run": "2026-12-24T09:43:57.466306+00:00",
+      "rows": [
+        {
+          "watching_share_pct": 9.505658213151674,
+          "control_watching_share_pct": 10.837121076554167,
+          "sequel_id": 63139,
+          "sequel_title": "Sakamoto Days 2nd Season",
+          "prequel_id": 60285,
+          "prequel_title": "Sakamoto Days Part 2",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            58390,
+            59459,
+            60732,
+            59095,
+            53065
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 7.990626930897133,
+          "control_watching_share_pct": null,
+          "sequel_id": 63193,
+          "sequel_title": "One Punch Man 3 Part 2",
+          "prequel_id": 52807,
+          "prequel_title": "One Punch Man 3",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [],
+          "matched_today": 0
+        },
+        {
+          "watching_share_pct": 18.85930925602717,
+          "control_watching_share_pct": 12.805599681030827,
+          "sequel_id": 59928,
+          "sequel_title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+          "prequel_id": 51122,
+          "prequel_title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            53434,
+            56230,
+            48418,
+            54968,
+            52367
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 3.213354015370514,
+          "control_watching_share_pct": null,
+          "sequel_id": 63822,
+          "sequel_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+          "prequel_id": 56906,
+          "prequel_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            63130
+          ],
+          "matched_today": 1
+        },
+        {
+          "watching_share_pct": 19.411315530700477,
+          "control_watching_share_pct": 16.29309549656939,
+          "sequel_id": 64524,
+          "sequel_title": "Marriagetoxin 2nd Season",
+          "prequel_id": 62601,
+          "prequel_title": "Marriagetoxin",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            56734,
+            56876,
+            62604,
+            61839,
+            60028
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 13.534809974535147,
+          "control_watching_share_pct": 16.846659865620712,
+          "sequel_id": 65032,
+          "sequel_title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "prequel_id": 61240,
+          "prequel_title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            62936,
+            61483,
+            62513,
+            62856,
+            62811
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.933903230596272,
+          "control_watching_share_pct": 12.572170802532524,
+          "sequel_id": 61304,
+          "sequel_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+          "prequel_id": 58853,
+          "prequel_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            59349,
+            58271,
+            55997,
+            59144,
+            59135
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 18.714766086104138,
+          "control_watching_share_pct": null,
+          "sequel_id": 63632,
+          "sequel_title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+          "prequel_id": 49818,
+          "prequel_title": "Guimi Zhi Zhu: Xiaochou Pian",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            53447,
+            60489
+          ],
+          "matched_today": 2
+        },
+        {
+          "watching_share_pct": 15.105638053845226,
+          "control_watching_share_pct": 16.00300384868112,
+          "sequel_id": 64439,
+          "sequel_title": "Akane-banashi 2nd Season",
+          "prequel_id": 62164,
+          "prequel_title": "Akane-banashi",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            61425,
+            61687,
+            62146,
+            62913,
+            60310
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 12.978628304666678,
+          "control_watching_share_pct": 12.354750253760965,
+          "sequel_id": 63885,
+          "sequel_title": "The Fable 2nd Season",
+          "prequel_id": 55911,
+          "prequel_title": "The Fable",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            56980,
+            39894,
+            53407,
+            56230,
+            58080
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.153583950136346,
+          "control_watching_share_pct": 10.604673500322672,
+          "sequel_id": 61324,
+          "sequel_title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "prequel_id": 56653,
+          "prequel_title": "BanG Dream! Ave Mujica",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            59055,
+            59136,
+            58484,
+            51119,
+            59142
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 20.75661318689207,
+          "control_watching_share_pct": 16.831315892229597,
+          "sequel_id": 65025,
+          "sequel_title": "Neko to Ryuu 2nd Season",
+          "prequel_id": 61048,
+          "prequel_title": "Neko to Ryuu",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            62078,
+            62289,
+            62535,
+            56736,
+            61686
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 21.241779752347856,
+          "control_watching_share_pct": 13.179802380767136,
+          "sequel_id": 62580,
+          "sequel_title": "Shin Samurai-den Yaiba: Kaguya-hen",
+          "prequel_id": 58812,
+          "prequel_title": "Shin Samurai-den Yaiba",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            58614,
+            55514,
+            60334,
+            60293,
+            55995
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 3.9477266539613396,
+          "control_watching_share_pct": 3.798219584569733,
+          "sequel_id": 63851,
+          "sequel_title": "Love Live! Hasunosora Jogakuin School Idol Club",
+          "prequel_id": 61806,
+          "prequel_title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            62387,
+            64102,
+            64597,
+            63011,
+            62193
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.66615431909007,
+          "control_watching_share_pct": 11.654351238561967,
+          "sequel_id": 60555,
+          "sequel_title": "Ramen Akaneko: Sono Ni",
+          "prequel_id": 57325,
+          "prequel_title": "Ramen Akaneko",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-24",
+          "metrics": {
+            "watching": null,
+            "completed": null,
+            "on_hold": null,
+            "dropped": null,
+            "plan_to_watch": null,
+            "watching_completed": null,
+            "members": null,
+            "scoring_users": null
+          },
+          "controls": [
+            57567,
+            58488,
+            56348,
+            56189,
+            51461
+          ],
+          "matched_today": 5
+        }
+      ]
+    },
+    {
+      "run": "2026-12-24T16:33:51.257472+00:00",
       "rows": [
         {
           "watching_share_pct": 9.505658213151674,
