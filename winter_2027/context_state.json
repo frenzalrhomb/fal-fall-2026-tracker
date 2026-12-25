@@ -5103,6 +5103,2558 @@
       "media_type": "tv",
       "observed_at": "2026-12-24T16:39:42.845041+00:00",
       "kind": "anime"
+    },
+    {
+      "id": 63139,
+      "title": "Sakamoto Days 2nd Season",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 73,
+          "name": "TMS Entertainment"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 60285,
+          "title": "Sakamoto Days Part 2",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-19",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 75066,
+      "num_scoring_users": 3,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:31.199516+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61035,
+      "title": "Kininatteru Hito ga Otoko ja Nakatta",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 1835,
+          "name": "CloverWorks"
+        }
+      ],
+      "genres": [
+        {
+          "id": 26,
+          "name": "Girls Love"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 66819,
+      "num_scoring_users": 92,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:32.312073+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63193,
+      "title": "One Punch Man 3 Part 2",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 7,
+          "name": "J.C.Staff"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 20,
+          "name": "Parody"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        },
+        {
+          "id": 31,
+          "name": "Super Power"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 52807,
+          "title": "One Punch Man 3",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "num_episodes": 13,
+      "average_episode_duration": 0,
+      "num_list_users": 60114,
+      "num_scoring_users": 4,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:33.430299+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 59928,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 911,
+          "name": "Passione"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 37,
+          "name": "Supernatural"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 5341,
+          "title": "Ookami to Koushinryou II",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 51122,
+          "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-14",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 56824,
+      "num_scoring_users": 2,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:34.552997+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63822,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1237,
+          "name": "Millepensee"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 56906,
+          "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-13",
+      "num_episodes": 12,
+      "average_episode_duration": 0,
+      "num_list_users": 39924,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:35.661441+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64524,
+      "title": "Marriagetoxin 2nd Season",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 3045,
+          "name": "Bones Film"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 62601,
+          "title": "Marriagetoxin",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-05",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 36850,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:36.774283+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65032,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 95,
+          "name": "Doga Kobo"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 83,
+          "name": "Villainess"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 61240,
+          "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 34961,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:37.897954+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62989,
+      "title": "Kakunaru Ue wa",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 2835,
+          "name": "ROLL2"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 9,
+          "name": "Ecchi"
+        },
+        {
+          "id": 69,
+          "name": "Otaku Culture"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 33455,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:39.008700+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63174,
+      "title": "Jirai nan desu ka? Chihara-san",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 118,
+          "name": "SynergySP"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 74,
+          "name": "Love Status Quo"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 29563,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:40.123454+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61304,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 118,
+          "name": "SynergySP"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 74,
+          "name": "Love Status Quo"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 23,
+          "name": "School"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 58853,
+          "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-06",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 26846,
+      "num_scoring_users": 31,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:41.253185+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61015,
+      "title": "Himekishi-sama no Himo",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1547,
+          "name": "Blade"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-03",
+      "num_episodes": 13,
+      "average_episode_duration": 0,
+      "num_list_users": 26419,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:42.373432+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63419,
+      "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 103,
+          "name": "Tatsunoko Production"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 39196,
+          "title": "Mairimashita! Iruma-kun",
+          "relation_type": "parent_story"
+        }
+      ],
+      "start_date": "2027-01-04",
+      "num_episodes": 12,
+      "average_episode_duration": 0,
+      "num_list_users": 24344,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:43.493774+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63632,
+      "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "source": "web_novel",
+      "studios": [
+        {
+          "id": 1350,
+          "name": "B.CMAY PICTURES"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 7,
+          "name": "Mystery"
+        },
+        {
+          "id": 41,
+          "name": "Suspense"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 49818,
+          "title": "Guimi Zhi Zhu: Xiaochou Pian",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-16",
+      "num_episodes": 14,
+      "average_episode_duration": 0,
+      "num_list_users": 23533,
+      "num_scoring_users": 2,
+      "status": "not_yet_aired",
+      "media_type": "ona",
+      "observed_at": "2026-12-25T16:44:44.612027+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 60253,
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 3040,
+          "name": "Durandal"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 22285,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:45.741573+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62100,
+      "title": "Hirayasumi",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 2157,
+          "name": "Production +h."
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        },
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 22038,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:46.873309+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64439,
+      "title": "Akane-banashi 2nd Season",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 218,
+          "name": "Zexcs"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 70,
+          "name": "Performing Arts"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 62164,
+          "title": "Akane-banashi",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 18229,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:47.984386+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62311,
+      "title": "Kekkaishi no Ichirinka",
+      "source": "novel",
+      "studios": [
+        {
+          "id": 1103,
+          "name": "TROYCA"
+        }
+      ],
+      "genres": [
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 37,
+          "name": "Supernatural"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-06",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 17849,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:49.099046+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63215,
+      "title": "Historie",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 839,
+          "name": "LIDENFILMS"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 17461,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:50.210714+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63640,
+      "title": "Bless",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 56,
+          "name": "A-1 Pictures"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        },
+        {
+          "id": 80,
+          "name": "Visual Arts"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 12,
+      "average_episode_duration": 0,
+      "num_list_users": 17081,
+      "num_scoring_users": 14,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:51.344363+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63885,
+      "title": "The Fable 2nd Season",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 200,
+          "name": "Tezuka Productions"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        },
+        {
+          "id": 41,
+          "name": "Suspense"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 55911,
+          "title": "The Fable",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 16304,
+      "num_scoring_users": 2,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:52.457736+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62808,
+      "title": "Isshiki-san wa Koi wo Shiritai.",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 765,
+          "name": "Sakura Create"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 12,
+      "average_episode_duration": 0,
+      "num_list_users": 15796,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:53.567449+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64555,
+      "title": "Murciélago",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 41,
+          "name": "Satelight"
+        },
+        {
+          "id": 2405,
+          "name": "Staple Entertainment"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 26,
+          "name": "Girls Love"
+        },
+        {
+          "id": 58,
+          "name": "Gore"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 13452,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:54.675301+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64374,
+      "title": "Dengeki Daisy",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 37,
+          "name": "Studio Deen"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 25,
+          "name": "Shoujo"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 12664,
+      "num_scoring_users": 8,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:55.793145+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64950,
+      "title": "Shishite Ikiru SSS-kyuu Hunter",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 3386,
+          "name": "Studio fu"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 78,
+          "name": "Time Travel"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 12269,
+      "num_scoring_users": 2,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:56.902946+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63763,
+      "title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 7,
+          "name": "J.C.Staff"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-04",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 12179,
+      "num_scoring_users": 38,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:58.026509+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 2201,
+          "name": "Studio Palette"
+        }
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 12008,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:44:59.149024+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63476,
+      "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 1813,
+          "name": "Studio Lings"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 83,
+          "name": "Villainess"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-01",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 11777,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:00.287386+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61135,
+      "title": "Giant Ojousama",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 103,
+          "name": "Tatsunoko Production"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 9,
+          "name": "Ecchi"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-12",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 10811,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:01.397937+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62483,
+      "title": "Kaze wo Tsugumono",
+      "source": "original",
+      "studios": [
+        {
+          "id": 1967,
+          "name": "Drive"
+        },
+        {
+          "id": 1995,
+          "name": "Live2D Creative Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        },
+        {
+          "id": 21,
+          "name": "Samurai"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 13,
+      "average_episode_duration": 0,
+      "num_list_users": 9797,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:02.510356+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62188,
+      "title": "Kaketa Tsuki no Mercedes",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 2909,
+          "name": "Teddy"
+        }
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        },
+        {
+          "id": 32,
+          "name": "Vampire"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 9699,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:03.622177+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62605,
+      "title": "Matsurika Kanriden",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1978,
+          "name": "Maho Film"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 25,
+          "name": "Shoujo"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-05",
+      "num_episodes": 13,
+      "average_episode_duration": 0,
+      "num_list_users": 9541,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:04.743459+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64467,
+      "title": "Sudachi no Maoujou",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 439,
+          "name": "Project No.9"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-04",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 9195,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:05.856987+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61324,
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "source": "mixed_media",
+      "studios": [
+        {
+          "id": 3194,
+          "name": "Nichicaline"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 56653,
+          "title": "BanG Dream! Ave Mujica",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 8904,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:06.972313+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65025,
+      "title": "Neko to Ryuu 2nd Season",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 28,
+          "name": "OLM"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 61048,
+          "title": "Neko to Ryuu",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 8588,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:08.143722+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61756,
+      "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1379,
+          "name": "Zero-G"
+        },
+        {
+          "id": 2985,
+          "name": "Saber Works"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 8006,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:09.270252+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63730,
+      "title": "Isekai Tensei Soudouki",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 37,
+          "name": "Studio Deen"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-06",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 7838,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:10.377451+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64600,
+      "title": "Kizuguchi to Houtai",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 7,
+          "name": "J.C.Staff"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 7436,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:11.487331+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63256,
+      "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 2201,
+          "name": "Studio Palette"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 7290,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:12.610843+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 62580,
+      "title": "Shin Samurai-den Yaiba: Kaguya-hen",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 858,
+          "name": "Wit Studio"
+        },
+        {
+          "id": 3208,
+          "name": "Studio Kurm"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 21,
+          "name": "Samurai"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 2335,
+          "title": "Kenyuu Densetsu Yaiba",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 58812,
+          "title": "Shin Samurai-den Yaiba",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 6556,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:13.725342+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63998,
+      "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 3319,
+          "name": "Yanchester"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-04",
+      "num_episodes": 13,
+      "average_episode_duration": 0,
+      "num_list_users": 6695,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:14.843897+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64665,
+      "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 2212,
+          "name": "Tsumugi Akita Animation Lab"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 6303,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:15.957222+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63706,
+      "title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 2411,
+          "name": "Studio Massket"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 72,
+          "name": "Reincarnation"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 6337,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:17.084182+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64608,
+      "title": "Toratsugumi: Tsugumi Project",
+      "source": "other",
+      "studios": [
+        {
+          "id": 2034,
+          "name": "Akatsuki"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 6156,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:18.204813+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 61282,
+      "title": "Ore to Yuu-nii!",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 101,
+          "name": "Studio Hibari"
+        }
+      ],
+      "genres": [
+        {
+          "id": 28,
+          "name": "Boys Love"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 5647,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:19.323476+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63851,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "source": "other",
+      "studios": [
+        {
+          "id": 1892,
+          "name": "Sublimation"
+        }
+      ],
+      "genres": [
+        {
+          "id": 60,
+          "name": "Idols (Female)"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        },
+        {
+          "id": 23,
+          "name": "School"
+        },
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 15051,
+          "title": "Love Live! School Idol Project",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 32526,
+          "title": "Love Live! Sunshine!!",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 40879,
+          "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 41169,
+          "title": "Love Live! Superstar!!",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 61806,
+          "title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-10",
+      "num_episodes": 7,
+      "average_episode_duration": 0,
+      "num_list_users": 5413,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:20.441606+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63970,
+      "title": "Pen to Wappa to Jijitsukon",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 1264,
+          "name": "EMT Squared"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 39,
+          "name": "Detective"
+        },
+        {
+          "id": 7,
+          "name": "Mystery"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 5469,
+      "num_scoring_users": 1,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:21.551480+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63424,
+      "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1521,
+          "name": "Studio Elle"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-09",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 4847,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:22.662518+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 60549,
+      "title": "Arcanadea",
+      "source": "other",
+      "studios": [
+        {
+          "id": 1687,
+          "name": "Yokohama Animation Lab"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 4401,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:23.770562+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64782,
+      "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "source": "novel",
+      "studios": [
+        {
+          "id": 3173,
+          "name": "BENTEN Film"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 7,
+          "name": "Mystery"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-11",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 4293,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:24.893549+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65078,
+      "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "source": "game",
+      "studios": [
+        {
+          "id": 2288,
+          "name": "Qzil.la"
+        },
+        {
+          "id": 3306,
+          "name": "Studio Keel"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 30757,
+          "title": "Monster Strike",
+          "relation_type": "other"
+        }
+      ],
+      "start_date": "2027-01-05",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 3933,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:26.011360+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 60555,
+      "title": "Ramen Akaneko: Sono Ni",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 2642,
+          "name": "E&H Production"
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Anthropomorphic"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        },
+        {
+          "id": 48,
+          "name": "Workplace"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 57325,
+          "title": "Ramen Akaneko",
+          "relation_type": "prequel"
+        }
+      ],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 3330,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:27.141030+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 63038,
+      "title": "Charisma",
+      "source": "mixed_media",
+      "studios": [
+        {
+          "id": 2951,
+          "name": "Pierrot Films"
+        }
+      ],
+      "genres": [
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 55270,
+          "title": "Mechamecha Charisma",
+          "relation_type": "other"
+        },
+        {
+          "id": 58311,
+          "title": "Charisma 1-shuukan",
+          "relation_type": "other"
+        },
+        {
+          "id": 58347,
+          "title": "Otsu Charisma! Bounenkai",
+          "relation_type": "other"
+        },
+        {
+          "id": 58354,
+          "title": "Charisma tte Ii na",
+          "relation_type": "other"
+        },
+        {
+          "id": 60078,
+          "title": "Charisma Picnic",
+          "relation_type": "other"
+        },
+        {
+          "id": 60320,
+          "title": "Charisma Pizza Party",
+          "relation_type": "other"
+        },
+        {
+          "id": 61671,
+          "title": "Charisma Jamboree",
+          "relation_type": "other"
+        },
+        {
+          "id": 61677,
+          "title": "Charisma in Da House",
+          "relation_type": "other"
+        },
+        {
+          "id": 63521,
+          "title": "Charisma Sabira",
+          "relation_type": "other"
+        },
+        {
+          "id": 63555,
+          "title": "Chou Charisma Bon-Odori",
+          "relation_type": "other"
+        },
+        {
+          "id": 64469,
+          "title": "Roman Jet Charisma",
+          "relation_type": "other"
+        }
+      ],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 3273,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:28.279529+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65437,
+      "title": "Isekai Douraku ni Akitara",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 2844,
+          "name": "Imagica Infos"
+        },
+        {
+          "id": 2983,
+          "name": "Imageworks Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 3440,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:29.633220+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64906,
+      "title": "Aoharu Once More",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 2844,
+          "name": "Imagica Infos"
+        },
+        {
+          "id": 2983,
+          "name": "Imageworks Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 28,
+          "name": "Boys Love"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-08",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 2720,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:30.757661+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64466,
+      "title": "Nabe ni Tama wo Ukenagara",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 7,
+          "name": "J.C.Staff"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 47,
+          "name": "Gourmet"
+        },
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-06",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 2582,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:31.880541+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65053,
+      "title": "Shin Oishinbo",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 118,
+          "name": "SynergySP"
+        },
+        {
+          "id": 136,
+          "name": "Vega Entertainment"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 47,
+          "name": "Gourmet"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 1093,
+          "title": "Oishinbo",
+          "relation_type": "other"
+        }
+      ],
+      "start_date": "2027-01-05",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 1259,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:33.024791+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65584,
+      "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 2844,
+          "name": "Imagica Infos"
+        },
+        {
+          "id": 2983,
+          "name": "Imageworks Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 83,
+          "name": "Villainess"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-07",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 994,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:34.153485+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 57821,
+      "title": "Wanpaku! Touken Ranbu",
+      "source": "game",
+      "studios": [
+        {
+          "id": 866,
+          "name": "Fanworks"
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Anthropomorphic"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 33023,
+          "title": "Touken Ranbu: Hanamaru",
+          "relation_type": "parent_story"
+        }
+      ],
+      "start_date": "2027-01-06",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 592,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:35.269032+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64746,
+      "title": "Komadori Mofmof Parade",
+      "source": "game",
+      "studios": [
+        {
+          "id": 1133,
+          "name": "dwarf"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 29,
+          "name": "Space"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 33899,
+          "title": "IDOLiSH7",
+          "relation_type": "other"
+        }
+      ],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 347,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:36.398250+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65423,
+      "title": "Peropero★Sparkles",
+      "source": "other",
+      "studios": [
+        {
+          "id": 472,
+          "name": "Usagi Ou"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 191,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:37.528425+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 64744,
+      "title": "Josemaru",
+      "source": "other",
+      "studios": [
+        {
+          "id": 1133,
+          "name": "dwarf"
+        },
+        {
+          "id": 3357,
+          "name": "Flow Entertainment"
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Anthropomorphic"
+        },
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-10",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 183,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:38.654077+00:00",
+      "kind": "anime"
+    },
+    {
+      "id": 65601,
+      "title": "Neko Neko Sangokushi",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 2844,
+          "name": "Imagica Infos"
+        },
+        {
+          "id": 2983,
+          "name": "Imageworks Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Anthropomorphic"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [],
+      "start_date": "2027-01-18",
+      "num_episodes": 0,
+      "average_episode_duration": 0,
+      "num_list_users": 73,
+      "num_scoring_users": 0,
+      "status": "not_yet_aired",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:39.767634+00:00",
+      "kind": "anime"
     }
   ],
   "manga": [],
@@ -6919,6 +9471,913 @@
       "status": "finished_airing",
       "media_type": "tv",
       "observed_at": "2026-12-24T16:40:00.565814+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 49818,
+      "title": "Guimi Zhi Zhu: Xiaochou Pian",
+      "source": "web_novel",
+      "studios": [
+        {
+          "id": 1350,
+          "name": "B.CMAY PICTURES"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 7,
+          "name": "Mystery"
+        },
+        {
+          "id": 41,
+          "name": "Suspense"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 62276,
+          "title": "Guimi Zhi Zhu Specials",
+          "relation_type": "side_story"
+        },
+        {
+          "id": 62286,
+          "title": "Guimi Zhi Zhu: Q Ban Xiao Juchang",
+          "relation_type": "side_story"
+        },
+        {
+          "id": 63632,
+          "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2025-06-28",
+      "end_date": "2025-08-16",
+      "num_episodes": 13,
+      "average_episode_duration": 2100,
+      "mean": 8.61,
+      "num_list_users": 241966,
+      "num_scoring_users": 92567,
+      "status": "finished_airing",
+      "media_type": "ona",
+      "observed_at": "2026-12-25T16:45:40.884207+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 51122,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 911,
+          "name": "Passione"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 37,
+          "name": "Supernatural"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 2966,
+          "title": "Ookami to Koushinryou",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 5341,
+          "title": "Ookami to Koushinryou II",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 6007,
+          "title": "Ookami to Koushinryou II: Ookami to Kohakuiro no Yuuutsu",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 59928,
+          "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2024-04-02",
+      "end_date": "2024-09-24",
+      "num_episodes": 25,
+      "average_episode_duration": 1430,
+      "mean": 8.13,
+      "num_list_users": 276288,
+      "num_scoring_users": 91909,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:42.001040+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 52807,
+      "title": "One Punch Man 3",
+      "source": "web_manga",
+      "studios": [
+        {
+          "id": 7,
+          "name": "J.C.Staff"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 20,
+          "name": "Parody"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        },
+        {
+          "id": 31,
+          "name": "Super Power"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 34134,
+          "title": "One Punch Man 2nd Season",
+          "relation_type": "prequel"
+        },
+        {
+          "id": 62653,
+          "title": "One Punch Man 2nd Season: Ichigeki de Wakaru! Maji Furikaeri!",
+          "relation_type": "prequel"
+        },
+        {
+          "id": 63193,
+          "title": "One Punch Man 3 Part 2",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2025-10-12",
+      "end_date": "2025-12-28",
+      "num_episodes": 12,
+      "average_episode_duration": 1440,
+      "mean": 4.78,
+      "num_list_users": 467865,
+      "num_scoring_users": 137972,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:43.124421+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 55911,
+      "title": "The Fable",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 200,
+          "name": "Tezuka Productions"
+        }
+      ],
+      "genres": [
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 42,
+          "name": "Seinen"
+        },
+        {
+          "id": 41,
+          "name": "Suspense"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 63885,
+          "title": "The Fable 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2024-04-07",
+      "end_date": "2024-09-29",
+      "num_episodes": 25,
+      "average_episode_duration": 1371,
+      "mean": 8.15,
+      "num_list_users": 120898,
+      "num_scoring_users": 45202,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:44.253916+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 56653,
+      "title": "BanG Dream! Ave Mujica",
+      "source": "mixed_media",
+      "studios": [
+        {
+          "id": 537,
+          "name": "SANZIGEN"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 54959,
+          "title": "BanG Dream! It's MyGO!!!!!",
+          "relation_type": "prequel"
+        },
+        {
+          "id": 61160,
+          "title": "Imprisoned XII",
+          "relation_type": "other"
+        },
+        {
+          "id": 61324,
+          "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "relation_type": "sequel"
+        },
+        {
+          "id": 61336,
+          "title": "Ichijitsusenshu",
+          "relation_type": "other"
+        },
+        {
+          "id": 61574,
+          "title": "Kao",
+          "relation_type": "other"
+        },
+        {
+          "id": 62270,
+          "title": "BanG Dream! Ave Mujica: Prima Aurora",
+          "relation_type": "side_story"
+        },
+        {
+          "id": 63475,
+          "title": "KiLLKiSS feat. Rhodes Island Band Girls",
+          "relation_type": "other"
+        },
+        {
+          "id": 64440,
+          "title": "The Whole Blue World",
+          "relation_type": "other"
+        }
+      ],
+      "start_date": "2025-01-02",
+      "end_date": "2025-03-27",
+      "num_episodes": 13,
+      "average_episode_duration": 1420,
+      "mean": 8.08,
+      "num_list_users": 41087,
+      "num_scoring_users": 17627,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:45.368951+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 56906,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 1237,
+          "name": "Millepensee"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 62,
+          "name": "Isekai"
+        },
+        {
+          "id": 23,
+          "name": "School"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 52830,
+          "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+          "relation_type": "prequel"
+        },
+        {
+          "id": 63822,
+          "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-03-31",
+      "end_date": "2026-03-31",
+      "num_episodes": 1,
+      "average_episode_duration": 2844,
+      "mean": 6.68,
+      "num_list_users": 56795,
+      "num_scoring_users": 15798,
+      "status": "finished_airing",
+      "media_type": "tv_special",
+      "observed_at": "2026-12-25T16:45:46.490450+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 57325,
+      "title": "Ramen Akaneko",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 2642,
+          "name": "E&H Production"
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Anthropomorphic"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        },
+        {
+          "id": 48,
+          "name": "Workplace"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 60555,
+          "title": "Ramen Akaneko: Sono Ni",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2024-07-04",
+      "end_date": "2024-09-19",
+      "num_episodes": 12,
+      "average_episode_duration": 1400,
+      "mean": 7.41,
+      "num_list_users": 19528,
+      "num_scoring_users": 7127,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:47.606213+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 58812,
+      "title": "Shin Samurai-den Yaiba",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 858,
+          "name": "Wit Studio"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Adventure"
+        },
+        {
+          "id": 21,
+          "name": "Samurai"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 2335,
+          "title": "Kenyuu Densetsu Yaiba",
+          "relation_type": "alternative_version"
+        },
+        {
+          "id": 62580,
+          "title": "Shin Samurai-den Yaiba: Kaguya-hen",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2025-04-05",
+      "end_date": "2025-09-27",
+      "num_episodes": 24,
+      "average_episode_duration": 1430,
+      "mean": 7.19,
+      "num_list_users": 45475,
+      "num_scoring_users": 12720,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:48.730531+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 58853,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 118,
+          "name": "SynergySP"
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 74,
+          "name": "Love Status Quo"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 23,
+          "name": "School"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 61304,
+          "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2025-01-07",
+      "end_date": "2025-03-25",
+      "num_episodes": 12,
+      "average_episode_duration": 1430,
+      "mean": 6.53,
+      "num_list_users": 141520,
+      "num_scoring_users": 60115,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:49.853510+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 60285,
+      "title": "Sakamoto Days Part 2",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 73,
+          "name": "TMS Entertainment"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 68,
+          "name": "Organized Crime"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 58939,
+          "title": "Sakamoto Days",
+          "relation_type": "prequel"
+        },
+        {
+          "id": 63139,
+          "title": "Sakamoto Days 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2025-07-15",
+      "end_date": "2025-09-23",
+      "num_episodes": 11,
+      "average_episode_duration": 1503,
+      "mean": 7.9,
+      "num_list_users": 286109,
+      "num_scoring_users": 135863,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:50.977664+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 61048,
+      "title": "Neko to Ryuu",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 28,
+          "name": "OLM"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 64622,
+          "title": "Nekohi",
+          "relation_type": "other"
+        },
+        {
+          "id": 65025,
+          "title": "Neko to Ryuu 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-07-04",
+      "end_date": "2026-09-19",
+      "num_episodes": 12,
+      "average_episode_duration": 1422,
+      "mean": 7.81,
+      "num_list_users": 55786,
+      "num_scoring_users": 20939,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:52.096420+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 61240,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "source": "light_novel",
+      "studios": [
+        {
+          "id": 95,
+          "name": "Doga Kobo"
+        }
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 13,
+          "name": "Historical"
+        },
+        {
+          "id": 22,
+          "name": "Romance"
+        },
+        {
+          "id": 83,
+          "name": "Villainess"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 64623,
+          "title": "Houkiboshi (2026)",
+          "relation_type": "other"
+        },
+        {
+          "id": 65032,
+          "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-07-12",
+      "end_date": "2026-09-20",
+      "num_episodes": 11,
+      "average_episode_duration": 1434,
+      "mean": 8.17,
+      "num_list_users": 125141,
+      "num_scoring_users": 59694,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:53.215349+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 61806,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+      "source": "other",
+      "studios": [
+        {
+          "id": 1892,
+          "name": "Sublimation"
+        }
+      ],
+      "genres": [
+        {
+          "id": 60,
+          "name": "Idols (Female)"
+        },
+        {
+          "id": 19,
+          "name": "Music"
+        },
+        {
+          "id": 23,
+          "name": "School"
+        },
+        {
+          "id": 36,
+          "name": "Slice of Life"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 15051,
+          "title": "Love Live! School Idol Project",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 32526,
+          "title": "Love Live! Sunshine!!",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 40879,
+          "title": "Love Live! Nijigasaki Gakuen School Idol Doukoukai",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 41169,
+          "title": "Love Live! Superstar!!",
+          "relation_type": "alternative_setting"
+        },
+        {
+          "id": 57236,
+          "title": "Dream Believers",
+          "relation_type": "other"
+        },
+        {
+          "id": 57421,
+          "title": "Tsubasa La Liberte",
+          "relation_type": "other"
+        },
+        {
+          "id": 61802,
+          "title": "Dream Believers (Sakura Ver.)",
+          "relation_type": "other"
+        },
+        {
+          "id": 61807,
+          "title": "Retrofuture",
+          "relation_type": "other"
+        },
+        {
+          "id": 61808,
+          "title": "Aurora Flower",
+          "relation_type": "other"
+        },
+        {
+          "id": 61809,
+          "title": "Natsumeki Pain",
+          "relation_type": "other"
+        },
+        {
+          "id": 62012,
+          "title": "I Do Me!",
+          "relation_type": "other"
+        },
+        {
+          "id": 62597,
+          "title": "Atarayo Hanabi",
+          "relation_type": "other"
+        },
+        {
+          "id": 62598,
+          "title": "Fusion Crust",
+          "relation_type": "other"
+        },
+        {
+          "id": 62599,
+          "title": "Very! Very! COCO Natsu",
+          "relation_type": "other"
+        },
+        {
+          "id": 62600,
+          "title": "Blue Moment",
+          "relation_type": "other"
+        },
+        {
+          "id": 63321,
+          "title": "Yuki Mau Sora to Nibyou no Eien",
+          "relation_type": "other"
+        },
+        {
+          "id": 63851,
+          "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-05-08",
+      "end_date": "2026-05-08",
+      "num_episodes": 1,
+      "average_episode_duration": 4500,
+      "mean": 7.37,
+      "num_list_users": 3676,
+      "num_scoring_users": 979,
+      "status": "finished_airing",
+      "media_type": "movie",
+      "observed_at": "2026-12-25T16:45:54.340185+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 62164,
+      "title": "Akane-banashi",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 218,
+          "name": "Zexcs"
+        }
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Drama"
+        },
+        {
+          "id": 70,
+          "name": "Performing Arts"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 64439,
+          "title": "Akane-banashi 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-04-04",
+      "end_date": "2026-06-20",
+      "num_episodes": 12,
+      "average_episode_duration": 1490,
+      "mean": 7.92,
+      "num_list_users": 82917,
+      "num_scoring_users": 29603,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:55.457609+00:00",
+      "kind": "prior_anime"
+    },
+    {
+      "id": 62601,
+      "title": "Marriagetoxin",
+      "source": "manga",
+      "studios": [
+        {
+          "id": 3045,
+          "name": "Bones Film"
+        }
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 50,
+          "name": "Adult Cast"
+        },
+        {
+          "id": 4,
+          "name": "Comedy"
+        },
+        {
+          "id": 27,
+          "name": "Shounen"
+        }
+      ],
+      "related_manga": [],
+      "related_anime": [
+        {
+          "id": 64524,
+          "title": "Marriagetoxin 2nd Season",
+          "relation_type": "sequel"
+        }
+      ],
+      "start_date": "2026-04-07",
+      "end_date": "2026-06-30",
+      "num_episodes": 13,
+      "average_episode_duration": 1435,
+      "mean": 7.55,
+      "num_list_users": 182220,
+      "num_scoring_users": 70855,
+      "status": "finished_airing",
+      "media_type": "tv",
+      "observed_at": "2026-12-25T16:45:56.572598+00:00",
       "kind": "prior_anime"
     }
   ],
@@ -75971,6 +79430,12 @@
       "errors": [],
       "stopped": false,
       "finished_at": "2026-12-24T22:06:00.921984+00:00"
+    },
+    {
+      "started_at": "2026-12-25T16:44:30.114766+00:00",
+      "errors": [],
+      "stopped": false,
+      "finished_at": "2026-12-25T16:45:56.622849+00:00"
     }
   ]
 }
