@@ -78,6 +78,14 @@
         }
       ],
       "finished_at": "2026-12-25T16:44:30.037257+00:00"
+    },
+    {
+      "source": "youtube",
+      "started_at": "2026-12-25T22:02:57.066251+00:00",
+      "expected": 7,
+      "successes": 7,
+      "errors": [],
+      "finished_at": "2026-12-25T22:03:01.861467+00:00"
     }
   ],
   "paused": {},
@@ -3149,6 +3157,447 @@
           "language_counts": {
             "english": 25,
             "japanese": 63,
+            "other": 8,
+            "ambiguous": 4
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 98,
+          "language_counts": {
+            "english": 18,
+            "japanese": 62,
+            "other": 10,
+            "ambiguous": 10
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Verified official trailer from December 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "2KPFnP1othM",
+      "mal_ids": [
+        61035
+      ],
+      "observed_at": "2026-12-25T22:02:57.705223+00:00",
+      "url": "https://www.youtube.com/watch?v=2KPFnP1othM",
+      "video_title": "The Guy She Was Interested In Wasn't a Guy at All | Official Trailer | Crunchyroll",
+      "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
+      "channel_title": "Crunchyroll",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "default_language": "en",
+      "default_audio_language": "ja",
+      "video_text_language_bucket": "english",
+      "published_at": "2026-10-08T20:06:09Z",
+      "region_restriction": {
+        "blocked": [
+          "JP"
+        ]
+      },
+      "view_count": 8845123,
+      "like_count": 221219,
+      "comment_count": 4069,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 99,
+          "language_counts": {
+            "english": 95,
+            "japanese": 0,
+            "other": 5,
+            "ambiguous": 0
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 92,
+          "language_counts": {
+            "english": 66,
+            "japanese": 0,
+            "other": 22,
+            "ambiguous": 12
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official Crunchyroll trailer; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "AcUK2UCwxrk",
+      "mal_ids": [
+        64950
+      ],
+      "observed_at": "2026-12-25T22:02:58.384274+00:00",
+      "url": "https://www.youtube.com/watch?v=AcUK2UCwxrk",
+      "video_title": "TVアニメ『死して生きるSSS級ハンター』本PV｜2027年1月6日放送開始",
+      "channel_id": "UCdzAULVFl59kleJife9ck-A",
+      "channel_title": "HAYATE Inc.チャンネル",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "default_language": "ja",
+      "default_audio_language": null,
+      "video_text_language_bucket": "japanese",
+      "published_at": "2026-12-09T09:00:22Z",
+      "region_restriction": null,
+      "view_count": 942723,
+      "like_count": 1778,
+      "comment_count": 137,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 99,
+          "unique_commenters": 96,
+          "language_counts": {
+            "english": 40,
+            "japanese": 31,
+            "other": 20,
+            "ambiguous": 8
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 97,
+          "language_counts": {
+            "english": 43,
+            "japanese": 32,
+            "other": 18,
+            "ambiguous": 7
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official main PV; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "C6ecZk2mHqA",
+      "mal_ids": [
+        64950
+      ],
+      "observed_at": "2026-12-25T22:02:58.881584+00:00",
+      "url": "https://www.youtube.com/watch?v=C6ecZk2mHqA",
+      "video_title": "TVアニメ『死して生きるSSS級ハンター』第2弾PV｜2027年1月放送",
+      "channel_id": "UCdzAULVFl59kleJife9ck-A",
+      "channel_title": "HAYATE Inc.チャンネル",
+      "publisher": "Official Japanese PV",
+      "channel_market": "japanese",
+      "default_language": "ja",
+      "default_audio_language": null,
+      "video_text_language_bucket": "japanese",
+      "published_at": "2026-10-11T01:30:00Z",
+      "region_restriction": null,
+      "view_count": 35665,
+      "like_count": 503,
+      "comment_count": 53,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 40,
+          "unique_commenters": 39,
+          "language_counts": {
+            "english": 13,
+            "japanese": 13,
+            "other": 13,
+            "ambiguous": 1
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 40,
+          "unique_commenters": 39,
+          "language_counts": {
+            "english": 13,
+            "japanese": 13,
+            "other": 13,
+            "ambiguous": 1
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Official second PV; Dec 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "EwWkyHaSmkE",
+      "mal_ids": [
+        63139
+      ],
+      "observed_at": "2026-12-25T22:02:59.597986+00:00",
+      "url": "https://www.youtube.com/watch?v=EwWkyHaSmkE",
+      "video_title": "SAKAMOTO DAYS Season 2 | Official Trailer | Netflix Anime",
+      "channel_id": "UCBSs9x2KzSLhyyA9IKyt4YA",
+      "channel_title": "Netflix Anime",
+      "publisher": "Netflix Anime",
+      "channel_market": "english_global",
+      "default_language": "en",
+      "default_audio_language": "en-US",
+      "video_text_language_bucket": "english",
+      "published_at": "2026-11-27T15:00:00Z",
+      "region_restriction": null,
+      "view_count": 2266730,
+      "like_count": 26528,
+      "comment_count": 958,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 99,
+          "language_counts": {
+            "english": 70,
+            "japanese": 0,
+            "other": 28,
+            "ambiguous": 2
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 98,
+          "language_counts": {
+            "english": 62,
+            "japanese": 1,
+            "other": 28,
+            "ambiguous": 9
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Verified official trailer from December 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "pm0sk3Mx1a0",
+      "mal_ids": [
+        63632
+      ],
+      "observed_at": "2026-12-25T22:03:00.354019+00:00",
+      "url": "https://www.youtube.com/watch?v=pm0sk3Mx1a0",
+      "video_title": "Lord of Mysteries Season 2 | Official Trailer | Crunchyroll",
+      "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
+      "channel_title": "Crunchyroll",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "default_language": "en",
+      "default_audio_language": "zh",
+      "video_text_language_bucket": "english",
+      "published_at": "2026-12-06T17:44:54Z",
+      "region_restriction": {
+        "blocked": [
+          "CN",
+          "HK",
+          "JP",
+          "KP",
+          "MO",
+          "TW"
+        ]
+      },
+      "view_count": 1421172,
+      "like_count": 31851,
+      "comment_count": 1975,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 100,
+          "language_counts": {
+            "english": 79,
+            "japanese": 0,
+            "other": 20,
+            "ambiguous": 1
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 98,
+          "language_counts": {
+            "english": 52,
+            "japanese": 0,
+            "other": 29,
+            "ambiguous": 19
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Verified official trailer from December 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "YkAwZkeBAJg",
+      "mal_ids": [
+        62989
+      ],
+      "observed_at": "2026-12-25T22:03:00.975551+00:00",
+      "url": "https://www.youtube.com/watch?v=YkAwZkeBAJg",
+      "video_title": "Now That We Draw | Official Trailer | Crunchyroll",
+      "channel_id": "UC6pGDc4bFGD1_36IKv3FnYg",
+      "channel_title": "Crunchyroll",
+      "publisher": "Crunchyroll",
+      "channel_market": "english_western",
+      "default_language": "en",
+      "default_audio_language": "ja",
+      "video_text_language_bucket": "english",
+      "published_at": "2026-12-15T16:59:53Z",
+      "region_restriction": {
+        "blocked": [
+          "AE",
+          "AF",
+          "BH",
+          "BN",
+          "CN",
+          "CU",
+          "DZ",
+          "EG",
+          "HK",
+          "ID",
+          "IL",
+          "IQ",
+          "IR",
+          "JO",
+          "JP",
+          "KH",
+          "KP",
+          "KR",
+          "KW",
+          "LA",
+          "LB",
+          "LY",
+          "MA",
+          "MM",
+          "MN",
+          "MO",
+          "MY",
+          "OM",
+          "PH",
+          "QA",
+          "SD",
+          "SG",
+          "SY",
+          "TH",
+          "TN",
+          "TW",
+          "UA",
+          "VN",
+          "YE",
+          "ZA"
+        ]
+      },
+      "view_count": 55526,
+      "like_count": 1920,
+      "comment_count": 89,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 53,
+          "unique_commenters": 50,
+          "language_counts": {
+            "english": 41,
+            "japanese": 0,
+            "other": 8,
+            "ambiguous": 4
+          },
+          "order": "relevance",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        },
+        "time": {
+          "status": "success",
+          "sample_size": 55,
+          "unique_commenters": 52,
+          "language_counts": {
+            "english": 43,
+            "japanese": 0,
+            "other": 8,
+            "ambiguous": 4
+          },
+          "order": "time",
+          "scope": "top_level_comment_threads_first_page_max_100"
+        }
+      },
+      "discovery_sources": [
+        "verified_registry"
+      ],
+      "verified_official": true,
+      "registry_notes": "Verified official trailer from December 23 research.",
+      "identity_status": "verified registry entry"
+    },
+    {
+      "video_id": "ZomfvjCytlY",
+      "mal_ids": [
+        64524
+      ],
+      "observed_at": "2026-12-25T22:03:01.608780+00:00",
+      "url": "https://www.youtube.com/watch?v=ZomfvjCytlY",
+      "video_title": "TVアニメ『マリッジトキシン』第2期メインPV",
+      "channel_id": "UCQ5URCSs1f5Cz9rh-cDGxNQ",
+      "channel_title": "バンダイナムコフィルムワークス チャンネル",
+      "publisher": "Bandai Namco Filmworks Channel",
+      "channel_market": "japanese",
+      "default_language": "ja",
+      "default_audio_language": "ja",
+      "video_text_language_bucket": "japanese",
+      "published_at": "2026-12-01T15:00:01Z",
+      "region_restriction": null,
+      "view_count": 686164,
+      "like_count": 6307,
+      "comment_count": 215,
+      "comment_samples": {
+        "relevance": {
+          "status": "success",
+          "sample_size": 100,
+          "unique_commenters": 99,
+          "language_counts": {
+            "english": 24,
+            "japanese": 64,
             "other": 8,
             "ambiguous": 4
           },
