@@ -1,6 +1,6 @@
 # Prequel reactivation — Winter 2027
 
-Latest run UTC: 2026-12-25T21:58:13.371625+00:00; status observations 77/77; errors 0.
+Latest run UTC: 2026-12-26T15:44:12.169719+00:00; status observations 77/77; errors 0.
 
 PRI = baseline-relative excess growth (percentage points) in Watching + Completed, versus the median time-normalized growth of matched controls. Positive = above catalogue baseline; not a probability, calibrated forecast or causal estimate.
 Watching and Completed are also reported separately (net status changes, not observed user transitions). Favorites and rewatch counts are unavailable in this official endpoint and remain null. A single UTC day is a baseline only.
@@ -8,21 +8,21 @@ Controls are frozen per prequel at enrollment, matched on format, season (±1), 
 
 | Winter sequel | Direct prequel | Watching | Completed | W+C | Controls | W+C Δ users | W+C Δ % | PRI (pp) | Excess users |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sakamoto Days 2nd Season | Sakamoto Days Part 2 | 27,171 | 181,555 | 208,726 | 5/5 | 133 | 0.06 | 0.01 | 17.96 |
-| One Punch Man 3 Part 2 | One Punch Man 3 | 37,364 | 142,136 | 179,500 | 0/0 | 135 | 0.08 | — | — |
-| Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | Ookami to Koushinryou: Merchant Meets the Wise Wolf | 52,087 | 95,145 | 147,232 | 5/5 | 57 | 0.04 | 0.01 | 20.35 |
-| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 1,826 | 24,395 | 26,221 | 1/1 | 55 | 0.21 | — | — |
-| Marriagetoxin 2nd Season | Marriagetoxin | 35,311 | 79,162 | 114,473 | 5/5 | 128 | 0.11 | -0.00 | -4.26 |
-| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 16,874 | 71,613 | 88,487 | 5/5 | 212 | 0.24 | 0.07 | 63.34 |
-| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 16,880 | 70,671 | 87,551 | 5/5 | 73 | 0.08 | 0.05 | 43.05 |
-| Guimi Zhi Zhu: Wu Mian Ren Pian | Guimi Zhi Zhu: Xiaochou Pian | 45,287 | 96,988 | 142,275 | 2/2 | 126 | 0.09 | — | — |
-| Akane-banashi 2nd Season | Akane-banashi | 12,494 | 32,435 | 44,929 | 5/5 | 37 | 0.08 | -0.03 | -12.76 |
-| The Fable 2nd Season | The Fable | 15,690 | 51,356 | 67,046 | 5/5 | 61 | 0.09 | 0.06 | 41.93 |
-| BanG Dream! MyGO!!!!! // Ave Mujica | BanG Dream! Ave Mujica | 4,584 | 19,435 | 24,019 | 5/5 | 20 | 0.08 | 0.06 | 13.52 |
-| Neko to Ryuu 2nd Season | Neko to Ryuu | 11,556 | 23,625 | 35,181 | 5/5 | 57 | 0.16 | 0.01 | 4.08 |
-| Shin Samurai-den Yaiba: Kaguya-hen | Shin Samurai-den Yaiba | 9,659 | 11,009 | 20,668 | 5/5 | 7 | 0.03 | 0.01 | 2.91 |
-| Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 143 | 1,231 | 1,374 | 5/5 | 2 | 0.15 | -0.25 | -3.39 |
-| Ramen Akaneko: Sono Ni | Ramen Akaneko | 2,276 | 8,263 | 10,539 | 5/5 | 6 | 0.06 | 0.02 | 2.58 |
+| Sakamoto Days 2nd Season | Sakamoto Days Part 2 | 27,162 | 181,685 | 208,847 | 5/5 | 254 | 0.12 | 0.02 | 47.96 |
+| One Punch Man 3 Part 2 | One Punch Man 3 | 37,355 | 142,277 | 179,632 | 0/0 | 267 | 0.15 | — | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | Ookami to Koushinryou: Merchant Meets the Wise Wolf | 52,102 | 95,202 | 147,304 | 5/5 | 129 | 0.09 | 0.04 | 52.28 |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 1,832 | 24,445 | 26,277 | 1/1 | 111 | 0.42 | — | — |
+| Marriagetoxin 2nd Season | Marriagetoxin | 35,314 | 79,299 | 114,613 | 5/5 | 268 | 0.23 | 0.04 | 48.07 |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 16,834 | 71,889 | 88,723 | 5/5 | 448 | 0.51 | 0.21 | 184.87 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 16,888 | 70,716 | 87,604 | 5/5 | 126 | 0.14 | 0.09 | 78.53 |
+| Guimi Zhi Zhu: Wu Mian Ren Pian | Guimi Zhi Zhu: Xiaochou Pian | 45,312 | 97,078 | 142,390 | 2/2 | 241 | 0.17 | — | — |
+| Akane-banashi 2nd Season | Akane-banashi | 12,475 | 32,481 | 44,956 | 5/5 | 64 | 0.14 | -0.09 | -38.23 |
+| The Fable 2nd Season | The Fable | 15,697 | 51,386 | 67,083 | 5/5 | 98 | 0.15 | 0.11 | 70.37 |
+| BanG Dream! MyGO!!!!! // Ave Mujica | BanG Dream! Ave Mujica | 4,587 | 19,447 | 24,034 | 5/5 | 35 | 0.15 | 0.10 | 23.04 |
+| Neko to Ryuu 2nd Season | Neko to Ryuu | 11,540 | 23,692 | 35,232 | 5/5 | 108 | 0.31 | 0.03 | 10.45 |
+| Shin Samurai-den Yaiba: Kaguya-hen | Shin Samurai-den Yaiba | 9,657 | 11,017 | 20,674 | 5/5 | 13 | 0.06 | 0.03 | 6.43 |
+| Love Live! Hasunosora Jogakuin School Idol Club | Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 145 | 1,236 | 1,381 | 5/5 | 9 | 0.66 | 0.02 | 0.24 |
+| Ramen Akaneko: Sono Ni | Ramen Akaneko | 2,280 | 8,266 | 10,546 | 5/5 | 13 | 0.12 | 0.08 | 8.71 |
 
 ## Frozen control cohorts
 
@@ -46,38 +46,38 @@ Controls are frozen per prequel at enrollment, matched on format, season (±1), 
 
 | Prequel | Watching / members % | Control median % | Difference pp |
 |---|---:|---:|---:|
-| Sakamoto Days Part 2 | 9.50 | 10.83 | -1.33 |
-| One Punch Man 3 | 7.99 | — | — |
-| Ookami to Koushinryou: Merchant Meets the Wise Wolf | 18.85 | 12.80 | 6.05 |
+| Sakamoto Days Part 2 | 9.49 | 10.82 | -1.33 |
+| One Punch Man 3 | 7.98 | — | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf | 18.85 | 12.80 | 6.06 |
 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 3.22 | — | — |
-| Marriagetoxin | 19.38 | 16.27 | 3.11 |
-| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 13.48 | 16.76 | -3.27 |
-| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 11.93 | 12.57 | -0.64 |
-| Guimi Zhi Zhu: Xiaochou Pian | 18.72 | — | — |
-| Akane-banashi | 15.07 | 15.98 | -0.92 |
-| The Fable | 12.98 | 12.36 | 0.62 |
+| Marriagetoxin | 19.36 | 16.25 | 3.11 |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | 13.42 | 16.69 | -3.27 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 11.93 | 12.56 | -0.63 |
+| Guimi Zhi Zhu: Xiaochou Pian | 18.71 | — | — |
+| Akane-banashi | 15.03 | 15.96 | -0.92 |
+| The Fable | 12.98 | 12.35 | 0.62 |
 | BanG Dream! Ave Mujica | 11.16 | 10.60 | 0.56 |
-| Neko to Ryuu | 20.71 | 16.80 | 3.92 |
-| Shin Samurai-den Yaiba | 21.24 | 13.17 | 8.07 |
-| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 3.89 | 3.78 | 0.11 |
-| Ramen Akaneko | 11.66 | 11.65 | 0.00 |
+| Neko to Ryuu | 20.66 | 16.73 | 3.93 |
+| Shin Samurai-den Yaiba | 21.23 | 13.17 | 8.06 |
+| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 3.93 | 3.81 | 0.12 |
+| Ramen Akaneko | 11.67 | 11.65 | 0.02 |
 
 ## Separate status signals
 
 | Prequel | Watching Δ | Watching excess pp | Completed Δ | Completed excess pp | PTW Δ | PTW excess pp |
 |---|---:|---:|---:|---:|---:|---:|
-| Sakamoto Days Part 2 | -11 | -0.00 | 144 | 0.01 | 21 | 0.02 |
-| One Punch Man 3 | -10 | — | 145 | — | -27 | — |
-| Ookami to Koushinryou: Merchant Meets the Wise Wolf | 4 | 0.02 | 53 | 0.02 | 35 | 0.02 |
-| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 3 | — | 52 | — | 4 | — |
-| Marriagetoxin | -24 | -0.01 | 152 | 0.00 | 46 | 0.04 |
-| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | -28 | -0.02 | 240 | 0.01 | 30 | 0.05 |
-| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 2 | 0.04 | 71 | 0.06 | 15 | 0.01 |
-| Guimi Zhi Zhu: Xiaochou Pian | 39 | — | 87 | — | 52 | — |
-| Akane-banashi | -18 | -0.09 | 55 | 0.01 | 36 | 0.05 |
-| The Fable | 10 | 0.06 | 51 | 0.06 | 18 | 0.03 |
-| BanG Dream! Ave Mujica | 3 | 0.08 | 17 | 0.05 | -7 | -0.07 |
-| Neko to Ryuu | -10 | 0.06 | 67 | 0.04 | 2 | -0.00 |
-| Shin Samurai-den Yaiba | 1 | 0.05 | 6 | 0.02 | 0 | -0.03 |
-| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | -2 | -1.38 | 4 | 0.01 | -1 | -0.26 |
-| Ramen Akaneko | -1 | -0.02 | 7 | 0.04 | 1 | -0.02 |
+| Sakamoto Days Part 2 | -20 | -0.00 | 274 | 0.02 | 41 | 0.04 |
+| One Punch Man 3 | -19 | — | 286 | — | -58 | — |
+| Ookami to Koushinryou: Merchant Meets the Wise Wolf | 19 | 0.07 | 110 | 0.05 | 75 | 0.04 |
+| Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special) | 9 | — | 102 | — | 2 | — |
+| Marriagetoxin | -21 | 0.11 | 289 | 0.04 | 63 | 0.05 |
+| Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den | -68 | 0.10 | 516 | 0.13 | 78 | 0.16 |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai | 10 | 0.10 | 116 | 0.09 | 37 | 0.05 |
+| Guimi Zhi Zhu: Xiaochou Pian | 64 | — | 177 | — | 99 | — |
+| Akane-banashi | -37 | -0.14 | 101 | 0.00 | 69 | 0.11 |
+| The Fable | 17 | 0.07 | 81 | 0.09 | 52 | 0.09 |
+| BanG Dream! Ave Mujica | 6 | 0.13 | 29 | 0.09 | -2 | -0.06 |
+| Neko to Ryuu | -26 | 0.10 | 134 | 0.12 | 20 | 0.09 |
+| Shin Samurai-den Yaiba | -1 | 0.06 | 14 | 0.06 | 6 | -0.02 |
+| Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 0 | 0.00 | 9 | 0.03 | 1 | -0.07 |
+| Ramen Akaneko | 3 | 0.13 | 10 | 0.07 | 2 | -0.02 |

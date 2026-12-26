@@ -55369,6 +55369,1546 @@
       },
       "source": "mal_official",
       "airing_status": "finished_airing"
+    },
+    {
+      "id": 39894,
+      "title": "Hibike! Euphonium 3",
+      "observed_at": "2026-12-26T15:44:13.448139+00:00",
+      "metrics": {
+        "watching": 9188,
+        "completed": 47994,
+        "on_hold": 1829,
+        "dropped": 1144,
+        "plan_to_watch": 43993,
+        "watching_completed": 57182,
+        "members": 104217,
+        "scoring_users": 42327,
+        "score": 8.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 48418,
+      "title": "Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",
+      "observed_at": "2026-12-26T15:44:14.751809+00:00",
+      "metrics": {
+        "watching": 20402,
+        "completed": 86764,
+        "on_hold": 4709,
+        "dropped": 9651,
+        "plan_to_watch": 98289,
+        "watching_completed": 107166,
+        "members": 220178,
+        "scoring_users": 61982,
+        "score": 6.5,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 49818,
+      "title": "Guimi Zhi Zhu: Xiaochou Pian",
+      "observed_at": "2026-12-26T15:44:16.024090+00:00",
+      "metrics": {
+        "watching": 45312,
+        "completed": 97078,
+        "on_hold": 10272,
+        "dropped": 10662,
+        "plan_to_watch": 78300,
+        "watching_completed": 142390,
+        "members": 242164,
+        "scoring_users": 92664,
+        "score": 8.61,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51119,
+      "title": "Grisaia: Phantom Trigger",
+      "observed_at": "2026-12-26T15:44:17.316159+00:00",
+      "metrics": {
+        "watching": 3528,
+        "completed": 7893,
+        "on_hold": 1032,
+        "dropped": 1960,
+        "plan_to_watch": 23045,
+        "watching_completed": 11421,
+        "members": 37578,
+        "scoring_users": 6492,
+        "score": 6.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51122,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+      "observed_at": "2026-12-26T15:44:18.556468+00:00",
+      "metrics": {
+        "watching": 52102,
+        "completed": 95202,
+        "on_hold": 16287,
+        "dropped": 14295,
+        "plan_to_watch": 97872,
+        "watching_completed": 147304,
+        "members": 276374,
+        "scoring_users": 91941,
+        "score": 8.13,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 51461,
+      "title": "Tonari no Youkai-san",
+      "observed_at": "2026-12-26T15:44:19.800687+00:00",
+      "metrics": {
+        "watching": 3044,
+        "completed": 9273,
+        "on_hold": 1008,
+        "dropped": 2526,
+        "plan_to_watch": 10215,
+        "watching_completed": 12317,
+        "members": 26126,
+        "scoring_users": 8368,
+        "score": 7.27,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 52367,
+      "title": "Isekai Shikkaku",
+      "observed_at": "2026-12-26T15:44:21.076561+00:00",
+      "metrics": {
+        "watching": 34920,
+        "completed": 134278,
+        "on_hold": 6563,
+        "dropped": 18324,
+        "plan_to_watch": 58322,
+        "watching_completed": 169198,
+        "members": 252931,
+        "scoring_users": 106567,
+        "score": 7.23,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 52807,
+      "title": "One Punch Man 3",
+      "observed_at": "2026-12-26T15:44:22.328302+00:00",
+      "metrics": {
+        "watching": 37355,
+        "completed": 142277,
+        "on_hold": 6129,
+        "dropped": 37920,
+        "plan_to_watch": 243877,
+        "watching_completed": 179632,
+        "members": 467980,
+        "scoring_users": 138071,
+        "score": 4.78,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53065,
+      "title": "Sono Bisque Doll wa Koi wo Suru Season 2",
+      "observed_at": "2026-12-26T15:44:23.575673+00:00",
+      "metrics": {
+        "watching": 55438,
+        "completed": 313244,
+        "on_hold": 8165,
+        "dropped": 6645,
+        "plan_to_watch": 148035,
+        "watching_completed": 368682,
+        "members": 531959,
+        "scoring_users": 251049,
+        "score": 8.15,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53407,
+      "title": "Bartender: Kami no Glass",
+      "observed_at": "2026-12-26T15:44:24.854301+00:00",
+      "metrics": {
+        "watching": 17843,
+        "completed": 64227,
+        "on_hold": 5386,
+        "dropped": 10519,
+        "plan_to_watch": 44357,
+        "watching_completed": 82070,
+        "members": 142556,
+        "scoring_users": 55244,
+        "score": 7.37,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53434,
+      "title": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
+      "observed_at": "2026-12-26T15:44:26.120945+00:00",
+      "metrics": {
+        "watching": 23597,
+        "completed": 149148,
+        "on_hold": 4155,
+        "dropped": 7493,
+        "plan_to_watch": 42404,
+        "watching_completed": 172745,
+        "members": 227220,
+        "scoring_users": 111171,
+        "score": 7.29,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 53447,
+      "title": "Tu Bian Yingxiong X",
+      "observed_at": "2026-12-26T15:44:27.360380+00:00",
+      "metrics": {
+        "watching": 56311,
+        "completed": 127966,
+        "on_hold": 11223,
+        "dropped": 10737,
+        "plan_to_watch": 71245,
+        "watching_completed": 184277,
+        "members": 277991,
+        "scoring_users": 126708,
+        "score": 8.65,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 54968,
+      "title": "Giji Harem",
+      "observed_at": "2026-12-26T15:44:28.641172+00:00",
+      "metrics": {
+        "watching": 33360,
+        "completed": 119129,
+        "on_hold": 8870,
+        "dropped": 16317,
+        "plan_to_watch": 70890,
+        "watching_completed": 152489,
+        "members": 249141,
+        "scoring_users": 106409,
+        "score": 7.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55514,
+      "title": "Zatsu Tabi: That's Journey",
+      "observed_at": "2026-12-26T15:44:29.887322+00:00",
+      "metrics": {
+        "watching": 5541,
+        "completed": 14345,
+        "on_hold": 1679,
+        "dropped": 3847,
+        "plan_to_watch": 16335,
+        "watching_completed": 19886,
+        "members": 41866,
+        "scoring_users": 13900,
+        "score": 6.93,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55911,
+      "title": "The Fable",
+      "observed_at": "2026-12-26T15:44:31.132902+00:00",
+      "metrics": {
+        "watching": 15697,
+        "completed": 51386,
+        "on_hold": 3739,
+        "dropped": 5592,
+        "plan_to_watch": 44315,
+        "watching_completed": 67083,
+        "members": 120973,
+        "scoring_users": 45222,
+        "score": 8.15,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55995,
+      "title": "Your Forma",
+      "observed_at": "2026-12-26T15:44:32.434960+00:00",
+      "metrics": {
+        "watching": 5669,
+        "completed": 10057,
+        "on_hold": 1540,
+        "dropped": 5928,
+        "plan_to_watch": 21695,
+        "watching_completed": 15726,
+        "members": 45103,
+        "scoring_users": 10357,
+        "score": 6.25,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 55997,
+      "title": "Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",
+      "observed_at": "2026-12-26T15:44:33.698719+00:00",
+      "metrics": {
+        "watching": 20905,
+        "completed": 87231,
+        "on_hold": 4063,
+        "dropped": 13023,
+        "plan_to_watch": 33865,
+        "watching_completed": 108136,
+        "members": 159353,
+        "scoring_users": 71479,
+        "score": 6.63,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56189,
+      "title": "Grendizer U",
+      "observed_at": "2026-12-26T15:44:34.953730+00:00",
+      "metrics": {
+        "watching": 1031,
+        "completed": 2326,
+        "on_hold": 331,
+        "dropped": 1084,
+        "plan_to_watch": 3919,
+        "watching_completed": 3357,
+        "members": 8721,
+        "scoring_users": 2274,
+        "score": 5.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56230,
+      "title": "Jiisan Baasan Wakagaeru",
+      "observed_at": "2026-12-26T15:44:36.186166+00:00",
+      "metrics": {
+        "watching": 20224,
+        "completed": 62224,
+        "on_hold": 6061,
+        "dropped": 16248,
+        "plan_to_watch": 52930,
+        "watching_completed": 82448,
+        "members": 158060,
+        "scoring_users": 55223,
+        "score": 7.45,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56348,
+      "title": "Dungeon no Naka no Hito",
+      "observed_at": "2026-12-26T15:44:37.421973+00:00",
+      "metrics": {
+        "watching": 6477,
+        "completed": 27902,
+        "on_hold": 1645,
+        "dropped": 4041,
+        "plan_to_watch": 16467,
+        "watching_completed": 34379,
+        "members": 56709,
+        "scoring_users": 22545,
+        "score": 7.14,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56653,
+      "title": "BanG Dream! Ave Mujica",
+      "observed_at": "2026-12-26T15:44:38.662108+00:00",
+      "metrics": {
+        "watching": 4587,
+        "completed": 19447,
+        "on_hold": 862,
+        "dropped": 1210,
+        "plan_to_watch": 14928,
+        "watching_completed": 24034,
+        "members": 41107,
+        "scoring_users": 17641,
+        "score": 8.08,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56734,
+      "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+      "observed_at": "2026-12-26T15:44:39.912707+00:00",
+      "metrics": {
+        "watching": 31630,
+        "completed": 109758,
+        "on_hold": 3237,
+        "dropped": 4886,
+        "plan_to_watch": 45445,
+        "watching_completed": 141388,
+        "members": 195699,
+        "scoring_users": 96298,
+        "score": 7.74,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56736,
+      "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+      "observed_at": "2026-12-26T15:44:41.163864+00:00",
+      "metrics": {
+        "watching": 8588,
+        "completed": 26304,
+        "on_hold": 736,
+        "dropped": 3145,
+        "plan_to_watch": 12566,
+        "watching_completed": 34892,
+        "members": 51339,
+        "scoring_users": 20930,
+        "score": 6.61,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56876,
+      "title": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+      "observed_at": "2026-12-26T15:44:42.561785+00:00",
+      "metrics": {
+        "watching": 30192,
+        "completed": 54743,
+        "on_hold": 4979,
+        "dropped": 11003,
+        "plan_to_watch": 73453,
+        "watching_completed": 84935,
+        "members": 174892,
+        "scoring_users": 54280,
+        "score": 6.96,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56906,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "observed_at": "2026-12-26T15:44:43.799302+00:00",
+      "metrics": {
+        "watching": 1832,
+        "completed": 24445,
+        "on_hold": 413,
+        "dropped": 344,
+        "plan_to_watch": 29559,
+        "watching_completed": 26277,
+        "members": 56851,
+        "scoring_users": 15829,
+        "score": 6.68,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 56980,
+      "title": "Karasu wa Aruji wo Erabanai",
+      "observed_at": "2026-12-26T15:44:45.070324+00:00",
+      "metrics": {
+        "watching": 8158,
+        "completed": 23474,
+        "on_hold": 2062,
+        "dropped": 2668,
+        "plan_to_watch": 29532,
+        "watching_completed": 31632,
+        "members": 66036,
+        "scoring_users": 20613,
+        "score": 8.05,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 57325,
+      "title": "Ramen Akaneko",
+      "observed_at": "2026-12-26T15:44:46.315024+00:00",
+      "metrics": {
+        "watching": 2280,
+        "completed": 8266,
+        "on_hold": 602,
+        "dropped": 1633,
+        "plan_to_watch": 6721,
+        "watching_completed": 10546,
+        "members": 19535,
+        "scoring_users": 7131,
+        "score": 7.41,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 57567,
+      "title": "Shy 2nd Season",
+      "observed_at": "2026-12-26T15:44:47.560408+00:00",
+      "metrics": {
+        "watching": 3242,
+        "completed": 14652,
+        "on_hold": 1068,
+        "dropped": 1379,
+        "plan_to_watch": 13115,
+        "watching_completed": 17894,
+        "members": 33574,
+        "scoring_users": 11642,
+        "score": 6.91,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58080,
+      "title": "Kenka Dokugaku",
+      "observed_at": "2026-12-26T15:44:48.854345+00:00",
+      "metrics": {
+        "watching": 11718,
+        "completed": 57669,
+        "on_hold": 2374,
+        "dropped": 6402,
+        "plan_to_watch": 23798,
+        "watching_completed": 69387,
+        "members": 102222,
+        "scoring_users": 45546,
+        "score": 7.31,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58271,
+      "title": "Honey Lemon Soda",
+      "observed_at": "2026-12-26T15:44:50.133503+00:00",
+      "metrics": {
+        "watching": 14168,
+        "completed": 66966,
+        "on_hold": 3393,
+        "dropped": 10920,
+        "plan_to_watch": 47884,
+        "watching_completed": 81134,
+        "members": 143624,
+        "scoring_users": 56773,
+        "score": 7.14,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58390,
+      "title": "Yofukashi no Uta Season 2",
+      "observed_at": "2026-12-26T15:44:51.364635+00:00",
+      "metrics": {
+        "watching": 29871,
+        "completed": 138620,
+        "on_hold": 6406,
+        "dropped": 3728,
+        "plan_to_watch": 96753,
+        "watching_completed": 168491,
+        "members": 275854,
+        "scoring_users": 112679,
+        "score": 8.33,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58484,
+      "title": "Ishura 2nd Season",
+      "observed_at": "2026-12-26T15:44:52.632021+00:00",
+      "metrics": {
+        "watching": 5092,
+        "completed": 24907,
+        "on_hold": 1085,
+        "dropped": 1331,
+        "plan_to_watch": 17888,
+        "watching_completed": 29999,
+        "members": 50473,
+        "scoring_users": 18232,
+        "score": 7.19,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58488,
+      "title": "Sengoku Youko: Senma Konton-hen",
+      "observed_at": "2026-12-26T15:44:53.886702+00:00",
+      "metrics": {
+        "watching": 3848,
+        "completed": 11506,
+        "on_hold": 1099,
+        "dropped": 1186,
+        "plan_to_watch": 13441,
+        "watching_completed": 15354,
+        "members": 31200,
+        "scoring_users": 9527,
+        "score": 7.57,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58614,
+      "title": "Teogonia",
+      "observed_at": "2026-12-26T15:44:55.103105+00:00",
+      "metrics": {
+        "watching": 4665,
+        "completed": 24132,
+        "on_hold": 762,
+        "dropped": 2410,
+        "plan_to_watch": 11385,
+        "watching_completed": 28797,
+        "members": 43490,
+        "scoring_users": 18697,
+        "score": 6.89,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58812,
+      "title": "Shin Samurai-den Yaiba",
+      "observed_at": "2026-12-26T15:44:56.327247+00:00",
+      "metrics": {
+        "watching": 9657,
+        "completed": 11017,
+        "on_hold": 2787,
+        "dropped": 4771,
+        "plan_to_watch": 17143,
+        "watching_completed": 20674,
+        "members": 45493,
+        "scoring_users": 12726,
+        "score": 7.19,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 58853,
+      "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+      "observed_at": "2026-12-26T15:44:57.546480+00:00",
+      "metrics": {
+        "watching": 16888,
+        "completed": 70716,
+        "on_hold": 3355,
+        "dropped": 12036,
+        "plan_to_watch": 38265,
+        "watching_completed": 87604,
+        "members": 141593,
+        "scoring_users": 60152,
+        "score": 6.53,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59055,
+      "title": "Hana wa Saku, Shura no Gotoku",
+      "observed_at": "2026-12-26T15:44:58.767511+00:00",
+      "metrics": {
+        "watching": 4911,
+        "completed": 14012,
+        "on_hold": 1656,
+        "dropped": 3205,
+        "plan_to_watch": 19857,
+        "watching_completed": 18923,
+        "members": 43794,
+        "scoring_users": 13157,
+        "score": 7.09,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59095,
+      "title": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu 2nd Season",
+      "observed_at": "2026-12-26T15:45:00.046777+00:00",
+      "metrics": {
+        "watching": 14581,
+        "completed": 110081,
+        "on_hold": 1830,
+        "dropped": 2759,
+        "plan_to_watch": 28832,
+        "watching_completed": 124662,
+        "members": 158316,
+        "scoring_users": 78517,
+        "score": 7.59,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59135,
+      "title": "Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.",
+      "observed_at": "2026-12-26T15:45:01.347449+00:00",
+      "metrics": {
+        "watching": 20838,
+        "completed": 107992,
+        "on_hold": 3915,
+        "dropped": 11022,
+        "plan_to_watch": 40079,
+        "watching_completed": 128830,
+        "members": 184261,
+        "scoring_users": 89753,
+        "score": 6.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59136,
+      "title": "Tasokare Hotel",
+      "observed_at": "2026-12-26T15:45:02.592559+00:00",
+      "metrics": {
+        "watching": 4104,
+        "completed": 13966,
+        "on_hold": 1155,
+        "dropped": 2671,
+        "plan_to_watch": 15758,
+        "watching_completed": 18070,
+        "members": 37747,
+        "scoring_users": 12086,
+        "score": 7.23,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59142,
+      "title": "Unnamed Memory Act.2",
+      "observed_at": "2026-12-26T15:45:03.889105+00:00",
+      "metrics": {
+        "watching": 7066,
+        "completed": 29978,
+        "on_hold": 1821,
+        "dropped": 2698,
+        "plan_to_watch": 24926,
+        "watching_completed": 37044,
+        "members": 66662,
+        "scoring_users": 23604,
+        "score": 7.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59144,
+      "title": "Fuguushoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+      "observed_at": "2026-12-26T15:45:05.127416+00:00",
+      "metrics": {
+        "watching": 18479,
+        "completed": 90019,
+        "on_hold": 2706,
+        "dropped": 12222,
+        "plan_to_watch": 23437,
+        "watching_completed": 108498,
+        "members": 147161,
+        "scoring_users": 68843,
+        "score": 6.32,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59349,
+      "title": "Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi",
+      "observed_at": "2026-12-26T15:45:06.347962+00:00",
+      "metrics": {
+        "watching": 17780,
+        "completed": 74549,
+        "on_hold": 2885,
+        "dropped": 11505,
+        "plan_to_watch": 25030,
+        "watching_completed": 92329,
+        "members": 132005,
+        "scoring_users": 58805,
+        "score": 6.57,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 59459,
+      "title": "Silent Witch: Chinmoku no Majo no Kakushigoto",
+      "observed_at": "2026-12-26T15:45:07.569105+00:00",
+      "metrics": {
+        "watching": 28964,
+        "completed": 154067,
+        "on_hold": 4097,
+        "dropped": 5774,
+        "plan_to_watch": 57252,
+        "watching_completed": 183031,
+        "members": 250526,
+        "scoring_users": 126288,
+        "score": 8.1,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60028,
+      "title": "Himekishi wa Barbaroi no Yome",
+      "observed_at": "2026-12-26T15:45:08.836539+00:00",
+      "metrics": {
+        "watching": 20407,
+        "completed": 52133,
+        "on_hold": 2469,
+        "dropped": 7615,
+        "plan_to_watch": 36655,
+        "watching_completed": 72540,
+        "members": 119750,
+        "scoring_users": 44233,
+        "score": 6.91,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60285,
+      "title": "Sakamoto Days Part 2",
+      "observed_at": "2026-12-26T15:45:10.057378+00:00",
+      "metrics": {
+        "watching": 27162,
+        "completed": 181685,
+        "on_hold": 4698,
+        "dropped": 3872,
+        "plan_to_watch": 68538,
+        "watching_completed": 208847,
+        "members": 286255,
+        "scoring_users": 135952,
+        "score": 7.9,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60293,
+      "title": "Ballpark de Tsukamaete!",
+      "observed_at": "2026-12-26T15:45:11.311785+00:00",
+      "metrics": {
+        "watching": 6773,
+        "completed": 23541,
+        "on_hold": 1697,
+        "dropped": 3562,
+        "plan_to_watch": 15658,
+        "watching_completed": 30314,
+        "members": 51437,
+        "scoring_users": 20453,
+        "score": 7.12,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60310,
+      "title": "Mairimashita! Iruma-kun 4th Season",
+      "observed_at": "2026-12-26T15:45:12.547874+00:00",
+      "metrics": {
+        "watching": 25525,
+        "completed": 34309,
+        "on_hold": 2303,
+        "dropped": 1631,
+        "plan_to_watch": 39419,
+        "watching_completed": 59834,
+        "members": 103526,
+        "scoring_users": 31592,
+        "score": 8.07,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60334,
+      "title": "Anne Shirley",
+      "observed_at": "2026-12-26T15:45:13.778747+00:00",
+      "metrics": {
+        "watching": 10107,
+        "completed": 17708,
+        "on_hold": 3213,
+        "dropped": 3962,
+        "plan_to_watch": 22887,
+        "watching_completed": 27815,
+        "members": 57968,
+        "scoring_users": 18515,
+        "score": 7.86,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60489,
+      "title": "Takopii no Genzai",
+      "observed_at": "2026-12-26T15:45:15.030791+00:00",
+      "metrics": {
+        "watching": 34209,
+        "completed": 240740,
+        "on_hold": 5240,
+        "dropped": 3465,
+        "plan_to_watch": 89722,
+        "watching_completed": 274949,
+        "members": 373806,
+        "scoring_users": 209579,
+        "score": 8.73,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 60732,
+      "title": "Mizu Zokusei no Mahoutsukai",
+      "observed_at": "2026-12-26T15:45:16.266692+00:00",
+      "metrics": {
+        "watching": 24207,
+        "completed": 154068,
+        "on_hold": 2719,
+        "dropped": 8361,
+        "plan_to_watch": 34006,
+        "watching_completed": 178275,
+        "members": 223722,
+        "scoring_users": 117908,
+        "score": 7.06,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61048,
+      "title": "Neko to Ryuu",
+      "observed_at": "2026-12-26T15:45:17.491481+00:00",
+      "metrics": {
+        "watching": 11540,
+        "completed": 23692,
+        "on_hold": 1117,
+        "dropped": 2203,
+        "plan_to_watch": 17309,
+        "watching_completed": 35232,
+        "members": 55862,
+        "scoring_users": 20984,
+        "score": 7.81,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61240,
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "observed_at": "2026-12-26T15:45:18.717476+00:00",
+      "metrics": {
+        "watching": 16834,
+        "completed": 71889,
+        "on_hold": 1279,
+        "dropped": 1318,
+        "plan_to_watch": 34072,
+        "watching_completed": 88723,
+        "members": 125393,
+        "scoring_users": 59840,
+        "score": 8.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61425,
+      "title": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "observed_at": "2026-12-26T15:45:19.947384+00:00",
+      "metrics": {
+        "watching": 11705,
+        "completed": 38032,
+        "on_hold": 1654,
+        "dropped": 2831,
+        "plan_to_watch": 21813,
+        "watching_completed": 49737,
+        "members": 76291,
+        "scoring_users": 32900,
+        "score": 7.59,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61483,
+      "title": "Tenmaku no Jaadugar",
+      "observed_at": "2026-12-26T15:45:21.189582+00:00",
+      "metrics": {
+        "watching": 20533,
+        "completed": 39025,
+        "on_hold": 2129,
+        "dropped": 2190,
+        "plan_to_watch": 44536,
+        "watching_completed": 59558,
+        "members": 108414,
+        "scoring_users": 37715,
+        "score": 8.34,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61686,
+      "title": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "observed_at": "2026-12-26T15:45:22.490965+00:00",
+      "metrics": {
+        "watching": 8036,
+        "completed": 25227,
+        "on_hold": 772,
+        "dropped": 2272,
+        "plan_to_watch": 12052,
+        "watching_completed": 33263,
+        "members": 48359,
+        "scoring_users": 20435,
+        "score": 7,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61687,
+      "title": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "observed_at": "2026-12-26T15:45:23.722988+00:00",
+      "metrics": {
+        "watching": 11062,
+        "completed": 46419,
+        "on_hold": 1217,
+        "dropped": 2425,
+        "plan_to_watch": 18530,
+        "watching_completed": 57481,
+        "members": 79953,
+        "scoring_users": 37034,
+        "score": 7.66,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61806,
+      "title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+      "observed_at": "2026-12-26T15:45:24.949290+00:00",
+      "metrics": {
+        "watching": 145,
+        "completed": 1236,
+        "on_hold": 91,
+        "dropped": 68,
+        "plan_to_watch": 2138,
+        "watching_completed": 1381,
+        "members": 3686,
+        "scoring_users": 983,
+        "score": 7.37,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 61839,
+      "title": "Aishiteru Game wo Owarasetai",
+      "observed_at": "2026-12-26T15:45:26.179912+00:00",
+      "metrics": {
+        "watching": 17671,
+        "completed": 52385,
+        "on_hold": 2734,
+        "dropped": 5451,
+        "plan_to_watch": 40461,
+        "watching_completed": 70056,
+        "members": 119055,
+        "scoring_users": 46390,
+        "score": 7.4,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62078,
+      "title": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+      "observed_at": "2026-12-26T15:45:27.419682+00:00",
+      "metrics": {
+        "watching": 11551,
+        "completed": 37190,
+        "on_hold": 835,
+        "dropped": 3656,
+        "plan_to_watch": 13237,
+        "watching_completed": 48741,
+        "members": 66469,
+        "scoring_users": 30275,
+        "score": 6.82,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62146,
+      "title": "Isekai Nonbiri Nouka 2",
+      "observed_at": "2026-12-26T15:45:28.649099+00:00",
+      "metrics": {
+        "watching": 17022,
+        "completed": 55710,
+        "on_hold": 1816,
+        "dropped": 2364,
+        "plan_to_watch": 29290,
+        "watching_completed": 72732,
+        "members": 106685,
+        "scoring_users": 42053,
+        "score": 7.27,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62164,
+      "title": "Akane-banashi",
+      "observed_at": "2026-12-26T15:45:29.872457+00:00",
+      "metrics": {
+        "watching": 12475,
+        "completed": 32481,
+        "on_hold": 2483,
+        "dropped": 3207,
+        "plan_to_watch": 32187,
+        "watching_completed": 44956,
+        "members": 82989,
+        "scoring_users": 29635,
+        "score": 7.92,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62193,
+      "title": "Paris ni Saku Etoile",
+      "observed_at": "2026-12-26T15:45:31.104439+00:00",
+      "metrics": {
+        "watching": 209,
+        "completed": 311,
+        "on_hold": 125,
+        "dropped": 46,
+        "plan_to_watch": 5856,
+        "watching_completed": 520,
+        "members": 6548,
+        "scoring_users": 256,
+        "score": 7.04,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62289,
+      "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+      "observed_at": "2026-12-26T15:45:32.321077+00:00",
+      "metrics": {
+        "watching": 8498,
+        "completed": 31665,
+        "on_hold": 712,
+        "dropped": 2853,
+        "plan_to_watch": 13052,
+        "watching_completed": 40163,
+        "members": 56780,
+        "scoring_users": 26035,
+        "score": 6.86,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62387,
+      "title": "Meitantei Conan Movie 29: Highway no Datenshi",
+      "observed_at": "2026-12-26T15:45:33.547470+00:00",
+      "metrics": {
+        "watching": 194,
+        "completed": 2360,
+        "on_hold": 90,
+        "dropped": 64,
+        "plan_to_watch": 2379,
+        "watching_completed": 2554,
+        "members": 5087,
+        "scoring_users": 1856,
+        "score": 7.24,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62513,
+      "title": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+      "observed_at": "2026-12-26T15:45:34.778263+00:00",
+      "metrics": {
+        "watching": 19027,
+        "completed": 59991,
+        "on_hold": 1417,
+        "dropped": 1379,
+        "plan_to_watch": 32168,
+        "watching_completed": 79018,
+        "members": 113983,
+        "scoring_users": 49004,
+        "score": 7.8,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62535,
+      "title": "Hanaori-san wa Tensei shitemo Kenka ga Shitai",
+      "observed_at": "2026-12-26T15:45:36.021293+00:00",
+      "metrics": {
+        "watching": 9912,
+        "completed": 23333,
+        "on_hold": 1189,
+        "dropped": 3264,
+        "plan_to_watch": 16987,
+        "watching_completed": 33245,
+        "members": 54685,
+        "scoring_users": 20905,
+        "score": 7.39,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62601,
+      "title": "Marriagetoxin",
+      "observed_at": "2026-12-26T15:45:37.254079+00:00",
+      "metrics": {
+        "watching": 35314,
+        "completed": 79299,
+        "on_hold": 4553,
+        "dropped": 8103,
+        "plan_to_watch": 54553,
+        "watching_completed": 114613,
+        "members": 182402,
+        "scoring_users": 70953,
+        "score": 7.55,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62604,
+      "title": "Otaku ni Yasashii Gal wa Inai!?",
+      "observed_at": "2026-12-26T15:45:38.474807+00:00",
+      "metrics": {
+        "watching": 22940,
+        "completed": 71467,
+        "on_hold": 2671,
+        "dropped": 4421,
+        "plan_to_watch": 39334,
+        "watching_completed": 94407,
+        "members": 141168,
+        "scoring_users": 61384,
+        "score": 7.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62811,
+      "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+      "observed_at": "2026-12-26T15:45:39.723436+00:00",
+      "metrics": {
+        "watching": 15460,
+        "completed": 47301,
+        "on_hold": 1543,
+        "dropped": 1937,
+        "plan_to_watch": 29868,
+        "watching_completed": 62761,
+        "members": 96110,
+        "scoring_users": 40830,
+        "score": 8.01,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62856,
+      "title": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "observed_at": "2026-12-26T15:45:40.953755+00:00",
+      "metrics": {
+        "watching": 21890,
+        "completed": 35013,
+        "on_hold": 2470,
+        "dropped": 4589,
+        "plan_to_watch": 48314,
+        "watching_completed": 56903,
+        "members": 112282,
+        "scoring_users": 33860,
+        "score": 7.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62913,
+      "title": "Needy Girl Overdose",
+      "observed_at": "2026-12-26T15:45:42.190446+00:00",
+      "metrics": {
+        "watching": 15338,
+        "completed": 16201,
+        "on_hold": 3026,
+        "dropped": 7627,
+        "plan_to_watch": 30269,
+        "watching_completed": 31539,
+        "members": 72722,
+        "scoring_users": 19770,
+        "score": 6.89,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 62936,
+      "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "observed_at": "2026-12-26T15:45:43.422946+00:00",
+      "metrics": {
+        "watching": 20406,
+        "completed": 58390,
+        "on_hold": 2240,
+        "dropped": 3155,
+        "plan_to_watch": 43452,
+        "watching_completed": 78796,
+        "members": 127643,
+        "scoring_users": 53321,
+        "score": 8.43,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 63011,
+      "title": "Chiikawa Movie: Ningyo no Shima no Himitsu",
+      "observed_at": "2026-12-26T15:45:44.674181+00:00",
+      "metrics": {
+        "watching": 156,
+        "completed": 1892,
+        "on_hold": 47,
+        "dropped": 71,
+        "plan_to_watch": 3131,
+        "watching_completed": 2048,
+        "members": 5297,
+        "scoring_users": 1565,
+        "score": 8.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 63130,
+      "title": "Boku no Hero Academia: More",
+      "observed_at": "2026-12-26T15:45:45.927852+00:00",
+      "metrics": {
+        "watching": 1772,
+        "completed": 61723,
+        "on_hold": 438,
+        "dropped": 176,
+        "plan_to_watch": 19228,
+        "watching_completed": 63495,
+        "members": 83391,
+        "scoring_users": 44434,
+        "score": 8.08,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 64102,
+      "title": "Kujira wo Yumemu",
+      "observed_at": "2026-12-26T15:45:47.149523+00:00",
+      "metrics": {
+        "watching": 91,
+        "completed": 571,
+        "on_hold": 23,
+        "dropped": 40,
+        "plan_to_watch": 874,
+        "watching_completed": 662,
+        "members": 1599,
+        "scoring_users": 423,
+        "score": 6.88,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
+    },
+    {
+      "id": 64597,
+      "title": "Mob Psycho 100: 10-shuunen Kinen Tokubetsu Eizou",
+      "observed_at": "2026-12-26T15:45:48.387742+00:00",
+      "metrics": {
+        "watching": 180,
+        "completed": 2440,
+        "on_hold": 58,
+        "dropped": 58,
+        "plan_to_watch": 1425,
+        "watching_completed": 2620,
+        "members": 4161,
+        "scoring_users": 1546,
+        "score": 7.17,
+        "favorites": null,
+        "rewatching": null
+      },
+      "source": "mal_official",
+      "airing_status": "finished_airing"
     }
   ],
   "runs": [
@@ -55406,6 +56946,13 @@
       "expected": 77,
       "successes": 77,
       "finished_at": "2026-12-25T21:59:45.432031+00:00"
+    },
+    {
+      "started_at": "2026-12-26T15:44:12.169719+00:00",
+      "errors": [],
+      "expected": 77,
+      "successes": 77,
+      "finished_at": "2026-12-26T15:45:48.387777+00:00"
     }
   ],
   "results": [
@@ -60480,6 +62027,1930 @@
               "excess_pp": -0.007809475533528367,
               "excess_users": -0.5564251317638962,
               "excess_pp_per_day": -0.006062846673354592
+            }
+          },
+          "controls": [
+            57567,
+            58488,
+            56348,
+            56189,
+            51461
+          ],
+          "matched_today": 5
+        }
+      ]
+    },
+    {
+      "run": "2026-12-26T15:44:12.169719+00:00",
+      "rows": [
+        {
+          "watching_share_pct": 9.488742554715202,
+          "control_watching_share_pct": 10.820124976533377,
+          "sequel_id": 63139,
+          "sequel_title": "Sakamoto Days 2nd Season",
+          "prequel_id": 60285,
+          "prequel_title": "Sakamoto Days Part 2",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -20,
+                "relative_pct": -0.07357810315650062,
+                "days": 2.249667499756945,
+                "per_day": -8.890202664242965,
+                "pct_per_day": -0.032706212435593275
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.07026054761660488,
+              "excess_pp": -0.003317555539895739,
+              "excess_users": -0.9017779468544598,
+              "excess_pp_per_day": -0.0014746870549777553
+            },
+            "completed": {
+              "target": {
+                "absolute": 274,
+                "relative_pct": 0.1510382501612361,
+                "days": 2.249667499756945,
+                "per_day": 121.79577650012861,
+                "pct_per_day": 0.06713803269930083
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.1264177284213679,
+              "excess_pp": 0.0246205217398682,
+              "excess_users": 44.6643346935123,
+              "excess_pp_per_day": 0.010944071398341406
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 0,
+                "relative_pct": 0.0,
+                "days": 2.249667499756945,
+                "per_day": 0.0,
+                "pct_per_day": 0.0
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07812128645656383,
+              "excess_pp": -0.07812128645656383,
+              "excess_users": -3.6701380377293686,
+              "excess_pp_per_day": -0.03472570344951158
+            },
+            "dropped": {
+              "target": {
+                "absolute": 4,
+                "relative_pct": 0.10341261633919338,
+                "days": 2.249667499756945,
+                "per_day": 1.7780405328485929,
+                "pct_per_day": 0.04596795586475163
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.08667340421199639,
+              "excess_pp": 0.016739212127196992,
+              "excess_users": 0.6474727250799797,
+              "excess_pp_per_day": 0.007440749412526743
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 41,
+                "relative_pct": 0.059856636057053596,
+                "days": 2.249667499756945,
+                "per_day": 18.224915461698078,
+                "pct_per_day": 0.02660688126735197
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.024814284259328974,
+              "excess_pp": 0.03504235179772462,
+              "excess_users": 24.002959710887435,
+              "excess_pp_per_day": 0.015576680465673533
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 254,
+                "relative_pct": 0.12176822808052044,
+                "days": 2.249667499756945,
+                "per_day": 112.90557383588565,
+                "pct_per_day": 0.05412721128507939
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.09877679394244297,
+              "excess_pp": 0.02299143413807747,
+              "excess_users": 47.95852221163994,
+              "excess_pp_per_day": 0.010219925451455149
+            },
+            "members": {
+              "target": {
+                "absolute": 299,
+                "relative_pct": 0.10456154093636784,
+                "days": 2.249667499756945,
+                "per_day": 132.90852983043231,
+                "pct_per_day": 0.04647866449049236
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.08345772971320645,
+              "excess_pp": 0.021103811223161392,
+              "excess_users": 60.34761442130339,
+              "excess_pp_per_day": 0.0093808579380915
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 187,
+                "relative_pct": 0.1377380031672375,
+                "days": 2.249667499756945,
+                "per_day": 83.12339491067172,
+                "pct_per_day": 0.06122593813624404
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.11892186388693507,
+              "excess_pp": 0.01881613928030243,
+              "excess_users": 25.545731493902593,
+              "excess_pp_per_day": 0.008363964578025568
+            }
+          },
+          "controls": [
+            58390,
+            59459,
+            60732,
+            59095,
+            53065
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 7.9821787255865635,
+          "control_watching_share_pct": null,
+          "sequel_id": 63193,
+          "sequel_title": "One Punch Man 3 Part 2",
+          "prequel_id": 52807,
+          "prequel_title": "One Punch Man 3",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -19,
+                "relative_pct": -0.05083748060148766,
+                "days": 2.249682300150463,
+                "per_day": -8.44563696781952,
+                "pct_per_day": -0.022597626606249047
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "completed": {
+              "target": {
+                "absolute": 286,
+                "relative_pct": 0.2014212168376869,
+                "days": 2.249682300150463,
+                "per_day": 127.1290617261254,
+                "pct_per_day": 0.08953318289618738
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 4,
+                "relative_pct": 0.0653061224489796,
+                "days": 2.249682300150463,
+                "per_day": 1.7780288353304252,
+                "pct_per_day": 0.029029042209476334
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "dropped": {
+              "target": {
+                "absolute": 44,
+                "relative_pct": 0.11616855000528038,
+                "days": 2.249682300150463,
+                "per_day": 19.55831718863468,
+                "pct_per_day": 0.051637757916978236
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": -58,
+                "relative_pct": -0.023776825793756534,
+                "days": 2.249682300150463,
+                "per_day": -25.781418112291167,
+                "pct_per_day": -0.010568970468481835
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 267,
+                "relative_pct": 0.14885847294622698,
+                "days": 2.249682300150463,
+                "per_day": 118.68342475830589,
+                "pct_per_day": 0.0661686643204114
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "members": {
+              "target": {
+                "absolute": 257,
+                "relative_pct": 0.05494705199444971,
+                "days": 2.249682300150463,
+                "per_day": 114.23835266997982,
+                "pct_per_day": 0.024424360715632934
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 204,
+                "relative_pct": 0.14796869446640604,
+                "days": 2.249682300150463,
+                "per_day": 90.67947060185169,
+                "pct_per_day": 0.06577315137186686
+              },
+              "n_controls": 0,
+              "excess_pp": null,
+              "excess_users": null
+            }
+          },
+          "controls": [],
+          "matched_today": 0
+        },
+        {
+          "watching_share_pct": 18.85199041878035,
+          "control_watching_share_pct": 12.795141085663673,
+          "sequel_id": 59928,
+          "sequel_title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+          "prequel_id": 51122,
+          "prequel_title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 19,
+                "relative_pct": 0.03648023347349423,
+                "days": 2.2499097183564816,
+                "per_day": 8.444783292851039,
+                "pct_per_day": 0.016214087692435226
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.03430163448241531,
+              "excess_pp": 0.07078186795590954,
+              "excess_users": 36.86532028747637,
+              "excess_pp_per_day": 0.0314598703132028
+            },
+            "completed": {
+              "target": {
+                "absolute": 110,
+                "relative_pct": 0.11567744920708367,
+                "days": 2.2499097183564816,
+                "per_day": 48.890850642821796,
+                "pct_per_day": 0.051414262653873936
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06977797268577578,
+              "excess_pp": 0.045899476521307894,
+              "excess_users": 43.6467302136421,
+              "excess_pp_per_day": 0.020400585919881548
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 0,
+                "relative_pct": 0.0,
+                "days": 2.2499097183564816,
+                "per_day": 0.0,
+                "pct_per_day": 0.0
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06603703460731564,
+              "excess_pp": -0.06603703460731564,
+              "excess_users": -10.755451826493497,
+              "excess_pp_per_day": -0.029350970871646575
+            },
+            "dropped": {
+              "target": {
+                "absolute": 5,
+                "relative_pct": 0.03498950314905528,
+                "days": 2.2499097183564816,
+                "per_day": 2.2223113928555365,
+                "pct_per_day": 0.015551514295700043
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.030652998162656032,
+              "excess_pp": 0.0043365049863992484,
+              "excess_users": 0.6196865625564526,
+              "excess_pp_per_day": 0.0019274128872899786
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 75,
+                "relative_pct": 0.07668946900211662,
+                "days": 2.2499097183564816,
+                "per_day": 33.334670892833046,
+                "pct_per_day": 0.03408557613508905
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03259167465501812,
+              "excess_pp": 0.044097794347098505,
+              "excess_users": 43.126319937631926,
+              "excess_pp_per_day": 0.019599806155471494
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 129,
+                "relative_pct": 0.08765075590283676,
+                "days": 2.2499097183564816,
+                "per_day": 57.33563393567284,
+                "pct_per_day": 0.038957454687054756
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.052127014883398465,
+              "excess_pp": 0.035523741019438296,
+              "excess_users": 52.28206584535831,
+              "excess_pp_per_day": 0.015788962876869452
+            },
+            "members": {
+              "target": {
+                "absolute": 208,
+                "relative_pct": 0.07531701947379475,
+                "days": 2.2499097183564816,
+                "per_day": 92.44815394279031,
+                "pct_per_day": 0.033475574090507276
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04316935982230298,
+              "excess_pp": 0.03214765965149177,
+              "excess_users": 88.78090575313875,
+              "excess_pp_per_day": 0.014288422059430482
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 95,
+                "relative_pct": 0.1034340091021928,
+                "days": 2.2499097183564816,
+                "per_day": 42.22391646425519,
+                "pct_per_day": 0.04597251536730526
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05453767044916591,
+              "excess_pp": 0.048896338653026894,
+              "excess_users": 44.90933119925908,
+              "excess_pp_per_day": 0.021732578091508838
+            }
+          },
+          "controls": [
+            53434,
+            56230,
+            48418,
+            54968,
+            52367
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 3.2224587078503455,
+          "control_watching_share_pct": null,
+          "sequel_id": 63822,
+          "sequel_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+          "prequel_id": 56906,
+          "prequel_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 9,
+                "relative_pct": 0.4936917169500823,
+                "days": 2.2497322583333332,
+                "per_day": 4.000476041832401,
+                "pct_per_day": 0.21944465396776744
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "completed": {
+              "target": {
+                "absolute": 102,
+                "relative_pct": 0.4190116255186296,
+                "days": 2.2497322583333332,
+                "per_day": 45.338728474100535,
+                "pct_per_day": 0.1862495521262808
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 2,
+                "relative_pct": 0.48661800486618007,
+                "days": 2.2497322583333332,
+                "per_day": 0.8889946759627556,
+                "pct_per_day": 0.2163004077768262
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "dropped": {
+              "target": {
+                "absolute": 4,
+                "relative_pct": 1.1764705882352942,
+                "days": 2.2497322583333332,
+                "per_day": 1.7779893519255112,
+                "pct_per_day": 0.5229380446839739
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 2,
+                "relative_pct": 0.006766586595391954,
+                "days": 2.2497322583333332,
+                "per_day": 0.8889946759627556,
+                "pct_per_day": 0.003007729728872198
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 111,
+                "relative_pct": 0.42421462967209356,
+                "days": 2.2497322583333332,
+                "per_day": 49.339204515932934,
+                "pct_per_day": 0.1885622736220016
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "members": {
+              "target": {
+                "absolute": 119,
+                "relative_pct": 0.2097581611788761,
+                "days": 2.2497322583333332,
+                "per_day": 52.89518321978396,
+                "pct_per_day": 0.09323694426387921
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 68,
+                "relative_pct": 0.4314447052851976,
+                "days": 2.2497322583333332,
+                "per_day": 30.225818982733692,
+                "pct_per_day": 0.19177602298543042
+              },
+              "n_controls": 1,
+              "excess_pp": null,
+              "excess_users": null
+            }
+          },
+          "controls": [
+            63130
+          ],
+          "matched_today": 1
+        },
+        {
+          "watching_share_pct": 19.360533327485445,
+          "control_watching_share_pct": 16.25014167516718,
+          "sequel_id": 64524,
+          "sequel_title": "Marriagetoxin 2nd Season",
+          "prequel_id": 62601,
+          "prequel_title": "Marriagetoxin",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -21,
+                "relative_pct": -0.059431158907598695,
+                "days": 2.249403772372685,
+                "per_day": -9.335807229419318,
+                "pct_per_day": -0.026420849665825155
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.17198765241597835,
+              "excess_pp": 0.11255649350837965,
+              "excess_users": 39.77183698118595,
+              "excess_pp_per_day": 0.050038367895886636
+            },
+            "completed": {
+              "target": {
+                "absolute": 289,
+                "relative_pct": 0.36577648398936846,
+                "days": 2.249403772372685,
+                "per_day": 128.47848996677064,
+                "pct_per_day": 0.1626104163609298
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.32458616945291546,
+              "excess_pp": 0.041190314536453,
+              "excess_users": 32.54446751525151,
+              "excess_pp_per_day": 0.01831165886816541
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 10,
+                "relative_pct": 0.2201188641866608,
+                "days": 2.249403772372685,
+                "per_day": 4.445622490199676,
+                "pct_per_day": 0.09785653731454272
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.20296189292373185,
+              "excess_pp": 0.01715697126292895,
+              "excess_users": 0.7794412044748621,
+              "excess_pp_per_day": 0.007627341731018647
+            },
+            "dropped": {
+              "target": {
+                "absolute": 29,
+                "relative_pct": 0.3591776071340104,
+                "days": 2.249403772372685,
+                "per_day": 12.89230522157906,
+                "pct_per_day": 0.15967680482510602
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.28262400682459954,
+              "excess_pp": 0.07655360030941089,
+              "excess_users": 6.180937688981835,
+              "excess_pp_per_day": 0.034032840724127385
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 63,
+                "relative_pct": 0.11561754450357864,
+                "days": 2.249403772372685,
+                "per_day": 28.007421688257956,
+                "pct_per_day": 0.05139919561067711
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06828146446100423,
+              "excess_pp": 0.047336080042574405,
+              "excess_users": 25.79343001519879,
+              "excess_pp_per_day": 0.02104383420351608
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 268,
+                "relative_pct": 0.23437841619659802,
+                "days": 2.249403772372685,
+                "per_day": 119.14268273735131,
+                "pct_per_day": 0.10419579582609761
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.19233943202082837,
+              "excess_pp": 0.04203898417576965,
+              "excess_users": 48.06947645578381,
+              "excess_pp_per_day": 0.018688945351694984
+            },
+            "members": {
+              "target": {
+                "absolute": 369,
+                "relative_pct": 0.20271049754714804,
+                "days": 2.249403772372685,
+                "per_day": 164.04346988836804,
+                "pct_per_day": 0.09011743468951675
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.1639071252928597,
+              "excess_pp": 0.03880337225428834,
+              "excess_users": 70.6349426156487,
+              "excess_pp_per_day": 0.017250514438925436
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 221,
+                "relative_pct": 0.3124469829780015,
+                "days": 2.249403772372685,
+                "per_day": 98.24825703341283,
+                "pct_per_day": 0.13890213345220387
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.26454183783579693,
+              "excess_pp": 0.047905145142204564,
+              "excess_users": 33.884267261984135,
+              "excess_pp_per_day": 0.021296819064046433
+            }
+          },
+          "controls": [
+            56734,
+            56876,
+            62604,
+            61839,
+            60028
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 13.4249918257,
+          "control_watching_share_pct": 16.692840160374793,
+          "sequel_id": 65032,
+          "sequel_title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "prequel_id": 61240,
+          "prequel_title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -68,
+                "relative_pct": -0.40231925215950776,
+                "days": 2.249484411111111,
+                "per_day": -30.229149250432926,
+                "pct_per_day": -0.17884953999782824
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.5044805718181117,
+              "excess_pp": 0.10216131965860392,
+              "excess_users": 17.267306248697235,
+              "excess_pp_per_day": 0.045415437935016546
+            },
+            "completed": {
+              "target": {
+                "absolute": 516,
+                "relative_pct": 0.7229624647976125,
+                "days": 2.249484411111111,
+                "per_day": 229.38589725328515,
+                "pct_per_day": 0.32139029780629247
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.5902705696049043,
+              "excess_pp": 0.1326918951927082,
+              "excess_users": 94.70618635589162,
+              "excess_pp_per_day": 0.058987692707399696
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 4,
+                "relative_pct": 0.3137254901960784,
+                "days": 2.249484411111111,
+                "per_day": 1.7781852500254662,
+                "pct_per_day": 0.13946550980591893
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.45569706466466187,
+              "excess_pp": -0.14197157446858344,
+              "excess_users": -1.8101375744744388,
+              "excess_pp_per_day": -0.06311293991073179
+            },
+            "dropped": {
+              "target": {
+                "absolute": 10,
+                "relative_pct": 0.764525993883792,
+                "days": 2.249484411111111,
+                "per_day": 4.445463125063665,
+                "pct_per_day": 0.3398672113963047
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.8328408612477675,
+              "excess_pp": -0.0683148673639754,
+              "excess_users": -0.8935584651207984,
+              "excess_pp_per_day": -0.030369122376016792
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 78,
+                "relative_pct": 0.2294522562805201,
+                "days": 2.249484411111111,
+                "per_day": 34.674612375496594,
+                "pct_per_day": 0.102002154425771
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07041667973969214,
+              "excess_pp": 0.15903557654082795,
+              "excess_users": 54.062553889289056,
+              "excess_pp_per_day": 0.07069867910854909
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 448,
+                "relative_pct": 0.507504956103087,
+                "days": 2.249484411111111,
+                "per_day": 199.15674800285223,
+                "pct_per_day": 0.22560945681433275
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.2980769253640936,
+              "excess_pp": 0.2094280307389934,
+              "excess_users": 184.87259413484645,
+              "excess_pp_per_day": 0.0931004588004895
+            },
+            "members": {
+              "target": {
+                "absolute": 515,
+                "relative_pct": 0.41240250484472846,
+                "days": 2.249484411111111,
+                "per_day": 228.9413509407788,
+                "pct_per_day": 0.183332012797113
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.2418335837734823,
+              "excess_pp": 0.17056892107124616,
+              "excess_users": 213.0030572553508,
+              "excess_pp_per_day": 0.07582578489041197
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 332,
+                "relative_pct": 0.5579081804127176,
+                "days": 2.249484411111111,
+                "per_day": 147.5893757521137,
+                "pct_per_day": 0.2480160243196103
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.48479345145574626,
+              "excess_pp": 0.07311472895697135,
+              "excess_users": 43.50911290771452,
+              "excess_pp_per_day": 0.03250288314772408
+            }
+          },
+          "controls": [
+            62936,
+            61483,
+            62513,
+            62856,
+            62811
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.927143290981899,
+          "control_watching_share_pct": 12.55699539959636,
+          "sequel_id": 61304,
+          "sequel_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+          "prequel_id": 58853,
+          "prequel_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 10,
+                "relative_pct": 0.05924872615238772,
+                "days": 2.2496219622453704,
+                "per_day": 4.4451913111743,
+                "pct_per_day": 0.026337192269073943
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.04327332733558205,
+              "excess_pp": 0.10252205348796978,
+              "excess_users": 17.30367218769954,
+              "excess_pp_per_day": 0.045573014136847015
+            },
+            "completed": {
+              "target": {
+                "absolute": 116,
+                "relative_pct": 0.1643059490084986,
+                "days": 2.2496219622453704,
+                "per_day": 51.56421920962188,
+                "pct_per_day": 0.07303713769068255
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07173321548800991,
+              "excess_pp": 0.09257273352048868,
+              "excess_users": 65.356349865465,
+              "excess_pp_per_day": 0.04115035106969302
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 0,
+                "relative_pct": 0.0,
+                "days": 2.2496219622453704,
+                "per_day": 0.0,
+                "pct_per_day": 0.0
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03467270985281561,
+              "excess_pp": -0.03467270985281561,
+              "excess_users": -1.1632694155619638,
+              "excess_pp_per_day": -0.015412682857260352
+            },
+            "dropped": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 0.008309098462816784,
+                "days": 2.2496219622453704,
+                "per_day": 0.44451913111743,
+                "pct_per_day": 0.0036935532290604902
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06916651653184945,
+              "excess_pp": -0.060857418069032665,
+              "excess_users": -7.324190264608081,
+              "excess_pp_per_day": -0.027052286602096586
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 37,
+                "relative_pct": 0.0967876948833316,
+                "days": 2.2496219622453704,
+                "per_day": 16.44720785134491,
+                "pct_per_day": 0.04302398203239749
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05014880185986886,
+              "excess_pp": 0.04663889302346273,
+              "excess_users": 17.829116025009334,
+              "excess_pp_per_day": 0.020731880203068424
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 126,
+                "relative_pct": 0.14403621481972612,
+                "days": 2.2496219622453704,
+                "per_day": 56.00941052079618,
+                "pct_per_day": 0.06402685306110815
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05426344848757874,
+              "excess_pp": 0.08977276633214737,
+              "excess_users": 78.53142053203587,
+              "excess_pp_per_day": 0.03990571208797422
+            },
+            "members": {
+              "target": {
+                "absolute": 164,
+                "relative_pct": 0.11595924456794575,
+                "days": 2.2496219622453704,
+                "per_day": 72.90113750325852,
+                "pct_per_day": 0.05154610264037681
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06131176900370304,
+              "excess_pp": 0.05464747556424271,
+              "excess_users": 77.28737821575282,
+              "excess_pp_per_day": 0.02429184835557816
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 82,
+                "relative_pct": 0.13650740802397204,
+                "days": 2.2496219622453704,
+                "per_day": 36.45056875162926,
+                "pct_per_day": 0.06068015440590855
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07932992714179914,
+              "excess_pp": 0.05717748088217291,
+              "excess_users": 34.34651276592127,
+              "excess_pp_per_day": 0.025416484121226966
+            }
+          },
+          "controls": [
+            59349,
+            58271,
+            55997,
+            59144,
+            59135
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 18.711286566128738,
+          "control_watching_share_pct": null,
+          "sequel_id": 63632,
+          "sequel_title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+          "prequel_id": 49818,
+          "prequel_title": "Guimi Zhi Zhu: Xiaochou Pian",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 64,
+                "relative_pct": 0.14144271570014144,
+                "days": 2.249922539976852,
+                "per_day": 28.445423725857896,
+                "pct_per_day": 0.06286559345354026
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "completed": {
+              "target": {
+                "absolute": 177,
+                "relative_pct": 0.18266065365682502,
+                "days": 2.249922539976852,
+                "per_day": 78.66937499182573,
+                "pct_per_day": 0.08118530767672753
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 0,
+                "relative_pct": 0.0,
+                "days": 2.249922539976852,
+                "per_day": 0.0,
+                "pct_per_day": 0.0
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "dropped": {
+              "target": {
+                "absolute": 21,
+                "relative_pct": 0.1973498731322244,
+                "days": 2.249922539976852,
+                "per_day": 9.333654660047122,
+                "pct_per_day": 0.08771407442953784
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 99,
+                "relative_pct": 0.12659684658763953,
+                "days": 2.249922539976852,
+                "per_day": 44.00151482593643,
+                "pct_per_day": 0.05626720224285678
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 241,
+                "relative_pct": 0.16954041182139867,
+                "days": 2.249922539976852,
+                "per_day": 107.11479871768364,
+                "pct_per_day": 0.07535388832681457
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "members": {
+              "target": {
+                "absolute": 387,
+                "relative_pct": 0.16006485314980334,
+                "days": 2.249922539976852,
+                "per_day": 172.00592159229697,
+                "pct_per_day": 0.07114238392911525
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 158,
+                "relative_pct": 0.17079973190928155,
+                "days": 2.249922539976852,
+                "per_day": 70.22463982321167,
+                "pct_per_day": 0.07591360541285071
+              },
+              "n_controls": 2,
+              "excess_pp": null,
+              "excess_users": null
+            }
+          },
+          "controls": [
+            53447,
+            60489
+          ],
+          "matched_today": 2
+        },
+        {
+          "watching_share_pct": 15.032112689633566,
+          "control_watching_share_pct": 15.955382668603834,
+          "sequel_id": 64439,
+          "sequel_title": "Akane-banashi 2nd Season",
+          "prequel_id": 62164,
+          "prequel_title": "Akane-banashi",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -37,
+                "relative_pct": -0.29571611253196933,
+                "days": 2.249430775636574,
+                "per_day": -16.448605754284323,
+                "pct_per_day": -0.13146264189805248
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.15251629134250602,
+              "excess_pp": -0.1431998211894633,
+              "excess_users": -17.91716162722565,
+              "excess_pp_per_day": -0.06366047034674305
+            },
+            "completed": {
+              "target": {
+                "absolute": 101,
+                "relative_pct": 0.3119209388511427,
+                "days": 2.249430775636574,
+                "per_day": 44.90024814007342,
+                "pct_per_day": 0.1386666094505047
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.3111968803339011,
+              "excess_pp": 0.0007240585172416103,
+              "excess_users": 0.23445014788283342,
+              "excess_pp_per_day": 0.0003218852187334845
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 14,
+                "relative_pct": 0.5670311867152693,
+                "days": 2.249430775636574,
+                "per_day": 6.223796771891366,
+                "pct_per_day": 0.2520776335314445
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06049953617051639,
+              "excess_pp": 0.5065316505447529,
+              "excess_users": 12.50626645194995,
+              "excess_pp_per_day": 0.22518214653723131
+            },
+            "dropped": {
+              "target": {
+                "absolute": 12,
+                "relative_pct": 0.3755868544600939,
+                "days": 2.249430775636574,
+                "per_day": 5.334682947335456,
+                "pct_per_day": 0.1669697323109689
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.3156567090240913,
+              "excess_pp": 0.05993014543600256,
+              "excess_users": 1.9147681466802817,
+              "excess_pp_per_day": 0.026642360407398057
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 69,
+                "relative_pct": 0.2148328040351205,
+                "days": 2.249430775636574,
+                "per_day": 30.674426947178876,
+                "pct_per_day": 0.0955054080178681
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.10913859945847594,
+              "excess_pp": 0.10569420457664457,
+              "excess_users": 33.9468646259267,
+              "excess_pp_per_day": 0.046987089232267576
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 64,
+                "relative_pct": 0.1425643767263655,
+                "days": 2.249430775636574,
+                "per_day": 28.4516423857891,
+                "pct_per_day": 0.06337797911830415
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.2277254526389365,
+              "excess_pp": -0.08516107591257102,
+              "excess_users": -38.23051019867138,
+              "excess_pp_per_day": -0.037858944953961075
+            },
+            "members": {
+              "target": {
+                "absolute": 159,
+                "relative_pct": 0.19195943498732343,
+                "days": 2.249430775636574,
+                "per_day": 70.6845490521948,
+                "pct_per_day": 0.0853368937005853
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.14550438984146452,
+              "excess_pp": 0.04645504514585891,
+              "excess_users": 38.478713894314936,
+              "excess_pp_per_day": 0.020651911429776026
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 77,
+                "relative_pct": 0.2605047702821571,
+                "days": 2.249430775636574,
+                "per_day": 34.23088224540251,
+                "pct_per_day": 0.11580919631031367
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.2718335804272532,
+              "excess_pp": -0.011328810145096069,
+              "excess_users": -3.348569702687496,
+              "excess_pp_per_day": -0.005036300857887076
+            }
+          },
+          "controls": [
+            61425,
+            61687,
+            62146,
+            62913,
+            60310
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 12.97562265960173,
+          "control_watching_share_pct": 12.353867587376582,
+          "sequel_id": 63885,
+          "sequel_title": "The Fable 2nd Season",
+          "prequel_id": 55911,
+          "prequel_title": "The Fable",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 17,
+                "relative_pct": 0.10841836734693877,
+                "days": 2.249769600601852,
+                "per_day": 7.556329321656853,
+                "pct_per_day": 0.048190875775872784
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03678530496625214,
+              "excess_pp": 0.07163306238068663,
+              "excess_users": 11.232064181291664,
+              "excess_pp_per_day": 0.0318401770392504
+            },
+            "completed": {
+              "target": {
+                "absolute": 81,
+                "relative_pct": 0.15787934899132638,
+                "days": 2.249769600601852,
+                "per_day": 36.003686767894415,
+                "pct_per_day": 0.07017578553336792
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.06393796879657833,
+              "excess_pp": 0.09394138019474806,
+              "excess_users": 48.196625108915484,
+              "excess_pp_per_day": 0.04175600033426406
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.16072863648540048,
+                "days": 2.249769600601852,
+                "per_day": 2.6669397605847713,
+                "pct_per_day": 0.07144226521791512
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.16072863648540048,
+              "excess_users": 6.0,
+              "excess_pp_per_day": 0.07144226521791512
+            },
+            "dropped": {
+              "target": {
+                "absolute": 3,
+                "relative_pct": 0.05367686527106817,
+                "days": 2.249769600601852,
+                "per_day": 1.3334698802923857,
+                "pct_per_day": 0.02385882770249393
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.08749923051916991,
+              "excess_pp": -0.03382236524810174,
+              "excess_users": -1.8903319937164063,
+              "excess_pp_per_day": -0.015033701779530525
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 52,
+                "relative_pct": 0.1174796105099067,
+                "days": 2.249769600601852,
+                "per_day": 23.11347792506802,
+                "pct_per_day": 0.0522185073878138
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.02255087909788253,
+              "excess_pp": 0.09492873141202417,
+              "excess_users": 42.01830438490426,
+              "excess_pp_per_day": 0.0421948680374333
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 98,
+                "relative_pct": 0.14630141076360378,
+                "days": 2.249769600601852,
+                "per_day": 43.56001608955127,
+                "pct_per_day": 0.06502950823251663
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04125114632817945,
+              "excess_pp": 0.10505026443542434,
+              "excess_users": 70.367919632069,
+              "excess_pp_per_day": 0.04669378784712959
+            },
+            "members": {
+              "target": {
+                "absolute": 159,
+                "relative_pct": 0.13160726405880113,
+                "days": 2.249769600601852,
+                "per_day": 70.67390365549645,
+                "pct_per_day": 0.05849810755003265
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.041101739915250866,
+              "excess_pp": 0.09050552414355026,
+              "excess_users": 109.3433439387888,
+              "excess_pp_per_day": 0.04022879681516653
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 57,
+                "relative_pct": 0.1262039189637994,
+                "days": 2.249769600601852,
+                "per_day": 25.33592772555533,
+                "pct_per_day": 0.05609637490436251
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04612603827062421,
+              "excess_pp": 0.08007788069317519,
+              "excess_users": 36.16717481507257,
+              "excess_pp_per_day": 0.03559381399399875
+            }
+          },
+          "controls": [
+            56980,
+            39894,
+            53407,
+            56230,
+            58080
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.15868343591116,
+          "control_watching_share_pct": 10.599741981938736,
+          "sequel_id": 61324,
+          "sequel_title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "prequel_id": 56653,
+          "prequel_title": "BanG Dream! Ave Mujica",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.13097576948264572,
+                "days": 2.249757659328704,
+                "per_day": 2.666953916178828,
+                "pct_per_day": 0.0582177235577129
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.13097576948264572,
+              "excess_users": 6.0,
+              "excess_pp_per_day": 0.0582177235577129
+            },
+            "completed": {
+              "target": {
+                "absolute": 29,
+                "relative_pct": 0.1493459676588732,
+                "days": 2.249757659328704,
+                "per_day": 12.890277261531,
+                "pct_per_day": 0.06638313555222475
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05673484854926892,
+              "excess_pp": 0.09261111910960429,
+              "excess_users": 17.983227108702962,
+              "excess_pp_per_day": 0.04116493113184384
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 0.11614401858304298,
+                "days": 2.249757659328704,
+                "per_day": 0.444492319363138,
+                "pct_per_day": 0.05162512420013217
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.06034416988373477,
+              "excess_pp": 0.17648818846677775,
+              "excess_users": 1.5195633026989563,
+              "excess_pp_per_day": 0.07844764423179666
+            },
+            "dropped": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 0.0827129859387924,
+                "days": 2.249757659328704,
+                "per_day": 0.444492319363138,
+                "pct_per_day": 0.03676528696138445
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03707458826549425,
+              "excess_pp": 0.045638397673298144,
+              "excess_users": 0.5517682278701745,
+              "excess_pp_per_day": 0.020285917233821532
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": -2,
+                "relative_pct": -0.013395847287340924,
+                "days": 2.249757659328704,
+                "per_day": -0.888984638726276,
+                "pct_per_day": -0.005954351230584568
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04414576801414482,
+              "excess_pp": -0.05754161530148574,
+              "excess_users": -8.590963164511821,
+              "excess_pp_per_day": -0.02557680604525883
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 35,
+                "relative_pct": 0.14583940997541564,
+                "days": 2.249757659328704,
+                "per_day": 15.557231177709829,
+                "pct_per_day": 0.06482449759452406
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.049825622457582874,
+              "excess_pp": 0.09601378751783277,
+              "excess_users": 23.042348866404687,
+              "excess_pp_per_day": 0.04267739110464099
+            },
+            "members": {
+              "target": {
+                "absolute": 35,
+                "relative_pct": 0.08521620568757304,
+                "days": 2.249757659328704,
+                "per_day": 15.557231177709829,
+                "pct_per_day": 0.03787794891339557
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.039938304291572364,
+              "excess_pp": 0.04527790139600068,
+              "excess_users": 18.596539661365398,
+              "excess_pp_per_day": 0.020125679407403806
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 33,
+                "relative_pct": 0.18741481144934122,
+                "days": 2.249757659328704,
+                "per_day": 14.668246538983553,
+                "pct_per_day": 0.08330444422412286
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04938552305601467,
+              "excess_pp": 0.13802928839332654,
+              "excess_users": 24.30419710029694,
+              "excess_pp_per_day": 0.06135295853799317
+            }
+          },
+          "controls": [
+            59055,
+            59136,
+            58484,
+            51119,
+            59142
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 20.658050195123696,
+          "control_watching_share_pct": 16.72802352987008,
+          "sequel_id": 65025,
+          "sequel_title": "Neko to Ryuu 2nd Season",
+          "prequel_id": 61048,
+          "prequel_title": "Neko to Ryuu",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -26,
+                "relative_pct": -0.22479681826041847,
+                "days": 2.249555477534722,
+                "per_day": -11.557838986257536,
+                "pct_per_day": -0.09992943961834287
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.32838632046535404,
+              "excess_pp": 0.10358950220493557,
+              "excess_users": 11.981161825022848,
+              "excess_pp_per_day": 0.0460488764288929
+            },
+            "completed": {
+              "target": {
+                "absolute": 134,
+                "relative_pct": 0.5688088971899142,
+                "days": 2.249555477534722,
+                "per_day": 59.567324006096534,
+                "pct_per_day": 0.25285390952583636
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.453763884308732,
+              "excess_pp": 0.11504501288118224,
+              "excess_users": 27.102304134548913,
+              "excess_pp_per_day": 0.05114122057894725
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 7,
+                "relative_pct": 0.6306306306306306,
+                "days": 2.249555477534722,
+                "per_day": 3.1117258809154906,
+                "pct_per_day": 0.2803356649473415
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.6306306306306306,
+              "excess_users": 7.0,
+              "excess_pp_per_day": 0.2803356649473415
+            },
+            "dropped": {
+              "target": {
+                "absolute": 5,
+                "relative_pct": 0.22747952684258416,
+                "days": 2.249555477534722,
+                "per_day": 2.222661343511065,
+                "pct_per_day": 0.10112199015063988
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.4119562552693009,
+              "excess_pp": -0.18447672842671675,
+              "excess_users": -4.054798490819234,
+              "excess_pp_per_day": -0.08200585861029042
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 20,
+                "relative_pct": 0.11568049048527966,
+                "days": 2.249555477534722,
+                "per_day": 8.89064537404426,
+                "pct_per_day": 0.05142371088000613
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.030654087854598496,
+              "excess_pp": 0.08502640263068116,
+              "excess_users": 14.700214750818466,
+              "excess_pp_per_day": 0.0377969796610045
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 108,
+                "relative_pct": 0.30748206354629315,
+                "days": 2.249555477534722,
+                "per_day": 48.009485019839,
+                "pct_per_day": 0.1366856992934717
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.27773103174340047,
+              "excess_pp": 0.02975103180289268,
+              "excess_users": 10.449752410448024,
+              "excess_pp_per_day": 0.013225293663571572
+            },
+            "members": {
+              "target": {
+                "absolute": 140,
+                "relative_pct": 0.25124726319945445,
+                "days": 2.249555477534722,
+                "per_day": 62.234517618309816,
+                "pct_per_day": 0.11168751591527551
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.22919188570673157,
+              "excess_pp": 0.022055377492722877,
+              "excess_users": 12.289697446495042,
+              "excess_pp_per_day": 0.009804326993923826
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 86,
+                "relative_pct": 0.411522633744856,
+                "days": 2.249555477534722,
+                "per_day": 38.229775108390314,
+                "pct_per_day": 0.18293509000091068
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.388590299786577,
+              "excess_pp": 0.022932333958278983,
+              "excess_users": 4.792399150601142,
+              "excess_pp_per_day": 0.010194162441110556
+            }
+          },
+          "controls": [
+            62078,
+            62289,
+            62535,
+            56736,
+            61686
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 21.22744158441958,
+          "control_watching_share_pct": 13.167564204755331,
+          "sequel_id": 62580,
+          "sequel_title": "Shin Samurai-den Yaiba: Kaguya-hen",
+          "prequel_id": 58812,
+          "prequel_title": "Shin Samurai-den Yaiba",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": -1,
+                "relative_pct": -0.010354110581901015,
+                "days": 2.2496923887962965,
+                "per_day": -0.4445052154597245,
+                "pct_per_day": -0.0046024561551017236
+              },
+              "n_controls": 5,
+              "control_expected_pct": -0.0705203066407731,
+              "excess_pp": 0.06016619605887209,
+              "excess_users": 5.810851215365867,
+              "excess_pp_per_day": 0.026744187942540965
+            },
+            "completed": {
+              "target": {
+                "absolute": 14,
+                "relative_pct": 0.12723802599291104,
+                "days": 2.2496923887962965,
+                "per_day": 6.2230730164361425,
+                "pct_per_day": 0.05655796615864894
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07049642449145015,
+              "excess_pp": 0.05674160150146089,
+              "excess_users": 6.243278413205742,
+              "excess_pp_per_day": 0.0252219378009367
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 0.03589375448671931,
+                "days": 2.2496923887962965,
+                "per_day": 0.4445052154597245,
+                "pct_per_day": 0.01595496107177762
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.03589375448671931,
+              "excess_users": 1.0,
+              "excess_pp_per_day": 0.01595496107177762
+            },
+            "dropped": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.1259181532004197,
+                "days": 2.2496923887962965,
+                "per_day": 2.6670312927583466,
+                "pct_per_day": 0.05597127581864316
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.07805529400538987,
+              "excess_pp": 0.04786285919502985,
+              "excess_users": 2.2806652406431724,
+              "excess_pp_per_day": 0.021275290539005197
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.03501196242049367,
+                "days": 2.2496923887962965,
+                "per_day": 2.6670312927583466,
+                "pct_per_day": 0.015562999899389314
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05513497797808135,
+              "excess_pp": -0.02012301555758768,
+              "excess_users": -3.4484811761038,
+              "excess_pp_per_day": -0.008944785366124898
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 13,
+                "relative_pct": 0.06292047819563429,
+                "days": 2.2496923887962965,
+                "per_day": 5.778567800976418,
+                "pct_per_day": 0.027968480717179313
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.031809498407631975,
+              "excess_pp": 0.031110979788002313,
+              "excess_users": 6.427839533999158,
+              "excess_pp_per_day": 0.013828992773829102
+            },
+            "members": {
+              "target": {
+                "absolute": 26,
+                "relative_pct": 0.05718433149317087,
+                "days": 2.2496923887962965,
+                "per_day": 11.557135601952837,
+                "pct_per_day": 0.025418733591292226
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04314278310238122,
+              "excess_pp": 0.014041548390789652,
+              "excess_users": 6.38427080684033,
+              "excess_pp_per_day": 0.0062415414928361015
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 11,
+                "relative_pct": 0.08651199370821865,
+                "days": 2.2496923887962965,
+                "per_day": 4.889557370056969,
+                "pct_per_day": 0.03845503240312206
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05351380722714816,
+              "excess_pp": 0.03299818648107049,
+              "excess_users": 4.195719411068112,
+              "excess_pp_per_day": 0.014667865991548405
+            }
+          },
+          "controls": [
+            58614,
+            55514,
+            60334,
+            60293,
+            55995
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 3.933803581117743,
+          "control_watching_share_pct": 3.8136426184391587,
+          "sequel_id": 63851,
+          "sequel_title": "Love Live! Hasunosora Jogakuin School Idol Club",
+          "prequel_id": 61806,
+          "prequel_title": "Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 0,
+                "relative_pct": 0.0,
+                "days": 2.249457802881944,
+                "per_day": 0.0,
+                "pct_per_day": 0.0
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.0,
+              "excess_users": 0.0,
+              "excess_pp_per_day": 0.0
+            },
+            "completed": {
+              "target": {
+                "absolute": 9,
+                "relative_pct": 0.7334963325183375,
+                "days": 2.249457802881944,
+                "per_day": 4.00096413832233,
+                "pct_per_day": 0.3260769468885355
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.7053955960830813,
+              "excess_pp": 0.028100736435256124,
+              "excess_users": 0.3447960360605926,
+              "excess_pp_per_day": 0.012492226526434159
+            },
+            "on_hold": {
+              "target": {
+                "absolute": 2,
+                "relative_pct": 2.247191011235955,
+                "days": 2.249457802881944,
+                "per_day": 0.8891031418494068,
+                "pct_per_day": 0.9989922942128167
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 2.247191011235955,
+              "excess_users": 2.0,
+              "excess_pp_per_day": 0.9989922942128167
+            },
+            "dropped": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 1.492537313432836,
+                "days": 2.249457802881944,
+                "per_day": 0.4445515709247034,
+                "pct_per_day": 0.6635098073503036
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 1.492537313432836,
+              "excess_users": 1.0,
+              "excess_pp_per_day": 0.6635098073503036
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 1,
+                "relative_pct": 0.04679457182966776,
+                "days": 2.249457802881944,
+                "per_day": 0.4445515709247034,
+                "pct_per_day": 0.020802600417627673
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.11453588286916011,
+              "excess_pp": -0.06774131103949235,
+              "excess_users": -1.4476318169139515,
+              "excess_pp_per_day": -0.030114506239105276
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 9,
+                "relative_pct": 0.6559766763848397,
+                "days": 2.249457802881944,
+                "per_day": 4.00096413832233,
+                "pct_per_day": 0.29161546197684624
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.6387717417211879,
+              "excess_pp": 0.017204934663651805,
+              "excess_users": 0.23605170358530278,
+              "excess_pp_per_day": 0.007648480732383293
+            },
+            "members": {
+              "target": {
+                "absolute": 13,
+                "relative_pct": 0.35393411380343043,
+                "days": 2.249457802881944,
+                "per_day": 5.779170422021144,
+                "pct_per_day": 0.15734196629515773
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.5065231369272063,
+              "excess_pp": -0.15258902312377587,
+              "excess_users": -5.604594819336288,
+              "excess_pp_per_day": -0.06783368993554045
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.6141248720573184,
+                "days": 2.249457802881944,
+                "per_day": 2.66730942554822,
+                "pct_per_day": 0.2730101766170134
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.7142130410341198,
+              "excess_pp": -0.1000881689768014,
+              "excess_users": -0.9778614109033497,
+              "excess_pp_per_day": -0.04449435274961422
+            }
+          },
+          "controls": [
+            62387,
+            64102,
+            64597,
+            63011,
+            62193
+          ],
+          "matched_today": 5
+        },
+        {
+          "watching_share_pct": 11.671359099052982,
+          "control_watching_share_pct": 11.65122866110388,
+          "sequel_id": 60555,
+          "sequel_title": "Ramen Akaneko: Sono Ni",
+          "prequel_id": 57325,
+          "prequel_title": "Ramen Akaneko",
+          "baseline_date": "2026-12-24",
+          "current_date": "2026-12-26",
+          "metrics": {
+            "watching": {
+              "target": {
+                "absolute": 3,
+                "relative_pct": 0.13175230566534915,
+                "days": 2.2497189454050925,
+                "per_day": 1.3334999050113832,
+                "pct_per_day": 0.05856389569659127
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": 0.13175230566534915,
+              "excess_users": 3.0,
+              "excess_pp_per_day": 0.05856389569659127
+            },
+            "completed": {
+              "target": {
+                "absolute": 10,
+                "relative_pct": 0.12112403100775193,
+                "days": 2.2497189454050925,
+                "per_day": 4.444999683371277,
+                "pct_per_day": 0.05383962794781101
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.047798188460750096,
+              "excess_pp": 0.07332584254700183,
+              "excess_users": 6.053781560680472,
+              "excess_pp_per_day": 0.03259333469043553
+            },
+            "on_hold": {
+              "target": {
+                "absolute": -1,
+                "relative_pct": -0.16583747927031509,
+                "days": 2.2497189454050925,
+                "per_day": -0.44449996833712774,
+                "pct_per_day": -0.07371475428476414
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.0,
+              "excess_pp": -0.16583747927031509,
+              "excess_users": -1.0,
+              "excess_pp_per_day": -0.07371475428476414
+            },
+            "dropped": {
+              "target": {
+                "absolute": 3,
+                "relative_pct": 0.18404907975460122,
+                "days": 2.2497189454050925,
+                "per_day": 1.3334999050113832,
+                "pct_per_day": 0.08180981012339773
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03961162237109251,
+              "excess_pp": 0.14443745738350872,
+              "excess_users": 2.3543305553511917,
+              "excess_pp_per_day": 0.06420244523366486
+            },
+            "plan_to_watch": {
+              "target": {
+                "absolute": 2,
+                "relative_pct": 0.02976633427593392,
+                "days": 2.2497189454050925,
+                "per_day": 0.8889999366742555,
+                "pct_per_day": 0.013231134643164987
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.05106473899397558,
+              "excess_pp": -0.02129840471804166,
+              "excess_users": -1.4310398130052193,
+              "excess_pp_per_day": -0.00946714022280085
+            },
+            "watching_completed": {
+              "target": {
+                "absolute": 13,
+                "relative_pct": 0.12342162726668565,
+                "days": 2.2497189454050925,
+                "per_day": 5.77849958838266,
+                "pct_per_day": 0.05486090941215855
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.040742284055313834,
+              "excess_pp": 0.08267934321137183,
+              "excess_users": 8.708615220453794,
+              "excess_pp_per_day": 0.03675096543958929
+            },
+            "members": {
+              "target": {
+                "absolute": 17,
+                "relative_pct": 0.08709908802131366,
+                "days": 2.2497189454050925,
+                "per_day": 7.556499461731171,
+                "pct_per_day": 0.038715541867666625
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.03206113069633227,
+              "excess_pp": 0.055037957324981394,
+              "excess_users": 10.742308510689869,
+              "excess_pp_per_day": 0.024464370288294415
+            },
+            "scoring_users": {
+              "target": {
+                "absolute": 6,
+                "relative_pct": 0.08421052631578947,
+                "days": 2.2497189454050925,
+                "per_day": 2.6669998100227663,
+                "pct_per_day": 0.037431576281021284
+              },
+              "n_controls": 5,
+              "control_expected_pct": 0.04437885801644616,
+              "excess_pp": 0.039831668299343315,
+              "excess_users": 2.8380063663282113,
+              "excess_pp_per_day": 0.017705175297873077
             }
           },
           "controls": [
