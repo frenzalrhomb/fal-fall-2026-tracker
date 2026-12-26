@@ -1,6 +1,6 @@
 # Prequel reactivation — Winter 2027
 
-Latest run UTC: 2026-12-26T15:44:12.169719+00:00; status observations 77/77; errors 0.
+Latest run UTC: 2026-12-26T20:56:26.254879+00:00; status observations 77/77; errors 0.
 
 PRI = baseline-relative excess growth (percentage points) in Watching + Completed, versus the median time-normalized growth of matched controls. Positive = above catalogue baseline; not a probability, calibrated forecast or causal estimate.
 Watching and Completed are also reported separately (net status changes, not observed user transitions). Favorites and rewatch counts are unavailable in this official endpoint and remain null. A single UTC day is a baseline only.
