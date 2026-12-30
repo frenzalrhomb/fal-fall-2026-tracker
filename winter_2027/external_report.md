@@ -7,7 +7,7 @@ A source being implemented does not mean it has successfully collected data.
 |---|---|---:|---:|---|
 | anilist | — | — | — | Not attempted |
 | reddit | — | — | — | Not attempted |
-| youtube | 2026-12-30T21:03:12.657280+00:00 | 7 | 7 | success |
+| youtube | 2026-12-30T22:53:01.905319+00:00 | 7 | 7 | success |
 
 ## Limits
 
@@ -31,13 +31,13 @@ Channel market is inferred unless the video is marked verified in youtube_regist
 
 | Anime | Channel | Market | Video | Views | Views/day | Likes | Comments | Relevant EN / JP | Recent EN / JP | Sample n | Observed UTC |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Kininatteru Hito ga Otoko ja Nakatta | Crunchyroll | english_western | [The Guy She Was Interested In Wasn't a Guy at All \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=2KPFnP1othM) | 8,897,893 | 10,528 | 221,619 | 4,095 | 94% / 0% | 67% / 0% | 100/100 | 2026-12-30T21:03:13.315700+00:00 |
-| Sakamoto Days 2nd Season | Netflix Anime | english_global | [SAKAMOTO DAYS Season 2 \| Official Trailer \| Netflix Anime](https://www.youtube.com/watch?v=EwWkyHaSmkE) | 2,294,720 | 4,987 | 26,797 | 965 | 73% / 0% | 60% / 2% | 100/100 | 2026-12-30T21:03:15.532809+00:00 |
-| Guimi Zhi Zhu: Wu Mian Ren Pian | Crunchyroll | english_western | [Lord of Mysteries Season 2 \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=pm0sk3Mx1a0) | 1,488,934 | 10,725 | 32,800 | 1,999 | 83% / 0% | 49% / 0% | 100/100 | 2026-12-30T21:03:16.447249+00:00 |
-| Shishite Ikiru SSS-kyuu Hunter | HAYATE Inc.チャンネル | japanese | [TVアニメ『死して生きるSSS級ハンター』本PV｜2027年1月6日放送開始](https://www.youtube.com/watch?v=AcUK2UCwxrk) | 954,837 | 3,843 | 1,831 | 141 | 42% / 31% | 45% / 32% | 100/100 | 2026-12-30T21:03:13.981217+00:00 |
-| Marriagetoxin 2nd Season | バンダイナムコフィルムワークス チャンネル | japanese | [TVアニメ『マリッジトキシン』第2期メインPV](https://www.youtube.com/watch?v=ZomfvjCytlY) | 699,082 | 2,373 | 6,421 | 216 | 23% / 65% | 19% / 61% | 100/100 | 2026-12-30T21:03:17.791273+00:00 |
-| Kakunaru Ue wa | Crunchyroll | english_western | [Now That We Draw \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=YkAwZkeBAJg) | 57,937 | 454 | 1,960 | 90 | 76% / 0% | 77% / 0% | 55/56 | 2026-12-30T21:03:17.009492+00:00 |
-| Shishite Ikiru SSS-kyuu Hunter | HAYATE Inc.チャンネル | japanese | [TVアニメ『死して生きるSSS級ハンター』第2弾PV｜2027年1月放送](https://www.youtube.com/watch?v=C6ecZk2mHqA) | 37,319 | 321 | 518 | 54 | 32% / 34% | 32% / 34% | 41/41 | 2026-12-30T21:03:14.712134+00:00 |
+| Kininatteru Hito ga Otoko ja Nakatta | Crunchyroll | english_western | [The Guy She Was Interested In Wasn't a Guy at All \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=2KPFnP1othM) | 8,898,752 | 10,574 | 221,629 | 4,095 | 94% / 0% | 67% / 0% | 100/100 | 2026-12-30T22:53:02.524440+00:00 |
+| Sakamoto Days 2nd Season | Netflix Anime | english_global | [SAKAMOTO DAYS Season 2 \| Official Trailer \| Netflix Anime](https://www.youtube.com/watch?v=EwWkyHaSmkE) | 2,295,005 | 4,909 | 26,798 | 965 | 73% / 0% | 60% / 2% | 100/100 | 2026-12-30T22:53:04.882631+00:00 |
+| Guimi Zhi Zhu: Wu Mian Ren Pian | Crunchyroll | english_western | [Lord of Mysteries Season 2 \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=pm0sk3Mx1a0) | 1,489,659 | 10,650 | 32,805 | 1,999 | 83% / 0% | 49% / 0% | 100/100 | 2026-12-30T22:53:05.767895+00:00 |
+| Shishite Ikiru SSS-kyuu Hunter | HAYATE Inc.チャンネル | japanese | [TVアニメ『死して生きるSSS級ハンター』本PV｜2027年1月6日放送開始](https://www.youtube.com/watch?v=AcUK2UCwxrk) | 955,007 | 3,742 | 1,832 | 141 | 42% / 31% | 45% / 32% | 100/100 | 2026-12-30T22:53:03.298949+00:00 |
+| Marriagetoxin 2nd Season | バンダイナムコフィルムワークス チャンネル | japanese | [TVアニメ『マリッジトキシン』第2期メインPV](https://www.youtube.com/watch?v=ZomfvjCytlY) | 699,220 | 2,338 | 6,422 | 216 | 23% / 65% | 19% / 61% | 100/100 | 2026-12-30T22:53:07.204330+00:00 |
+| Kakunaru Ue wa | Crunchyroll | english_western | [Now That We Draw \| Official Trailer \| Crunchyroll](https://www.youtube.com/watch?v=YkAwZkeBAJg) | 57,937 | 426 | 1,960 | 90 | 76% / 0% | 77% / 0% | 55/56 | 2026-12-30T22:53:06.482360+00:00 |
+| Shishite Ikiru SSS-kyuu Hunter | HAYATE Inc.チャンネル | japanese | [TVアニメ『死して生きるSSS級ハンター』第2弾PV｜2027年1月放送](https://www.youtube.com/watch?v=C6ecZk2mHqA) | 37,374 | 346 | 519 | 54 | 32% / 34% | 32% / 34% | 41/41 | 2026-12-30T22:53:03.924488+00:00 |
 
 ### Interpretation safeguards
 
