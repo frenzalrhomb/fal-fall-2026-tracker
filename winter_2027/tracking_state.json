@@ -41420,6 +41420,2049 @@
       "quality_flags": [],
       "eligible_for_growth": true,
       "snapshot_id": "f6203512af5c72a4139804559e3a102ec62ec4013e48975c194d3fc2d959c30a"
+    },
+    {
+      "mal_id": 57821,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:53.303685+00:00",
+      "observed_at": "2027-01-02T16:24:53.303703+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Wanpaku! Touken Ranbu",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "21:54"
+        },
+        "source": "game"
+      },
+      "metrics": {
+        "members": 661,
+        "score": null,
+        "scored_by": 0,
+        "watching": 1,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 659
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "922a9ff5fbd026958953da1b192b886b39b1d04af64f02631c4a5ff64a38729a"
+    },
+    {
+      "mal_id": 59928,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:54.437921+00:00",
+      "observed_at": "2027-01-02T16:24:54.437938+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-14",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 60324,
+        "score": null,
+        "scored_by": 3,
+        "watching": 34,
+        "completed": 0,
+        "on_hold": 5,
+        "dropped": 0,
+        "plan_to_watch": 60268
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "11cddae3bc23fc842037f1401a1e831fc59cd6093cbbffa7524e7a01c1f1dbdd"
+    },
+    {
+      "mal_id": 60253,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:55.585578+00:00",
+      "observed_at": "2027-01-02T16:24:55.585594+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 24874,
+        "score": null,
+        "scored_by": 1,
+        "watching": 25,
+        "completed": 0,
+        "on_hold": 4,
+        "dropped": 2,
+        "plan_to_watch": 24828
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3309ce38d98bd55efbd484c773a8643cccf125fddcd42f35dffdbf0445c5b47e"
+    },
+    {
+      "mal_id": 60549,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:56.714058+00:00",
+      "observed_at": "2027-01-02T16:24:56.714080+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Arcanadea",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "01:30"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 5072,
+        "score": null,
+        "scored_by": 0,
+        "watching": 6,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 0,
+        "plan_to_watch": 5060
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "35367bb4a3906bb25094d56756d22df5f541947ee0e3bf98f7118b6b70a1023f"
+    },
+    {
+      "mal_id": 60555,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:57.855552+00:00",
+      "observed_at": "2027-01-02T16:24:57.855570+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ramen Akaneko: Sono Ni",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "17:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 3536,
+        "score": null,
+        "scored_by": 0,
+        "watching": 1,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 3534
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "85c34f0cebe1dddfe872b3382780d3fcbc40aafa6007ac2bf704cc8e2b9408ff"
+    },
+    {
+      "mal_id": 61015,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:24:58.986396+00:00",
+      "observed_at": "2027-01-02T16:24:58.986413+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Himekishi-sama no Himo",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 31424,
+        "score": null,
+        "scored_by": 3,
+        "watching": 52,
+        "completed": 0,
+        "on_hold": 5,
+        "dropped": 1,
+        "plan_to_watch": 31358
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "6d3d623684fddc41451ea0759e7b2a95d1448f313a233e8a89b9bca4a4c29230"
+    },
+    {
+      "mal_id": 61035,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:00.182512+00:00",
+      "observed_at": "2027-01-02T16:25:00.182529+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kininatteru Hito ga Otoko ja Nakatta",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "23:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 75555,
+        "score": null,
+        "scored_by": 150,
+        "watching": 1370,
+        "completed": 0,
+        "on_hold": 200,
+        "dropped": 46,
+        "plan_to_watch": 73910
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "c707aad8378e5f3a1c35089f9ebe4703a341c7f7c7d8ee6baf9e2b3d1a51151f"
+    },
+    {
+      "mal_id": 61135,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:01.322712+00:00",
+      "observed_at": "2027-01-02T16:25:01.322730+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Giant Ojousama",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-12",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "01:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 12604,
+        "score": null,
+        "scored_by": 0,
+        "watching": 22,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 12578
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "8df9b7eae573122dd67bbd174bf994c2cc2cebab790e6f8a84e9da4c58e27630"
+    },
+    {
+      "mal_id": 61282,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:02.475450+00:00",
+      "observed_at": "2027-01-02T16:25:02.475466+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Ore to Yuu-nii!",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "22:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 6507,
+        "score": null,
+        "scored_by": 0,
+        "watching": 6,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 1,
+        "plan_to_watch": 6490
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "495329ea50efe3bd98fb65a4af3f3b78de127c1633e472fb25618abe8871b7da"
+    },
+    {
+      "mal_id": 61304,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:03.606577+00:00",
+      "observed_at": "2027-01-02T16:25:03.606594+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "00:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 28817,
+        "score": null,
+        "scored_by": 59,
+        "watching": 440,
+        "completed": 0,
+        "on_hold": 83,
+        "dropped": 44,
+        "plan_to_watch": 28248
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "4ec6efa6d9d4ca363500d50bee10742b91f3d9400859e1018a2736cf3b5d27eb"
+    },
+    {
+      "mal_id": 61324,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:04.747949+00:00",
+      "observed_at": "2027-01-02T16:25:04.747967+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "00:15"
+        },
+        "source": "mixed_media"
+      },
+      "metrics": {
+        "members": 9352,
+        "score": null,
+        "scored_by": 0,
+        "watching": 6,
+        "completed": 1,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 9342
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "0eea7affee4a885c510beb21445e82f5df2cc42a9c4b22018284deb3a1e09767"
+    },
+    {
+      "mal_id": 61756,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:05.892522+00:00",
+      "observed_at": "2027-01-02T16:25:05.892538+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "21:25"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 9487,
+        "score": null,
+        "scored_by": 1,
+        "watching": 12,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 1,
+        "plan_to_watch": 9470
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1cddc34884e86b1de057148d2375d48159d584a47db0e648179988e58badcafe"
+    },
+    {
+      "mal_id": 62100,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:07.026007+00:00",
+      "observed_at": "2027-01-02T16:25:07.026056+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Hirayasumi",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:45"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 26317,
+        "score": null,
+        "scored_by": 0,
+        "watching": 26,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 26269
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "58f15597da48312b24792fde31ae0353f8998db4b16a2f85dd812e8a6321eb3c"
+    },
+    {
+      "mal_id": 62188,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:08.164938+00:00",
+      "observed_at": "2027-01-02T16:25:08.164956+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kaketa Tsuki no Mercedes",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "16:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 11906,
+        "score": null,
+        "scored_by": 0,
+        "watching": 17,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 11877
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e0ab5c69204bd576997cf0d01ca09c01279b25db50f389d1277711d6ecf9ad98"
+    },
+    {
+      "mal_id": 62311,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:09.292189+00:00",
+      "observed_at": "2027-01-02T16:25:09.292206+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kekkaishi no Ichirinka",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "23:00"
+        },
+        "source": "novel"
+      },
+      "metrics": {
+        "members": 20673,
+        "score": null,
+        "scored_by": 7,
+        "watching": 247,
+        "completed": 0,
+        "on_hold": 28,
+        "dropped": 8,
+        "plan_to_watch": 20374
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "914f0aedab79e42078b3219a89788809814869b754cf34715a82d51b2d9e5e85"
+    },
+    {
+      "mal_id": 62483,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:10.427996+00:00",
+      "observed_at": "2027-01-02T16:25:10.428013+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kaze wo Tsugumono",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:30"
+        },
+        "source": "original"
+      },
+      "metrics": {
+        "members": 11248,
+        "score": null,
+        "scored_by": 0,
+        "watching": 16,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 11230
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1d2b89fe250e55dc6519c7f2b302f8d16fb6a9fea3cf52cc6a5011e0986d87e0"
+    },
+    {
+      "mal_id": 62580,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:11.815643+00:00",
+      "observed_at": "2027-01-02T16:25:11.815661+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shin Samurai-den Yaiba: Kaguya-hen",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "17:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 7018,
+        "score": null,
+        "scored_by": 1,
+        "watching": 5,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 0,
+        "plan_to_watch": 7012
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "bf5bb699fc5ee73010846ea4c35e72e2dd23798a129e30981fae5fcde0baedeb"
+    },
+    {
+      "mal_id": 62605,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:12.956061+00:00",
+      "observed_at": "2027-01-02T16:25:12.956079+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Matsurika Kanriden",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 11051,
+        "score": null,
+        "scored_by": 0,
+        "watching": 14,
+        "completed": 0,
+        "on_hold": 5,
+        "dropped": 1,
+        "plan_to_watch": 11024
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e9903549e8c085a833de3246b0e0ce34c6ba133f2f114f7e88f7bc02fe94e17c"
+    },
+    {
+      "mal_id": 62808,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:14.084577+00:00",
+      "observed_at": "2027-01-02T16:25:14.084594+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Isshiki-san wa Koi wo Shiritai.",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "21:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 18290,
+        "score": null,
+        "scored_by": 1,
+        "watching": 18,
+        "completed": 0,
+        "on_hold": 3,
+        "dropped": 1,
+        "plan_to_watch": 18270
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "eacf1d725e7ed6b908f1ea85434236ed8cd5577580da8db662a4d49aa3abc03a"
+    },
+    {
+      "mal_id": 62978,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:15.217319+00:00",
+      "observed_at": "2027-01-02T16:25:15.217336+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "airing_status": "currently_airing",
+      "start_date": "2026-12-31",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 23722,
+        "score": 7.15,
+        "scored_by": 1763,
+        "watching": 10651,
+        "completed": 3,
+        "on_hold": 110,
+        "dropped": 122,
+        "plan_to_watch": 12797
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a1b32feefa96d32929186913ddfe4d19484ccecb7374b9e0db76fb993ada4831"
+    },
+    {
+      "mal_id": 62989,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:16.385592+00:00",
+      "observed_at": "2027-01-02T16:25:16.385609+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kakunaru Ue wa",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "00:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 37954,
+        "score": null,
+        "scored_by": 1,
+        "watching": 37,
+        "completed": 0,
+        "on_hold": 5,
+        "dropped": 1,
+        "plan_to_watch": 37889
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e67a4fcef61774d5f96315769d1a206c30dbf3bf554d7f0ab1fd025df07a2c90"
+    },
+    {
+      "mal_id": 63038,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:17.512144+00:00",
+      "observed_at": "2027-01-02T16:25:17.512160+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Charisma",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "23:56"
+        },
+        "source": "mixed_media"
+      },
+      "metrics": {
+        "members": 3750,
+        "score": null,
+        "scored_by": 0,
+        "watching": 2,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 3745
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "4b7761548c367e4c498d83a6ade76bed41d06fc3dcb00bd109de4cac608df092"
+    },
+    {
+      "mal_id": 63139,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:18.642504+00:00",
+      "observed_at": "2027-01-02T16:25:18.642521+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Sakamoto Days 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-19",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "00:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 81220,
+        "score": null,
+        "scored_by": 8,
+        "watching": 54,
+        "completed": 6,
+        "on_hold": 11,
+        "dropped": 0,
+        "plan_to_watch": 81121
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "5cb635af05c19aa42dba52e486799a1667b7fd49d78e372e7cd12159884160c3"
+    },
+    {
+      "mal_id": 63174,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:19.785630+00:00",
+      "observed_at": "2027-01-02T16:25:19.785646+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Jirai nan desu ka? Chihara-san",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:26"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 34301,
+        "score": null,
+        "scored_by": 1,
+        "watching": 34,
+        "completed": 0,
+        "on_hold": 4,
+        "dropped": 1,
+        "plan_to_watch": 34258
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "276ac894ade2cfa804b24e359a33e0af6b592de0d3da8089b44267ce361217af"
+    },
+    {
+      "mal_id": 63193,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:20.918628+00:00",
+      "observed_at": "2027-01-02T16:25:20.918644+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "One Punch Man 3 Part 2",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 64860,
+        "score": null,
+        "scored_by": 6,
+        "watching": 47,
+        "completed": 4,
+        "on_hold": 8,
+        "dropped": 1,
+        "plan_to_watch": 64800
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3b204eef72b2860694fbe7174050ed1f1bb58bdd82cbc942dbd9f8bf4ea5e080"
+    },
+    {
+      "mal_id": 63215,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:22.062977+00:00",
+      "observed_at": "2027-01-02T16:25:22.062993+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Historie",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "01:23"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 19914,
+        "score": null,
+        "scored_by": 0,
+        "watching": 32,
+        "completed": 0,
+        "on_hold": 3,
+        "dropped": 0,
+        "plan_to_watch": 19875
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "9793238b889abb1da408893a9f0fb28c5f4093481efabbfbfcfabcb45746442d"
+    },
+    {
+      "mal_id": 63256,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:23.193319+00:00",
+      "observed_at": "2027-01-02T16:25:23.193337+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 9061,
+        "score": null,
+        "scored_by": 0,
+        "watching": 12,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 9046
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "792bbad819f483ae31f530d03bfd87a7c697291470a5307ea5c40bcdc408946d"
+    },
+    {
+      "mal_id": 63419,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:24.321881+00:00",
+      "observed_at": "2027-01-02T16:25:24.321897+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "23:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 26703,
+        "score": null,
+        "scored_by": 1,
+        "watching": 16,
+        "completed": 0,
+        "on_hold": 6,
+        "dropped": 1,
+        "plan_to_watch": 26680
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "2c3a14612b0ede570bf6d5e7d1c22b2ad66d9b3813d0a0299f3c75ba0c4a2ca8"
+    },
+    {
+      "mal_id": 63424,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:25.454016+00:00",
+      "observed_at": "2027-01-02T16:25:25.454072+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "22:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 6231,
+        "score": null,
+        "scored_by": 0,
+        "watching": 14,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 6217
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ac4283b92fdf2aa4526b821e31729a76166ecda591f444f3db88f9441c55458a"
+    },
+    {
+      "mal_id": 63476,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:26.596227+00:00",
+      "observed_at": "2027-01-02T16:25:26.596244+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "airing_status": "currently_airing",
+      "start_date": "2027-01-01",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "22:30"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 17774,
+        "score": 6.82,
+        "scored_by": 841,
+        "watching": 5516,
+        "completed": 3,
+        "on_hold": 81,
+        "dropped": 97,
+        "plan_to_watch": 12046
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "4b8edb4525c0da65896e66cbfd99aed253bacbc2a4b61beac760106b77de3c4f"
+    },
+    {
+      "mal_id": 63632,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:27.736326+00:00",
+      "observed_at": "2027-01-02T16:25:27.736342+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-16",
+      "metadata": {
+        "end_date": null,
+        "media_type": "ona",
+        "num_episodes": 14,
+        "broadcast": null,
+        "source": "web_novel"
+      },
+      "metrics": {
+        "members": 25771,
+        "score": null,
+        "scored_by": 3,
+        "watching": 16,
+        "completed": 0,
+        "on_hold": 4,
+        "dropped": 0,
+        "plan_to_watch": 25751
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1678ef43a8d878f5ae36c45a0ade3324c021f6ffaa89099e3baf72455413c1cd"
+    },
+    {
+      "mal_id": 63640,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:28.871185+00:00",
+      "observed_at": "2027-01-02T16:25:28.871202+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Bless",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 19634,
+        "score": null,
+        "scored_by": 20,
+        "watching": 355,
+        "completed": 0,
+        "on_hold": 73,
+        "dropped": 15,
+        "plan_to_watch": 19191
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "c951e23c7e84a4b2b54e869dbb4a36dba2b96af990d442320bb95aa021ce7853"
+    },
+    {
+      "mal_id": 63706,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:30.008445+00:00",
+      "observed_at": "2027-01-02T16:25:30.008462+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "02:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 8193,
+        "score": null,
+        "scored_by": 0,
+        "watching": 11,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 8173
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e297408ad708faaddb6bb306d702c2f6b1af00b44ce50c6d5b7c7cd8fa02b008"
+    },
+    {
+      "mal_id": 63730,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:31.140268+00:00",
+      "observed_at": "2027-01-02T16:25:31.140286+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Isekai Tensei Soudouki",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "22:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 9523,
+        "score": null,
+        "scored_by": 1,
+        "watching": 18,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 9506
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "3643f28c9f01ae6c188b260c4b3f201cd2efd30ef4daf71f6b0eabe6f6871f66"
+    },
+    {
+      "mal_id": 63763,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:32.299011+00:00",
+      "observed_at": "2027-01-02T16:25:32.299061+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "22:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 14693,
+        "score": null,
+        "scored_by": 43,
+        "watching": 569,
+        "completed": 0,
+        "on_hold": 79,
+        "dropped": 20,
+        "plan_to_watch": 14010
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "00c1ca0cec840551ff381ccf26d192a69eb4eaaae277f18f33b6d26ebd0d93d0"
+    },
+    {
+      "mal_id": 63822,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:33.437959+00:00",
+      "observed_at": "2027-01-02T16:25:33.437976+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-13",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 12,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "00:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 44267,
+        "score": null,
+        "scored_by": 6,
+        "watching": 27,
+        "completed": 3,
+        "on_hold": 4,
+        "dropped": 3,
+        "plan_to_watch": 44209
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ac0885efdb37e27817ae0e569f026906ad625cf2f47fa6066fff0fcc756b4453"
+    },
+    {
+      "mal_id": 63851,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:34.570630+00:00",
+      "observed_at": "2027-01-02T16:25:34.570647+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 7,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "22:30"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 5773,
+        "score": null,
+        "scored_by": 0,
+        "watching": 3,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 5765
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "f3dbf9fd9f45b38349c470fbde10f0bd54547d40bda658096667ccfb276c4102"
+    },
+    {
+      "mal_id": 63885,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:35.712966+00:00",
+      "observed_at": "2027-01-02T16:25:35.712983+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "The Fable 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "00:55"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 17578,
+        "score": null,
+        "scored_by": 2,
+        "watching": 18,
+        "completed": 0,
+        "on_hold": 4,
+        "dropped": 0,
+        "plan_to_watch": 17552
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a47346359ff220e967cdddc54f323a4d5f7a991883af31ade6447623006eee3d"
+    },
+    {
+      "mal_id": 63970,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:36.846407+00:00",
+      "observed_at": "2027-01-02T16:25:36.846424+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Pen to Wappa to Jijitsukon",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "01:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 6484,
+        "score": null,
+        "scored_by": 0,
+        "watching": 4,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 0,
+        "plan_to_watch": 6478
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e0d68e6396c9f1b53319cfdd3ee188be2579f30ae7d449024520713c8e793e75"
+    },
+    {
+      "mal_id": 63998,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:37.984567+00:00",
+      "observed_at": "2027-01-02T16:25:37.984584+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-04",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 13,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "21:30"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 8683,
+        "score": null,
+        "scored_by": 0,
+        "watching": 16,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 8663
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "597ebcfb5dd744eb0fee03771986bf803020c7b1c0a0cb3cbba6d2c8f00940a8"
+    },
+    {
+      "mal_id": 64374,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:39.117568+00:00",
+      "observed_at": "2027-01-02T16:25:39.117585+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Dengeki Daisy",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 14693,
+        "score": null,
+        "scored_by": 14,
+        "watching": 223,
+        "completed": 0,
+        "on_hold": 35,
+        "dropped": 14,
+        "plan_to_watch": 14412
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "129c3aee023f3ad05a818509e368078589979f901038941dd6f71c81121f1225"
+    },
+    {
+      "mal_id": 64439,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:40.268543+00:00",
+      "observed_at": "2027-01-02T16:25:40.268560+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Akane-banashi 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 19998,
+        "score": null,
+        "scored_by": 0,
+        "watching": 25,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 19971
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "8cc123d05b213edf7c92fc35d7071e8eaafa51eaf5a0232f18ac3c5d70566c31"
+    },
+    {
+      "mal_id": 64466,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:41.398694+00:00",
+      "observed_at": "2027-01-02T16:25:41.398711+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Nabe ni Tama wo Ukenagara",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-06",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "wednesday",
+          "start_time": "01:29"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 3171,
+        "score": null,
+        "scored_by": 0,
+        "watching": 8,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 1,
+        "plan_to_watch": 3160
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "fbed5b30d47d1ee3543ff692077f1d946b86cb206c09791842d00fb0d454ea7f"
+    },
+    {
+      "mal_id": 64467,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:42.533887+00:00",
+      "observed_at": "2027-01-02T16:25:42.533903+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Sudachi no Maoujou",
+      "airing_status": "currently_airing",
+      "start_date": "2026-12-31",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "23:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 18632,
+        "score": 7.04,
+        "scored_by": 1485,
+        "watching": 8646,
+        "completed": 0,
+        "on_hold": 113,
+        "dropped": 157,
+        "plan_to_watch": 9740
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "682123d3f36389b09db110a3b5c7cbe6111920d8a0e0109113323d631ea8c8a4"
+    },
+    {
+      "mal_id": 64524,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:43.688345+00:00",
+      "observed_at": "2027-01-02T16:25:43.688362+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Marriagetoxin 2nd Season",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "23:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 40912,
+        "score": null,
+        "scored_by": 4,
+        "watching": 48,
+        "completed": 0,
+        "on_hold": 4,
+        "dropped": 3,
+        "plan_to_watch": 40849
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "bf3580e9bc4ecf9a7e34dc93392cb9b614461524181b06b5ea8632289554e4b9"
+    },
+    {
+      "mal_id": 64555,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:44.834094+00:00",
+      "observed_at": "2027-01-02T16:25:44.834111+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Murciélago",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "22:30"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 15817,
+        "score": null,
+        "scored_by": 0,
+        "watching": 20,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 15793
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "619eea97c824b1c50e9660203c0ecb78a1f610bd85e68399725dc450a5e7064c"
+    },
+    {
+      "mal_id": 64600,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:45.985586+00:00",
+      "observed_at": "2027-01-02T16:25:45.985603+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Kizuguchi to Houtai",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-09",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "23:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 9071,
+        "score": null,
+        "scored_by": 0,
+        "watching": 10,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 1,
+        "plan_to_watch": 9050
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "ae261c170d4b6462704b3e0165ca7a68fa21a2f8493fc7ae8ac0492a64c2faae"
+    },
+    {
+      "mal_id": 64608,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:47.118100+00:00",
+      "observed_at": "2027-01-02T16:25:47.118118+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Toratsugumi: Tsugumi Project",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "23:30"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 8162,
+        "score": null,
+        "scored_by": 0,
+        "watching": 14,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 8143
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "c9db532dcbf8aee6314c160924f8334814f4c567595c749cccd514c006b7fe4e"
+    },
+    {
+      "mal_id": 64665,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:48.254851+00:00",
+      "observed_at": "2027-01-02T16:25:48.254867+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 7962,
+        "score": null,
+        "scored_by": 0,
+        "watching": 13,
+        "completed": 0,
+        "on_hold": 3,
+        "dropped": 0,
+        "plan_to_watch": 7950
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "e602816430411f1bce838eba41074b0b6b77a37d766811181b01ae8b60fdd1eb"
+    },
+    {
+      "mal_id": 64744,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:49.407674+00:00",
+      "observed_at": "2027-01-02T16:25:49.407691+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Josemaru",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "10:00"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 219,
+        "score": null,
+        "scored_by": 0,
+        "watching": 0,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 218
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "b3c67c187f92101d4d96c520085054c54c994823f9bce725aac2c02e0fd91135"
+    },
+    {
+      "mal_id": 64746,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:50.539884+00:00",
+      "observed_at": "2027-01-02T16:25:50.539901+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Komadori Mofmof Parade",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "07:00"
+        },
+        "source": "game"
+      },
+      "metrics": {
+        "members": 413,
+        "score": null,
+        "scored_by": 0,
+        "watching": 1,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 411
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "c226d969406f015477b2db05c930da33c9d548ad7383b4b45d57d0d8834c62a5"
+    },
+    {
+      "mal_id": 64782,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:51.688499+00:00",
+      "observed_at": "2027-01-02T16:25:51.688517+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-03",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "23:00"
+        },
+        "source": "novel"
+      },
+      "metrics": {
+        "members": 5630,
+        "score": null,
+        "scored_by": 0,
+        "watching": 12,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 5617
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a9eb55de4a73bd3bb15dd94db71a34ad8f98a09e075e05550aeafb05770b16a1"
+    },
+    {
+      "mal_id": 64906,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:52.823762+00:00",
+      "observed_at": "2027-01-02T16:25:52.823783+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Aoharu Once More",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "02:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 3480,
+        "score": null,
+        "scored_by": 0,
+        "watching": 1,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 3474
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "d47b30ac6a33673818cdf193efa48e35e583e77b2613071d1212f3664f4184cb"
+    },
+    {
+      "mal_id": 64950,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:53.979987+00:00",
+      "observed_at": "2027-01-02T16:25:53.980004+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shishite Ikiru SSS-kyuu Hunter",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "00:45"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 14979,
+        "score": null,
+        "scored_by": 3,
+        "watching": 23,
+        "completed": 0,
+        "on_hold": 2,
+        "dropped": 0,
+        "plan_to_watch": 14939
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "81cfc26d6fc015573fd152bfc6baf2e8a00f58eae5dc6eb45a3508c49c63de8e"
+    },
+    {
+      "mal_id": 65025,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:55.116974+00:00",
+      "observed_at": "2027-01-02T16:25:55.116991+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Neko to Ryuu 2nd Season",
+      "airing_status": "currently_airing",
+      "start_date": "2027-01-02",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "saturday",
+          "start_time": "21:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 10198,
+        "score": 7.04,
+        "scored_by": 105,
+        "watching": 615,
+        "completed": 0,
+        "on_hold": 13,
+        "dropped": 9,
+        "plan_to_watch": 9534
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "6e984a21254134460175920e44a5fc27e0c8113153337e9f9d5fed86bbe75d45"
+    },
+    {
+      "mal_id": 65032,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:56.267377+00:00",
+      "observed_at": "2027-01-02T16:25:56.267393+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "23:45"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 38721,
+        "score": null,
+        "scored_by": 5,
+        "watching": 39,
+        "completed": 1,
+        "on_hold": 7,
+        "dropped": 1,
+        "plan_to_watch": 38645
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "4fdcfd331a9c27eed51958f7968a0250a1aae84470f37f9c9a8a2dddf712da2b"
+    },
+    {
+      "mal_id": 65053,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:57.398405+00:00",
+      "observed_at": "2027-01-02T16:25:57.398421+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Shin Oishinbo",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "02:00"
+        },
+        "source": "manga"
+      },
+      "metrics": {
+        "members": 1527,
+        "score": null,
+        "scored_by": 6,
+        "watching": 22,
+        "completed": 2,
+        "on_hold": 3,
+        "dropped": 2,
+        "plan_to_watch": 1498
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "c087a795ad261a3a357389781ae7dd2992cf73af7c2e3911559c3d624c8142a4"
+    },
+    {
+      "mal_id": 65078,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:58.543963+00:00",
+      "observed_at": "2027-01-02T16:25:58.543980+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-05",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "tuesday",
+          "start_time": "22:00"
+        },
+        "source": "game"
+      },
+      "metrics": {
+        "members": 6469,
+        "score": null,
+        "scored_by": 7,
+        "watching": 40,
+        "completed": 0,
+        "on_hold": 3,
+        "dropped": 0,
+        "plan_to_watch": 6399
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "1e09d2dc9638445f7bd2f1bcebc1d29137940908305f749da4533670f6b1af65"
+    },
+    {
+      "mal_id": 65423,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:25:59.681210+00:00",
+      "observed_at": "2027-01-02T16:25:59.681227+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Peropero★Sparkles",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-10",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "sunday",
+          "start_time": "07:00"
+        },
+        "source": "other"
+      },
+      "metrics": {
+        "members": 235,
+        "score": null,
+        "scored_by": 0,
+        "watching": 0,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 234
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "d9970bd14298e0450230cedee73d2b7752184fb5705fd1f5810b6772e73069f7"
+    },
+    {
+      "mal_id": 65437,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:26:00.833141+00:00",
+      "observed_at": "2027-01-02T16:26:00.833158+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Isekai Douraku ni Akitara",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-08",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "friday",
+          "start_time": "00:00"
+        },
+        "source": "light_novel"
+      },
+      "metrics": {
+        "members": 4784,
+        "score": null,
+        "scored_by": 0,
+        "watching": 7,
+        "completed": 0,
+        "on_hold": 1,
+        "dropped": 0,
+        "plan_to_watch": 4776
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "a05da2293064fc7ab2c8e90622de855bff54a9e0907cef9dec3ef61973ede007"
+    },
+    {
+      "mal_id": 65584,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:26:01.962086+00:00",
+      "observed_at": "2027-01-02T16:26:01.962103+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-07",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "thursday",
+          "start_time": "21:55"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 1445,
+        "score": null,
+        "scored_by": 1,
+        "watching": 1,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 0,
+        "plan_to_watch": 1441
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "2e2bb225fee818e4677b74f3e8c1b37191ba88e96232f25cde356a01300d31e1"
+    },
+    {
+      "mal_id": 65601,
+      "source": "mal_official",
+      "retrieved_at": "2027-01-02T16:26:03.106165+00:00",
+      "observed_at": "2027-01-02T16:26:03.106181+00:00",
+      "source_time_quality": "retrieval_time_proxy",
+      "response_title": "Neko Neko Sangokushi",
+      "airing_status": "not_yet_aired",
+      "start_date": "2027-01-18",
+      "metadata": {
+        "end_date": null,
+        "media_type": "tv",
+        "num_episodes": 0,
+        "broadcast": {
+          "day_of_the_week": "monday",
+          "start_time": "13:00"
+        },
+        "source": "web_manga"
+      },
+      "metrics": {
+        "members": 100,
+        "score": null,
+        "scored_by": 0,
+        "watching": 0,
+        "completed": 0,
+        "on_hold": 0,
+        "dropped": 1,
+        "plan_to_watch": 99
+      },
+      "quality_flags": [],
+      "eligible_for_growth": true,
+      "snapshot_id": "6dec3614fcc356ea7008d80650610cc391b1659cc361b4d43ef88d9934a9d98a"
     }
   ],
   "runs": [
@@ -41622,6 +43665,16 @@
       "errors": [],
       "usable_new_records": 62,
       "finished_at": "2027-01-01T17:35:02.704953+00:00"
+    },
+    {
+      "started_at": "2027-01-02T16:24:53.195523+00:00",
+      "source": "mal",
+      "expected": 62,
+      "attempted": 62,
+      "successes": 62,
+      "errors": [],
+      "usable_new_records": 62,
+      "finished_at": "2027-01-02T16:26:04.142786+00:00"
     }
   ]
 }
